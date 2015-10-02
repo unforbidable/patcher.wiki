@@ -6,14 +6,18 @@ By default, a folder named `Data` located where the tool is installed will be us
 
 Each rule may contain the following properties:
 
- • `FROM` informs the engine which type of forms will be queried, e.g. GLOB, ARMO, ALCH. When `FROM` property is not provided the rule will run only once, which is handy for creating new forms from scratch (not by making copies of existing forms). Note that when `FROM` property is not provided properties `WHERE`, `SELECT` and `UPDATE` properties are ignored.
+* `name` represents the name of the rule. Giving rules unique names helps to identify a rule that is causing an error.
 
- • `WHERE` specifies the criteria on which forms are queried, e.g. `Source.HasKeyword("ArmorLight")`. When `WHERE` property is not provided the rule will run on all forms of type specified by the `FROM` property.
+* `description` represents a long description of the rule which is not used by the tool in any way.
 
- • `SELECT` makes no actual change and can be used for debugging or to tag a form for further processing.
+* `from` informs the engine which type of forms will be queried, e.g. GLOB, ARMO, ALCH. When `from` property is not provided the rule will run only once, which is handy for creating new forms from scratch (not by making copies of existing forms). Note that when `FROM` property is not provided properties `where`, `select` and `update` properties are ignored.
 
- • `UPDATE` overrides an existing form or edits the form if it has been already overridden during an update operation of a previous rule. 
+* `where` specifies the criteria on which forms are queried, e.g. `Source.HasKeyword("ArmorLight")`. When `where` property is not provided the rule will run on all forms of type specified by the `from` property.
 
- • `INSERT` creates a new form either based on an existing form or entirely form scratch. The type of the new form has to be specified as well. A rule may contain any number of `INSERT` properties.
+* `select` makes no actual change and can be used for debugging or to tag a form for further processing.
 
-The value of `WHERE`, `SELECT`, `UPDATE` and `INSERT` is an actual C# code which is checked for anything potentially dangerous and basically restricted to manipulate the form content only.
+* `update` overrides an existing form or edits the form if it has been already overridden during an update operation of a previous rule. 
+
+* `insert` creates a new form either based on an existing form or entirely form scratch. The type of the new form has to be specified as well. A rule may contain any number of `insert` properties.
+
+The value of `where`, `select`, `update` and `insert` is an actual C# code which is checked for anything potentially dangerous and basically restricted to manipulate the form content only.
