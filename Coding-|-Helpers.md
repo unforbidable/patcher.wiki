@@ -1,7 +1,7 @@
 Following classes and methods are at the disposal of rule methods.
 
 ### Debug
-This class provides methods that may assist during rule development and troubleshooting. Note debugging must be enabled for a specific rule for these methods to do anything.
+This class provides methods that may assist during rule development and troubleshooting. Note that debugging must be enabled for a specific rule for these methods to do anything.
 
     void Debug.Message(string message)
 
