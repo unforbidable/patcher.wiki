@@ -3,16 +3,16 @@ Following classes and methods are at the disposal of rule methods.
 ### Debug
 This class provides methods that may assist during rule development and troubleshooting.
 
-    void Debug.Message(string message)
+    void Debug.Message(string text)
 
-Prints `message` on the console.
+Prints `text` on the console.
 
-    void Debug.Assert(bool expression, string message)
+    void Debug.Assert(bool expression, string text)
 
-Prints `message` on the console only if `expression` evaluates as `false` and stops the rule.
+Raises an error with message `text` if `expression` evaluates as `false`. This causes the rule execution to abort and any changes made by the rule are discarded.
 
 ### Math
-This class provides some mathematical functions.
+This class provides some handy mathematical functions.
 
     int Math.Min(int a, int b)
     short Math.Min(short a, short b)
