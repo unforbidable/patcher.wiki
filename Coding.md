@@ -10,7 +10,7 @@ When rules are compiled from XML the content of XML elements is used as the bodi
 The expression can consist of several operands and logical operators such as `!`, `&&` and `||` but remember that inside a XML element you cannot use `&` directly (unless you use CDATA but that may look even uglier):
 
     <where>
-    Source.Name.Contains("Iron") &amp;&amp; Source.HasKeyword("WeaponTwoHanded");
+    Source.Name.Contains("Iron") &amp;&amp; Source.HasKeyword("WeaponTwoHanded")
     </where>
 
 `Source` argument represents the form that is being evaluated. 
