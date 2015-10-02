@@ -24,7 +24,13 @@ Performance cost of `where` methods should be considered because it will be call
 
 This operation does not make any actual changes to the form, i.e. it does not override or copy the form. The following example demonstrates a `select` rule property that adds a tag to the form:
 
-   <select>
-   Source.Tag("WillProcessLater");
-   </select>
+    <select>
+    Source.Tag("WillProcessLater");
+    </select>
+
+A `select` operation may also assist during rule development because it allows printing information about the form without overriding or copying:
+
+    <select>
+    Debug("Found form: " + Source.EditorId);
+    </select>
 
