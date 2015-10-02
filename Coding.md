@@ -1,6 +1,6 @@
 When rules are compiled from an XML rule file the content of certain XML elements is used as the bodies of the new methods. Compiled methods are called when the rule is run.
 
-###Where
+### Where
 `where` rule property is compiled into a method that has a single parameter `Source` and returns `true` or `false`. `Source` parameter represents the form that is being evaluated.
 
 The 'where' property value consists only of the expression without a `return` keyword and without `;` at the end, for example:
@@ -19,7 +19,7 @@ The expression may consist of several operands and logical operators such as `!`
 
 Performance cost of `where` methods should be considered because it will be called for each form of the queried type. Note that the engine will optimize some expressions that check only one indexed property, such as `Source.EditorId == "..."`.
 
-###Select
+### Select
 `select` rule property is compiled into a method that has a single parameter `Source` and returns no value.  `Source` parameter represents the form that has met the criteria of the rule.
 
 This operation does not make any actual changes to the form, i.e. it does not override or copy the form. The following example demonstrates a `select` rule property that adds a tag to the form:
@@ -33,4 +33,15 @@ A `select` operation may also assist during rule development because it allows p
     <select>
     Debug("Found form: " + Source.EditorId);
     </select>
+
+### Update
+`update` rule property is compiled into a method that has two parameters, `Source` and `Target` and returns `true` or `false`. `Source` parameter represents the form that has met the criteria of the rule and `Target` parameter represents a copy of that form that will accept changes made inside the method. If the method returns `true` the copy will replace the original form.
+
+It is not necessary to add an explicit `return true;` statement at the end because it will be added automatically. Using a `return` statement in an `update` code is only useful in case, based on some condition, the `update` operation needs to be cancelled and the modified copy thrown away.
+
+    <update>
+    if (Source.Type != 'i')
+      return false; // Cancel update if not integer type
+    Target.Value = Source.Value + 10;
+    </update>
 
