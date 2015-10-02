@@ -9,7 +9,7 @@ Prints `message` on the console.
 
     void Debug.Assert(bool expression, string message)
 
-Prints `message` on the console only if `expression` evaluates as `false`.
+Prints `message` on the console only if `expression` evaluates as `false` and stops the rule.
 
 ### Math
 This class provides some mathematical functions.
