@@ -1,6 +1,8 @@
-When rules are compiled from an XML rule file the content of certain XML elements is used as the bodies of the new methods. Compiled methods are called when the rule is run.
+When rules are compiled from an XML rule file the content of XML elements `where`, `select`, `update` and `insert` is used as the bodies of the new methods. The compiled methods are called when the rule is run.
 
-Every method has parameter `Source` and some also have parameter `Target`. What these parameters represent depends on the method. Only the `Target` form will accept changes because the `Source` form is always read-only. Which of the properties and methods are available depends on which type of form each one represents.
+Every method has parameter `Source` and some also have parameter `Target`. What these parameters represent depends on the method. Only the `Target` form will accept changes because the `Source` form is always read-only. Which properties and methods are available depends on which type of form each one represents.
+
+Beside normal C# language features several predefined [classes and methods](Coding - Tools) can be used from any of the methods. It is not possible to directly use general classes that are part of .NET Framework, however.
 
 ### Where
 `where` element is compiled into a method that has a single parameter `Source` and returns `true` or `false`. `Source` parameter represents the form that is being evaluated.
@@ -33,7 +35,7 @@ This operation does not make any actual changes to the form, i.e. it does not ov
 A `select` operation may also assist during rule development because it allows printing information about the form without overriding or copying:
 
     <select>
-    Debug("Found form: " + Source.EditorId);
+    Debug.Message("Found form: " + Source.EditorId);
     </select>
 
 ### Update
