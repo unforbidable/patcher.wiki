@@ -48,11 +48,11 @@ It is not necessary to add an explicit `return true;` statement at the end becau
     </update>
 
 ### Insert
-`insert` elements are compiled into methods that have two parameters, `Source` and `Target` and return `true` or `false`. `Source` parameter represents the form that has met the criteria of the rule and `Target` parameter represents a copy of that form that will accept changes made inside the method. If the method returns `true` the copy will be submitted as a new form.
-
-When `insert` elements that are part of a non-query rule (meaning a rule that lacks the `from` element) the `Source` parameter will not be available. 
+`insert` elements are compiled into methods that have two parameters, `Source` and `Target` and return `true` or `false`. `Source` parameter represents the form that has met the criteria of the rule and `Target` parameter represents a new form that will accept changes made inside the method. If the method returns `true` the new form will be accepted as a new form.
 
 As with the update operation it is not necessary to add an explicit `return true;` statement at the end.
+
+When `insert` elements that are part of a non-query rule (meaning a rule that lacks the `from` element) the `Source` parameter will not be available. 
 
 There is no limit how many insert operations one rule can do.
 
@@ -63,3 +63,5 @@ Each `insert` element must specify the type of the form that will be created as 
     Target.Type = `f`;
     Target.Value = 0.3f;
     </insert>
+
+At the beginning of an insert operation the form represented by parameter `Target` is empty and all properties that are supposed to be set must be assigned a value.
