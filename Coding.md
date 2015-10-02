@@ -2,7 +2,7 @@ When rules are compiled from an XML rule file the content of XML elements `where
 
 Every method has parameter `Source` and some also have parameter `Target`. What these parameters represent depends on the method. Only the `Target` form will accept changes because the `Source` form is always read-only. Which properties and methods are available depends on which type of form each one represents.
 
-Beside normal C# language features several predefined [classes and methods](Coding | Tools) can be used from any of the methods. It is not permitted to directly use general classes that are part of .NET Framework, however.
+Beside normal C# language features several predefined [classes and methods](Coding | Helpers) can be used from any of the methods. It is not permitted to directly use general classes that are part of .NET Framework, however.
 
 ### Where
 `where` element is compiled into a method that has a single parameter `Source` and returns `true` or `false`. `Source` parameter represents the form that is being evaluated.
