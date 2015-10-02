@@ -1,17 +1,30 @@
 When rules are compiled from XML the content of XML elements is used as the bodies of the new methods. Compiled methods are called when the rule is run.
 
 ###Where
-`where` rule property is compiled into a method that accepts the argument `Source` and returns `true` or `false`. However, the property value consists only of the expression without a `return` statement and without `;` at the end, for example:
+`where` rule property is compiled into a method that has a single parameter `Source` and returns `true` or `false`. `Source` parameter represents the form that is being evaluated.
+
+The 'where' property value consists only of the expression without a `return` keyword and without `;` at the end, for example:
 
     <where>
     Source.HasKeyword("LightArmor")
     </where>
 
-The expression can consist of several operands and logical operators such as `!`, `&&` and `||` but remember that inside a XML element you cannot use `&` directly (unless you use CDATA but that may look even uglier):
+The expression is evaluated and the result is passed back as the return value which indicates whether the form meets the criteria of the rule. Only if the returned value is `true` the operations associated with this rule will be applied to the form.
+
+The expression may consist of several operands and logical operators such as `!`, `&&` and `||` but remember that inside an XML element you cannot use `&` directly (unless you use CDATA but that may look even uglier):
 
     <where>
     Source.Name.Contains("Iron") &amp;&amp; Source.HasKeyword("WeaponTwoHanded")
     </where>
 
-`Source` argument represents the form that is being evaluated. Performance cost of the `where` method should be considered because it will be called for each form of the queried type. Note that the engine will optimize some expressions that check only one indexed property, such as `Source.EditorId == "..."`.
+Performance cost of `where` methods should be considered because it will be called for each form of the queried type. Note that the engine will optimize some expressions that check only one indexed property, such as `Source.EditorId == "..."`.
+
+###Select
+`select` rule property is compiled into a method that has a single parameter `Source` and returns no value.  `Source` parameter represents the form that has met the criteria of the rule.
+
+This operation does not make any actual changes to the form, i.e. it does not override or copy the form. The following example demonstrates a `select` rule property that adds a tag to the form:
+
+   <select>
+   Source.Tag("WillProcessLater");
+   </select>
 
