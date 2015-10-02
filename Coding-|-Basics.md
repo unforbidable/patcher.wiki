@@ -1,4 +1,4 @@
-Coding rules requires only the basic knowledge of C# programming language. This page is hoping to introduce this programming language to users who are strangers to it. 
+Coding rules requires only the basic knowledge of the C# programming language. This page is hoping to introduce the language to users who are strangers to it. 
 
 [Rule samples](Rules | Samples) may provide further help and inspiration. 
 
