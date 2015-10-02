@@ -13,5 +13,5 @@ The expression can consist of several operands and logical operators such as `!`
     Source.Name.Contains("Iron") &amp;&amp; Source.HasKeyword("WeaponTwoHanded")
     </where>
 
-`Source` argument represents the form that is being evaluated. Performance cost of the `where` method should be considered because it will be called for each form of the queried type. Note that the engine will optimize expressions that access one indexed property, such as `Source.EditorId == "..."`.
+`Source` argument represents the form that is being evaluated. Performance cost of the `where` method should be considered because it will be called for each form of the queried type. Note that the engine will optimize some expressions that check only one indexed property, such as `Source.EditorId == "..."`.
 
