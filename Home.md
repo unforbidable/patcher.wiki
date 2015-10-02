@@ -1,4 +1,6 @@
-The Patch Maker is a tool that can automatically create a plugin file according to predefined instructions (i.e. [rules](Rules)).
+The Patch Maker is a tool that allows automatic creation of plugin files according to predefined instructions (i.e. [rules](Rules)).
+
+Rules stored in XML files and consist mostly of C# source [code](Coding) that is compiled and executed at run-time.
 
 Supported forms for **The Elder Scrolls V: Skyrim** so far:
 * [GLOB](GLOB-(Skyrim)) - Global Variable
