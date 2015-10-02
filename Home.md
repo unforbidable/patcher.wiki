@@ -1,4 +1,4 @@
-The Patch Maker is a tool that allows automatic creation of plugin files according to predefined instructions (i.e. [rules](Rules)).
+The Patcher is a tool that allows automatic creation of plugin files according to predefined instructions (i.e. [rules](Rules)).
 
 Rules are stored in XML files and consist mostly of C# source [code](Coding) that is compiled and executed at run-time.
 
