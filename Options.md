@@ -1,4 +1,4 @@
-Use option `-h` or `--help` to see all available options.
+The complete list of all available options will be printed when option `-h` or `--help` is used:
 
     patcher -h
 
