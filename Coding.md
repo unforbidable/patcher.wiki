@@ -1,4 +1,4 @@
-When rules are compiled from XML the content of XML elements is used as the bodies of the new methods. Compiled methods are called when the rule is run.
+When rules are compiled from an XML rule file the content of certain XML elements is used as the bodies of the new methods. Compiled methods are called when the rule is run.
 
 ###Where
 `where` rule property is compiled into a method that has a single parameter `Source` and returns `true` or `false`. `Source` parameter represents the form that is being evaluated.
