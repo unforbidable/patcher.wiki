@@ -1,5 +1,7 @@
 When rules are compiled from an XML rule file the content of certain XML elements is used as the bodies of the new methods. Compiled methods are called when the rule is run.
 
+Every method has parameter `Source` and some also have parameter `Target`. What these parameters represent depends on the method. Only the `Target` form will accept changes because the `Source` form is always read-only. Which of the properties and methods are available depends on which type of form each one represents.
+
 ### Where
 `where` rule property is compiled into a method that has a single parameter `Source` and returns `true` or `false`. `Source` parameter represents the form that is being evaluated.
 
