@@ -1,0 +1,1 @@
+This page showcases a few samples of rule files.
