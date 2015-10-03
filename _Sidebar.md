@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Options](Options)
 * [Rules](Rules)
   * [Coding](Rules | Coding)
     * [Basics](Rules | Coding | Basics)
@@ -6,4 +7,3 @@
   * [Samples](Rules | Samples)
 * Forms
   * [Skyrim](Forms | Skyrim)
-* [Options](Options)
