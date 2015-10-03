@@ -4,7 +4,7 @@ Rules are stored in XML files located in the Data folder and consist largely of 
 
 The tool is a console appliaction and accepts several command line [options](Options).
 
-Note that the tool can only override or copy the kind of forms it supports. Supported forms for [The Elder Scrolls V: Skyrim](Forms | Skyrim) so far are: 
+Note that the tool can only override or copy the kind of forms it supports. Supported forms for [The Elder Scrolls V: Skyrim](Skyrim | Forms) so far are: 
 * GLOB
 * GMST
 * KYWD
