@@ -1,3 +1,7 @@
+The following forms are supported for game The Elder Scrolls: Skyrim.
+
+
+### GLOB
 GLOB forms represent Global Variables.
 
 Properties:
