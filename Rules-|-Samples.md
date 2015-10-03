@@ -2,7 +2,7 @@ This page showcases a few samples of rule files.
 
 ### Change a game setting
 
-The following rule updates the game setting value to 5 times the original value. Note that it is usually better to set an absolute value because if some other plugin already changed the value the result will not be what was intended.
+The following rule updates a game setting value to 5 times the original value. 
 
     <?xml version="1.0" encoding="UTF-8"?>
     <rules>
@@ -18,3 +18,4 @@ The following rule updates the game setting value to 5 times the original value.
       </rule>
     </rules>
 
+Note that it is usually better to set an absolute value because if some other plugin already changed the value the result might not end up as intended.
