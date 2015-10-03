@@ -58,7 +58,7 @@ When `insert` elements that are part of a non-query rule (meaning a rule that la
 
 There is no limit how many insert operations one rule can do.
 
-Each `insert` element must specify the type of the form that will be created as attribute `into`:
+Each `insert` element must specify the type of the form that will be created with attribute `into`:
 
     <insert into="GLOB">
     Target.EditorID = "NewGlobal";
