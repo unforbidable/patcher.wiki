@@ -5,5 +5,5 @@
     * [Basics](Rules | Coding | Basics)
     * [Helpers](Rules | Coding | Helpers)
   * [Samples](Rules | Samples)
-* Forms
-  * [Skyrim](Forms | Skyrim)
+* Skyrim
+  * [Forms](Skyrim | Forms)
