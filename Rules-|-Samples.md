@@ -30,4 +30,6 @@ The following rules update a game setting value to 5-times the original value an
       </rule>
     </rules>
 
-Note that it is usually better to set an absolute value because if some other plugin already changed the value the result might not end up as intended. Notice letter `f` right after `1.5` which is necessary when assigning floating point numbers.
+It is usually better to set an absolute value instead of adding or multiplying because if some other plugin already changed the value the result might not end up as intended. `Source` form does not necessary represent the form in state of creation. If another plugin overrode it or a previous rule already changed it it might be in a completely different state.
+
+Notice letter `f` right after `1.5` which is necessary when assigning floating point numbers.
