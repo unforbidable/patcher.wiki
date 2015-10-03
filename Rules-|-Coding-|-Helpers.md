@@ -1,4 +1,4 @@
-Following classes and methods are at the disposal of rule methods.
+Following classes and methods may be used from inside of rule methods.
 
 ### Debug
 This class provides methods that may assist during rule development and troubleshooting.
