@@ -1,7 +1,6 @@
-### GLOB
-GLOB forms represent Global Variables.
+`GLOB` forms represent Global Variables.
 
-Glob properties:
+Properties:
 * `string EditorId` - Editor ID associated with this form
 * `char Type` - Type of the value
 * `dynamic Value` - The value of this Game Setting
