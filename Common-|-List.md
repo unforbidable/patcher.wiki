@@ -14,12 +14,24 @@ Lists can be iterated using the `foreach` statement:
       armature.Tag("Used by armor: " + armor.Name);
     }
 
-List items can be removed during an iteration:
+Items can be removed from a list during an iteration like so:
 
-    // Remove an unwanted effect from the potion
+    // Remove an unwanted effect from a consumable (referred by Target)
     var unwantedEffect = Forms.Find("BadEffect");
-    foreach (var effect in potion.Effects)
+    foreach (var effect in Target.Effects)
     {
       if (effect.BaseEffect == unwantedEffect)
-        potion.Effects.Remove(effect);
+        Target.Effects.Remove(effect);
     }
+
+Forms can be removed from a list without an iteration like so:
+
+    var armature = Forms.Find("BanditCuiras1AA");
+    // Target is a Fur armor (ARMO)
+    Target.Armatures.Remove(armature);
+
+Alternatively, forms can be removed from a list by their EditorID like so:
+
+    // Target is a Fur armor (ARMO)
+    Target.Armatures.Remove("BanditCuiras1AA");
+
