@@ -4,7 +4,12 @@ Methods and properties:
 * `int Count` - Gets the number of items in the `list`.
 * `bool Contains(var item)` - Checks whether an item is in the `list` or not.
 * `void Add(var item)` - Adds an item to the `list`. 
-* `bool Remove(var item)` - Removes an item from the `list`. Method returns `true` on success and `false` on failure.
+* `bool Remove(var item)` - Removes an item from the `list`.
+
+In addition `list` of forms provides the following methods:
+* `bool Contains(string editorId)` - Checks whether a form with given `editorId` is in the `list` or not.
+* `void Add(string editorId)` - Adds a form with given `editorId` to the `list`. 
+* `bool Remove(string editorId)` - Removes a form with given `editorId` to the `list`.
 
 Items in a `list` can be iterated using the `foreach` statement:
 
@@ -31,7 +36,7 @@ Forms can be removed from a `list` without an iteration like so:
     // Target is a Fur armor (ARMO)
     Target.Armatures.Remove(armature);
 
-Alternatively, forms can be removed from a `list` by their Editor ID like so:
+Alternatively, forms can be removed (and added) from a `list` by their Editor ID like so:
 
     // Target is a Fur armor (ARMO)
     Target.Armatures.Remove("BanditCuiras1AA");
