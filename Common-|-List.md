@@ -7,3 +7,19 @@ Methods and properties:
 * `bool Remove(var item)` - Removes an item from the list. Method returns `true` on success and `false` on failure.
 
 Lists can be iterated using the `foreach` statement:
+
+    // Tag all armatures used by this armor
+    foreach (var armature in armor.Armatures)
+    {
+      armature.Tag("Used by armor: " + armor.Name);
+    }
+
+List items can be removed during an iteration:
+
+    // Remove an unwanted effect from the potion
+    var unwantedEffect = Forms.Find("BadEffect");
+    foreach (var effect in potion.Effects)
+    {
+      if (effect.BaseEffect == unwantedEffect)
+        potion.Effects.Remove(effect);
+    }
