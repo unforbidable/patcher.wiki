@@ -4,7 +4,7 @@ Run-time errors appear during rule execution. The following error or similar wil
 
 The error message includes the location and name of the rule if the rule that caused the error had been given a name. Even rules without name can be identified used the number after the rule file name and the first `@` symbol. `0` in the example above refers to the first (topmost) rule in the rule file.
 
-Run-time errors might prove a little difficult to solve. What might help is the error stack trace (method call history) which will appear below the error message when `fine` console logging is enabled. To enable `fine` console logging the tool needs to be run with --consoleloglevel [option](Options) set to `4` as follows:
+Run-time errors might prove a little difficult to solve. What might help is the error stack trace (method call history) which will appear below the error message when `fine` console logging is enabled. To enable `fine` console logging the tool needs to be run with `--consoleloglevel` [option](Options) set to `4` as follows:
 
     patcher --consoleloglevel=4
 
