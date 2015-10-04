@@ -5,7 +5,7 @@ This class provides methods that retrieve forms.
 
     var Forms.Find(string editorId)
 
-Finds and returns a form with the specified Editor ID or null if no such for exists. The returned form is that of unknown type and only generic form type properties are available (such as `FormId`). To convert the returned generic type form to a specific type use the appropriate casting method (such as `AsGlob()`).
+Finds and returns a form with the specified Editor ID or null if no form with the specified Editor ID could be found. The returned form is that of generic type and only generic form type properties are available (such as `FormId`). To convert the returned generic type form to a specific type use the appropriate casting method (such as `AsGlob()`).
 
 The following one-liner can be used to find and cast a form of a specific type, i.e. `GLOB`:
 
