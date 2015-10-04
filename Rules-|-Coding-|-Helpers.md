@@ -1,15 +1,11 @@
 Following classes and methods may be used from inside of rule methods.
 
-### Debug
-This class provides methods that may assist during rule development and troubleshooting.
+### Forms
+This class provides methods that retrieve forms.
 
-    void Debug.Message(string text)
+    var FindForm(string editorId)
 
-Prints `text` on the console.
-
-    void Debug.Assert(bool expression, string text)
-
-Raises an error with message `text` if `expression` evaluates as `false`. This causes the rule execution to abort and any changes made by the rule are discarded.
+Finds and returns a form with the specified Editor ID or null if no such for exists. The returned form is that of unknown type and only general form properties are available (such as `FormId`). To convert the returned form to a know type use the appropriate type casting method (such as `AsGlob()`).
 
 ### Math
 This class provides some handy mathematical functions.
@@ -25,3 +21,14 @@ Returns either `a` or `b`, whichever is lesser.
     float Math.Max(float a, float b)
 
 Returns either `a` or `b`, whichever is greater.
+
+### Debug
+This class provides methods that may assist during rule development and troubleshooting.
+
+    void Debug.Message(string text)
+
+Prints `text` on the console.
+
+    void Debug.Assert(bool expression, string text)
+
+Raises an error with message `text` if `expression` evaluates as `false`. This causes the rule execution to abort and any changes made by the rule are discarded.
