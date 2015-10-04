@@ -6,3 +6,4 @@ Methods and properties:
 * `void Add(var item)` - Adds an item to the list. Some lists may complain when added item is already in the list.
 * `bool Remove(var item)` - Removes an item from the list. Method returns `true` on success and `false` on failure.
 
+Lists can be iterated using the `foreach` statement:
