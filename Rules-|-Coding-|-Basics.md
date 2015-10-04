@@ -33,4 +33,4 @@ In other words, the type of a variable is decided with its first value assignmen
 
 > TIP: Use descriptive variable names as opposed to short ones or even acronyms.
 
-> STYLE: Consider naming variables following the *camelCase* style, capitalizing the first letter of each word except the first word.
+> TIP: Consider naming variables following the *camelCase* style, capitalizing the first letter of each word except the first word. This will help you distinguish local variables from special variables `Target` and `Source`, properties, methods and helper classes that follow the *PascalStyle*, capitalizing the first letter of every word.
