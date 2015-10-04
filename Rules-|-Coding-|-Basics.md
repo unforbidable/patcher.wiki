@@ -25,11 +25,11 @@ New local variables can be declared, such as `myVariable` in the following const
 
     var myVariable = "Hello World!"; // I know, right!
 
-Keyword `var` allows the variable type to be inferred from the type of the value that is assigned to it, `string` in this case. This is quite handy but keep it is important to remember that the variable will not accept a value of any other type, event though the keyword `var` might seem to suggest otherwise. Assigning a number to `myVariable` will result in a compiler error:
+Keyword `var` allows the variable type to be inferred from the type of the value that is being assigned to it, i.e. `string` in this case. This is quite handy however it is important to remember that the variable will not accept a value of any other type, event though the keyword `var` might seem to suggest otherwise. Assigning a number to `myVariable` will result in a compiler error:
 
     myVariable = 42;
 
-So, the type of a variable is decided with its first value assignment (when it is declared), and it cannot be changed later.
+In other words, the type of a variable is decided with its first value assignment (when it is declared), and it cannot be changed later.
 
 > TIP: Use descriptive variable names as opposed to short ones or even acronyms.
 
