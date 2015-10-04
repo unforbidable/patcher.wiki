@@ -19,4 +19,4 @@ Keyword `var` allows the variable type to be inferred from the type of the value
 
     myVariable = 42;
 
-So, the type of a variable is decided with it's assignment when is declared, and it cannot be changed again.
+So, the type of a variable is decided with its first value assignment (when it is declared), and it cannot be changed later.
