@@ -4,6 +4,8 @@ Beside form type specific properties and methods the following properties and me
 * `readonly uint FormId` - Form ID associated with this form.
 * `var As*()` - Converts a form of unknown type to a specific form. Method will return `null` if the actual type of the unknown form is not the same as the requested type.
 
+`*` stands for a 4-letter form type name with the first letter capitalized, such as AsGlob().
+
 Specific forms:
 * [FLST](Skyrim | Forms | FLST) - Form List
 * [GLOB](Skyrim | Forms | GLOB) - Global Variable
