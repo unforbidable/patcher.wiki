@@ -4,5 +4,5 @@ Each method has parameter `Source` and some also have parameter `Target`. Which 
 
 Beside normal [C# language features](Rules | Coding | Basics) several predefined [classes and methods](Rules | Coding | Helpers) can be used from any of the methods. It is not permitted to directly use general classes that are part of .NET Framework, however.
 
-See common errors that may occur during [compiling](Rules | Coding | Compiler Errors) and [running](Rules | Coding | Runtime Errors) rules to assistance while troubleshooting.
+See common errors that may occur during [compiling](Rules | Coding | Compiler Errors) and [running](Rules | Coding | Runtime Errors) rules for assistance while troubleshooting.
 
