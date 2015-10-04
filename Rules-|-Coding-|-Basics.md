@@ -31,4 +31,4 @@ So, the type of a variable is decided with its first value assignment (when it i
 
 > TIP: Use descriptive variable names as opposed to short ones or even acronyms.
 
-> STYLE: Consider naming variables using *camelCase* style, capitalizing the first letter of each word except the first word.
+> STYLE: Consider naming variables following the *camelCase* style, capitalizing the first letter of each word except the first word.
