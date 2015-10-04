@@ -4,6 +4,7 @@
   * [Coding](Rules | Coding)
     * [Basics](Rules | Coding | Basics)
     * [Helpers](Rules | Coding | Helpers)
+    * [Compiler Errors](Rules | Coding | Compiler Errors)
   * [Samples](Rules | Samples)
 * Skyrim
   * [Forms](Skyrim | Forms)
