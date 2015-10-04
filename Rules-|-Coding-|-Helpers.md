@@ -7,6 +7,12 @@ This class provides methods that retrieve forms.
 
 Finds and returns a form with the specified Editor ID or null if no such for exists. The returned form is that of unknown type and only general form properties are available (such as `FormId`). To convert the returned form to a know type use the appropriate type casting method (such as `AsGlob()`).
 
+The following one-liner can be used to find a form of a specific type, i.e. `GLOB`:
+
+    // Beware, myGlobalVariable will be null if Editor ID is not found
+    // or if Editor ID refers to a form that is not a GLOB
+    var myGlobalVariable = Forms.FindForm("MyGlobalVariable").AsGlob();
+
 While Editor IDs are not strictly unique this method never returns more than one form. In the event when two forms share the same Editor ID the form loaded or created last will be returned.
 
 ### Math
