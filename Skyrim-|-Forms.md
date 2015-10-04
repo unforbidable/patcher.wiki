@@ -2,7 +2,7 @@ The following forms are supported for game The Elder Scrolls: Skyrim.
 
 Beside form type specific properties and methods the following properties and methods are available to every form type:
 * `readonly uint FormId` - Form ID associated with this form.
-* `var As*()` - Converts a form of unknown type to a specific form. It will return `null` if the type of the unknown form is not the requested type.
+* `var As*()` - Converts a form of unknown type to a specific form. It will return `null` if the actual type of the unknown form is not the same as the requested type.
 
 Specific forms:
 * [FLST](Skyrim | Forms | FLST) - Form List
