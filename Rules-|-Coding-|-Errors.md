@@ -5,9 +5,9 @@ Compile errors may appear during rule compilation, i.e. when rules are loaded. A
 
     Rule compilation error at line 103: The name 'XYZ' does not exist in the current context.
 
-The line number (`103` in example above) refers to the line in the generated rule source code where the error occurred - not your XML source file. To see the rule source code in the console it is necessary to enable fine console logging using the following program [option](Options) 
+The line number (`103` in example above) refers to the line in the generated rule source code where the error occurred - not your XML source file. To see the rule source code in the console it is necessary to enable fine console logging using the following program [option](Options):
 
-    --consoleloglevel=4` 
+    --consoleloglevel=4
 
-or simply view the log file. The rule source code will have appeared above the error then.
+The rule source code will have appeared above the error then. Alternatively, it is possible to view the rule source code by opening the log file.
 
