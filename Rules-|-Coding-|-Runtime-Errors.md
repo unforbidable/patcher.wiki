@@ -4,7 +4,7 @@ Run-time errors appear during rule execution. The following error or similar wil
 
 The error message includes the location and name of the rule if the rule that caused the error had been given a name. Even rules without name can be identified used the number after the rule file name and the first `@` symbol. `0` in the example above refers to the first (topmost) rule in the rule file.
 
-Run-time errors might prove a little difficult to solve. What should help tremendously is the error stack trace (method call history) which will appear below the error message when `fine` console logging is enabled. To enable `fine` console logging the tools needs to be run with the following [option](Options):
+Run-time errors might prove a little difficult to solve. What might help is the error stack trace (method call history) which will appear below the error message when `fine` console logging is enabled. To enable `fine` console logging the tools needs to be run with the following [option](Options):
 
     --consoleloglevel=4
 
@@ -16,4 +16,8 @@ The stack trace will be written to the log file regardless of whether this optio
     at Patcher.Rules.RuleRunner.Run() in ...\src\Patcher\Rules\RuleRunner.cs:line 36
     at Patcher.Rules.RuleEngine.Run() in ...\src\Patcher\Rules\RuleEngine.cs:line 97
 
-The most telling piece of information is probably `Patcher.Rules.Compiled.Rule.Insert_8` which tells you the error has occurred in when the 9th `insert` operation of a rule. Which rule caused the error is apparent from the error message itself, i.e. `My_Rule` in the example above.
+The most telling piece of information is probably `Patcher.Rules.Compiled.Rule.Insert_8` which tells you the error has occurred in when the 9th `insert` operation of the rule. Which rule caused the error is apparent from the error message itself, i.e. `My_Rule` in the example above as explained earlier.
+
+Sometimes it is very difficult to know exactly what is going on in a complex rule code and that's where the `Debug` helper class comes in. The class provides `Debug.Message()` method that allows an arbitrary text to be printed in the console and also `Debug.Assert()` method which will stop the rule execution unless a condition is met. Consider the following code:
+
+    
