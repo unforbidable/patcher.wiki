@@ -23,7 +23,7 @@ The expression may consist of several operands and logical operators such as `!`
     Source.Name.Contains("Iron") &amp;&amp; Source.HasKeyword("WeaponTwoHanded")
     </where>
 
-Performance cost of `where` methods should be considered because it will be called for each form of the queried type. Note that the engine will optimize some expressions that check only a single indexed property, such as `Source.EditorId == "..."`.
+> TIP: Performance cost of `where` methods should be considered because it will be called for each form of the queried type. Note that the engine will optimize some expressions that check only a single indexed property, such as `Source.EditorId == "..."`.
 
 ### Select
 `select` element is compiled into a method that has a single parameter `Source` and returns no value.  `Source` parameter represents the form that has met the criteria of the rule.
