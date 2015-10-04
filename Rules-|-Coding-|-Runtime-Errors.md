@@ -39,6 +39,6 @@ Note that this concept should be used to find errors in rule code only and norma
     else
       ; // Do something else if armor was not found
 
-After all, `Debug` helper functionality is disabled by default so relying on it for any other purpose than to troubleshoot a rule code is not possible. Use the `--debug` [option](Options) to enable debug mode a specific rule as follows:
+After all, `Debug` helper functionality is disabled by default so relying on it for any other purpose than to troubleshoot a rule code is not possible. Use the `--debug` [option](Options) to enable debug mode for a specific rule as follows:
 
     patcher --debug="Test.esp/10-myrules.rules"
