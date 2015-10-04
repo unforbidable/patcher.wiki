@@ -1,5 +1,19 @@
-Run-time errors appear during rule execution and look something list this:
+Run-time errors appear during rule execution. The following error or similar will occur if you try to add a `null` form to a `FLST` (Form List) form:
 
-An error occurred while executing rule Test.esp/10-myrules.rules@0@My_Rule: Argument cannot be null.
+    An error occurred while executing rule Test.esp/10-myrules.rules@0@My_Rule: Argument cannot be null.
 
-Run-time errors might prove a little difficult to solve. What should help tremendously is the error stack trace (method call history) which will appear below the error message when fine console logging is enabled.
+The error message includes the location and name of the rule if the rule that caused the error had been given a name. Even rules without name can be identified used the number after the rule file name and the first `@` symbol. `0` in the example above refers to the first (topmost) rule in the rule file.
+
+Run-time errors might prove a little difficult to solve. What should help tremendously is the error stack trace (method call history) which will appear below the error message when `fine` console logging is enabled. To enable `fine` console logging the tools needs to be run with the following [option](Options):
+
+    --consoleloglevel=4
+
+The stack trace will be written to the log file regardless of whether this option is used or not. A stack trace might look something like this:
+
+    at Patcher.Rules.Proxies.FormListProxy.Add(IFormProxy item) in ...\src\Patcher\Rules\Proxies\FormListProxy.cs:line 22
+    at Patcher.Rules.Compiled.Rule.Insert_8(Object __Source, Object __Target)
+    at Patcher.Rules.RuleRunner.DoInserts(FormProxy sourceProxy) in ...\src\Patcher\Rules\RuleRunner.cs:line 140
+    at Patcher.Rules.RuleRunner.Run() in ...\src\Patcher\Rules\RuleRunner.cs:line 36
+    at Patcher.Rules.RuleEngine.Run() in ...\src\Patcher\Rules\RuleEngine.cs:line 97
+
+The most telling piece of information is probably `Patcher.Rules.Compiled.Rule.Insert_8` which tells you the error has occurred in when the 9th `insert` operation of a rule. Which rule caused the error is apparent from the error message itself, i.e. `My_Rule` in the example above.
