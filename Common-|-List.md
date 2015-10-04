@@ -11,6 +11,7 @@ In addition `list` of forms provides the following methods:
 * `void Add(string editorId)` - Adds a form with given `editorId` to the `list`. 
 * `bool Remove(string editorId)` - Removes a form with given `editorId` to the `list`.
 
+##### Iteration
 Items in a `list` can be iterated using the `foreach` statement:
 
     // Tag all armatures used by this armor
@@ -20,6 +21,7 @@ Items in a `list` can be iterated using the `foreach` statement:
       armature.Tag("Used by armor: " + armor.Name);
     }
 
+##### Removing items during an iteration
 Items can be removed from a `list` during an iteration like so:
 
     // Remove an unwanted effect from a consumable (referred by Target)
@@ -30,13 +32,15 @@ Items can be removed from a `list` during an iteration like so:
         Target.Effects.Remove(effect);
     }
 
+##### Removing forms without an iteration
 Forms can be removed from a `list` without an iteration like so:
 
     var armature = Forms.Find("BanditCuiras1AA");
     // Target is a Fur armor (ARMO)
     Target.Armatures.Remove(armature);
 
-Alternatively, forms can be removed (and added) from a `list` by their Editor ID like so:
+##### Adding and removing forms by their Editor ID
+Alternatively, forms can be removed and added from a `list` by their Editor ID like so:
 
     // Target is a Fur armor (ARMO)
     Target.Armatures.Remove("BanditCuiras1AA");
