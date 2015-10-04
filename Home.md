@@ -1,4 +1,4 @@
-This tool that allows automatic creation of plugin files according to predefined [rules](Rules).
+This tool allows automatic creation of plugin files according to predefined [rules](Rules) provided either by the user or a third party.
 
 Rules are stored in XML files located in the Data folder and consist largely of C# source [code](Rules | Coding) that is compiled and executed at run-time.
 
