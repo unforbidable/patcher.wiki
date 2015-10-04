@@ -4,6 +4,8 @@ Each method has parameter `Source` and some also have parameter `Target`. Which 
 
 Beside normal [C# language features](Rules | Coding | Basics) several predefined [classes and methods](Rules | Coding | Helpers) can be used from any of the methods. It is not permitted to directly use general classes that are part of .NET Framework, however.
 
+See [errors](Rules | Coding | Errors) for some common errors one might encounter when compiling or running rules.
+
 ### Where
 `where` element is compiled into a method that has a single parameter `Source` and returns `true` or `false`. `Source` parameter represents the form that is being evaluated.
 
