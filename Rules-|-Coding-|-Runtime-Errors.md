@@ -31,7 +31,7 @@ Sometimes it is very difficult to know exactly what is going on in a complex rul
 
 Using `Debug.Assert()` is basically making sure the program will stop as soon as it detects something what should have been right is wrong.
 
-Note that this concept should be used to find errors in rule code only and normal condition statement such as `if` should be used instead when appropriate:
+Note that this concept should be used to find errors in rule code only and standard conditional statements such as `if` should be used instead when appropriate:
 
     var armor = Forms.Find("ArmorBanditCuirass0").AsArmo();
     if (armor != null)
