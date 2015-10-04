@@ -6,7 +6,7 @@ Beside specific form type properties and methods the following properties and me
 
 `*` stands for a 4-letter form type name with the first letter capitalized, such as `AsGlob()` which will try to use a generic form as a `GLOB` from.
 
-Forms of generic type are retrieved by the [helper](Rules | Coding | Helpers) function `Forms.Find()` and by iterating a `list` of generic forms (such as list of forms associated with a Form List form `FLST`).
+Forms of generic type are retrieved by the [helper](Rules | Coding | Helpers) function `Forms.Find()` and by iterating a `list` of generic forms, such as list of forms associated with a Form List form (`FLST`).
 
 Supported form types:
 * [FLST](Skyrim | Forms | FLST) - Form List
