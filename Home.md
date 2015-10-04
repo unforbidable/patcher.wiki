@@ -6,7 +6,4 @@ The tool is a console application and accepts several command line [options](Opt
 
     patcher --data="C:\Program Files\Steam\steamapps\common\skyrim\Data"
 
-Note that the tool can only override or copy the kind of forms it supports. Supported forms for [The Elder Scrolls V: Skyrim](Skyrim | Forms) so far are: 
-* GLOB
-* GMST
-* KYWD
+Note that the tool can only override or copy the kind of forms it supports. Supported forms for The Elder Scrolls V: Skyrim are listed [here](Skyrim | Forms).
