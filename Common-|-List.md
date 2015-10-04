@@ -30,7 +30,7 @@ Forms can be removed from a list without an iteration like so:
     // Target is a Fur armor (ARMO)
     Target.Armatures.Remove(armature);
 
-Alternatively, forms can be removed from a list by their EditorID like so:
+Alternatively, forms can be removed from a list by their Editor ID like so:
 
     // Target is a Fur armor (ARMO)
     Target.Armatures.Remove("BanditCuiras1AA");
