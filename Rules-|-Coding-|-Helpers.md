@@ -3,7 +3,7 @@ Following classes and methods may be used from inside of rule methods.
 ### Forms
 This class provides methods that retrieve forms.
 
-    var FindForm(string editorId)
+    var Forms.Find(string editorId)
 
 Finds and returns a form with the specified Editor ID or null if no such for exists. The returned form is that of unknown type and only general form properties are available (such as `FormId`). To convert the returned form to a know type use the appropriate type casting method (such as `AsGlob()`).
 
