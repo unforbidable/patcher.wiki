@@ -1,4 +1,4 @@
-There is several kinds of lists that share the same functionality and differ only in the kind of item they contain. Lists may contain primitive values such is `int` or `sting`, forms of mixed or a specific type, and various structures.
+There is several kinds of lists that share the same functionality and differ only in the kind of item they contain. Lists may contain primitive values (such is `int` or `sting`), forms of mixed or a specific type, and various structures (such as `Effect` entries in `ALCH` forms).
 
 Methods and properties:
 * `int Count` - Gets the number of items in the list.
