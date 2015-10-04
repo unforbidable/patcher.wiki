@@ -11,6 +11,7 @@ Lists can be iterated using the `foreach` statement:
     // Tag all armatures used by this armor
     foreach (var armature in armor.Armatures)
     {
+      // Cannot edit armature but we can tag it for further processing
       armature.Tag("Used by armor: " + armor.Name);
     }
 
