@@ -4,5 +4,8 @@ Beside form type specific properties and methods the following properties and me
 * `readonly uint FormId` - Form ID associated with this form.
 * `var As*()` - Converts a form of unknown type to a specific form. It will return `null` if the type of the unknown form is not the requested type.
 
-Implemented forms:
-[GLOB](Skyrim | Forms | GLOB) - Global Variable
+Specific forms:
+* [FLST](Skyrim | Forms | FLST) - Form List
+* [GLOB](Skyrim | Forms | GLOB) - Global Variable
+* [GMST](Skyrim | Forms | GMST) - Game Setting
+* [KYWD](Skyrim | Forms | KYWD) - Keyword
