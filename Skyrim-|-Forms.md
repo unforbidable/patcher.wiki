@@ -1,10 +1,13 @@
 The following forms are supported for game The Elder Scrolls: Skyrim.
 
+Beside form type specific properties and methods the following properties and methods are available to every form type:
+* `readonly uint FormId` - Form ID associated with this form
+* `var AsGlob()` - Converts a form of unknown type to GLOB form.
+
 ### GLOB
 GLOB forms represent Global Variables.
 
-Properties:
-* `readonly uint FormId` - Form ID associated with this form
+Glob properties:
 * `string EditorId` - Editor ID associated with this form
 * `char Type` - Type of the value
 * `dynamic Value` - The value of this Game Setting
