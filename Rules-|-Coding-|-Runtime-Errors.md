@@ -6,7 +6,7 @@ The error message includes the location and name of the rule if the rule that ca
 
 Run-time errors might prove a little difficult to solve. What might help is the error stack trace (method call history) which will appear below the error message when `fine` console logging is enabled. To enable `fine` console logging the tools needs to be run with the following [option](Options):
 
-    --consoleloglevel=4
+    patcher --consoleloglevel=4
 
 The stack trace will be written to the log file regardless of whether this option is used or not. A stack trace might look something like this:
 
@@ -20,4 +20,25 @@ The most telling piece of information is probably `Patcher.Rules.Compiled.Rule.I
 
 Sometimes it is very difficult to know exactly what is going on in a complex rule code and that's where the `Debug` helper class comes in. The class provides `Debug.Message()` method that allows an arbitrary text to be printed in the console and also `Debug.Assert()` method which will stop the rule execution unless a condition is met. Consider the following code:
 
-    
+    // Find form ArmorBanditCuirass0
+    var form = Forms.Find("ArmorBanditCuirass0");
+    Debug.Assert(form != null, "ArmorBanditCuirass0 was NOT found!");
+    // Convert to form of type ARMO
+    var armor = form.AsArmo();
+    Debug.Assert(armor != null, "ArmorBanditCuirass0 is NOT an armor!");
+    // Only now you can access armor properties such as ArmorRating
+    Debug.Message("Armor rating is " + armor.ArmorRating);
+
+Using `Debug.Assert()` is basically making sure the program will stop as soon as it detects something what should have been right is wrong.
+
+Note that this concept should be used to find errors in rule code only and normal condition statement such as `if` should be used instead when appropriate:
+
+    var armor = Forms.Find("ArmorBanditCuirass0").AsArmo();
+    if (armor != null)
+      ; // Do something if armor was found
+    else
+      ; // Do something else if armor was not found
+
+After all, `Debug` helper functionality is disabled by default so relying on it for any other purpose than to troubleshoot a rule code is not possible. Use the `--debug` [option](Options) to enable debug mode a specific rule as follows:
+
+    patcher --debug="Test.esp/10-myrules.rules"
