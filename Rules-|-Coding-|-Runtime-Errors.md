@@ -16,7 +16,7 @@ The stack trace will be written to the log file regardless of whether this optio
     at Patcher.Rules.RuleRunner.Run() in ...\src\Patcher\Rules\RuleRunner.cs:line 36
     at Patcher.Rules.RuleEngine.Run() in ...\src\Patcher\Rules\RuleEngine.cs:line 97
 
-The most telling piece of information is probably `Patcher.Rules.Compiled.Rule.Insert_8` which tells you the error has occurred in when the 9th `insert` operation of the rule. Which rule caused the error is apparent from the error message itself, i.e. `My_Rule` in the example above as explained earlier.
+The most telling piece of information is probably `Patcher.Rules.Compiled.Rule.Insert_8` which tells you the error occurred while executing the 9th `insert` operation of the rule. Which rule caused the error is apparent from the error message itself, i.e. `My_Rule` in the example above as explained earlier.
 
 Sometimes it is very difficult to know exactly what is going on in a complex rule code and that's where the `Debug` helper class comes in. The class provides `Debug.Message()` method that allows an arbitrary text to be printed in the console and also `Debug.Assert()` method which will stop the rule execution unless a condition is met. Consider the following code:
 
