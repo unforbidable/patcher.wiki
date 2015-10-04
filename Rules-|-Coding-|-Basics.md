@@ -28,3 +28,7 @@ Keyword `var` allows the variable type to be inferred from the type of the value
     myVariable = 42;
 
 So, the type of a variable is decided with its first value assignment (when it is declared), and it cannot be changed later.
+
+> TIP: Use descriptive variable names as opposed to short ones or even acronyms.
+
+> STYLE: Consider naming variables using *camelCase* style, capitalizing the first letter of each word except the first.
