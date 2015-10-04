@@ -15,7 +15,7 @@ The following one-liner can be used to find a form of a specific type, i.e. `GLO
 
 While Editor IDs are not strictly unique this method never returns more than one form. In the event when two forms share the same Editor ID the form loaded or created last will be returned.
 
-While any form can be retrieved this way, they cannot be modified. They can only be evaluated or assigned as a reference or its parts copied to the `Target` form. 
+While any form can be retrieved this way, they cannot be modified, just like the `Source` form. They can only be tagged, evaluated or assigned as a reference or its parts copied to the `Target` form. 
 
 ### Math
 This class provides some handy mathematical functions.
