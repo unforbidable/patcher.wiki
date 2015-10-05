@@ -1,4 +1,4 @@
-For this tool to do anything what-so-ever you need to provide some instructions, i.e. rules. You can download rules shared by others or you can write your own. This page will cover how to start with the latter.
+For this tool to do anything what-so-ever you need to provide some instructions, i.e. rules. You can download rules shared by others or you can write your own. This page hopes to help to get start with the latter.
 
 ##### 1. Pick a Rule Folder
 Choose a rule folder and create it if it doesn't exist. The rule folder `default` is usually where third party rules (added by other mods) are placed and the tool will load rules from this folder unless told otherwise.
