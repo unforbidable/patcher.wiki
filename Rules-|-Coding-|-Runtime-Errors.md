@@ -31,7 +31,7 @@ Sometimes it is very difficult to know exactly what is going on in a complex rul
     // Only now you can access armor properties such as ArmorRating
     Debug.Message("Armor rating is " + armor.ArmorRating);
 
-Using `Debug.Assert()` is basically making sure the program will stop as soon as it detects something what should have been right is wrong.
+Using `Debug.Assert()` is basically making sure the program will stop as soon as it detects something what should have been is not.
 
 Note that this concept should be used to find errors in rule code only and standard conditional statements such as `if` should be used instead when appropriate:
 
@@ -43,4 +43,4 @@ Note that this concept should be used to find errors in rule code only and stand
 
 After all, `Debug` helper functionality is disabled by default so relying on it for any other purpose than to troubleshoot a rule code is not possible. Use the `--debug` [option](Options) to enable debug mode for a specific rule as follows:
 
-    patcher --debug="Test.esp/10-myrules.rules"
+    patcher --debug="Test.esp/10-my.rules"
