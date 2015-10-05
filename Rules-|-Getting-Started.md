@@ -69,6 +69,19 @@ Element `from` specifies which type of form the rule will consider, i.e. `GMST`.
 
 Element `where` specifies the condition the forms must meet. `Source` refers to each form that is being evaluated.
 
-And finally element `update` specifies how the form (or forms) will be changed. When updating, `Target` refers to the exact copy of the `Source` (original) form. Updating a form means that it will be overridden by the generated plugin.
+And finally element `update` specifies how the form (or forms) will be modified. When updating, `Target` refers to an exact copy of the `Source` (original) form. Updating a form means that it will be overridden by the generated plugin.
 
 Save your rule file again.
+
+##### 6. Run the Tool
+Before you run the tool look at the rule you wrote one more time, specifically at the following line:
+
+    Debug.Message("Rule updated form " + Source);
+
+This line will print information about the form (or forms) that was updated in the console, as long as debugging is enabled for the rule. When debugging is disable this line will do absolutely nothing at all. You can enable debugging for a specific rule file, for a specific plugin or for everything, using `--debug` [option](Options).
+
+When making rules, it's a good idea to enable fine console logging, using `--min
+
+Now run the tool, enabling debug mode for all rules associated with your `Dummy.esp` plugin:
+
+    patcher --debug=Dummy.esp
