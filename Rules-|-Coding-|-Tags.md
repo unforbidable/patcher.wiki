@@ -4,13 +4,25 @@ A rule can modify only the form (or forms) that matched the condition of the rul
       <name>Tag base effects</name>
       <from>ALCH</form>
       <where>
+        // Find the FireBrandWine potion
         Source.EditorId == "FireBrandWine"
       </where>
       <select>
+        // Tag each base effects it is using
         foreach (var effect in Source.Effects)
-          effect.BaseEffect.Tag("BaseEffectUsedByFireBrandWine");
+          effect.BaseEffect.Tag("MagicEffectUsedByFireBrandWine");
       </select>
     </rule>
     <rule>
-      <name>
+      <name>Add keyword to Magic Effects Used By FireBrandWine</name>
+      <from>MGEF</from>
+      <where>
+        // Find magic effects tagged by the previous rule
+        Source.HasTag("MagicEffectUsedByFireBrandWine")
+      </where>
+      <update>
+        // Add keyword to each magic effect
+        Target.Keywords.Add("UsedByFireBrandWineKeyword");
+      </update>
     </rule>
+
