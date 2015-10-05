@@ -49,22 +49,26 @@ In order to keep things simple let us create a rather simple rule that will chan
     <rule>
       <name>Change fBribeScale</name>
       <description>Set fBribeScale to 1.5</description>
-      <from>
-        // The rule will consider only Game Setting (GMST) forms
-        GMST
-      </from>
+      <from>GMST</from>
       <where>
         // Look for a form with Editor ID equal to "fBribeScale"
-        // The update operation below will be performed on which ever forms match the following condition
-        // Source refers to each form that is being evaluated
         Source.EditorId == "fBribeScale"
       </where>
       <update>
-        // Updating a form means that it will be overridden by the generated plugin
-        // When updating Target refers to the exact copy of the Source form, 
-        //   meaning there is no need to set the Editor ID
         // Set the value of game setting that matched the condition above
         Target.Value = 1.5f;
         Debug.Message("Rule updated form " + Source);
       </update>
     </rule>
+
+> TIP: Consider giving each rule a name and description, and comment the source code to humor whoever is going to figure out what exactly is the rule supposed to do. Because that might be you.
+
+Elements `name` and `description` are optional but keep in mind naming rules will help when troubleshooting them.
+
+Element `from` specifies which type of form the rule will consider, i.e. `GMST`.
+
+Element `where` specifies the condition the forms must meet. `Source` refers to each form that is being evaluated.
+
+And finally element `update` specifies how the form (or forms) will be changed. When updating, `Target` refers to the exact copy of the `Source` (original) form. Updating a form means that it will be overridden by the generated plugin.
+
+Save your rule file again.
