@@ -1,4 +1,4 @@
-Following classes and methods may be used from inside of rule methods.
+Following classes and methods may be used in the source code of rule methods.
 
 ### Forms
 This class provides methods that retrieve forms.
