@@ -22,7 +22,7 @@ The expression may consist of several operands and logical operators such as `!`
 ### Select
 `select` element is compiled into a method that has a single parameter `Source` and returns no value.  `Source` parameter represents the form that has met the criteria of the rule.
 
-This operation does not make any actual changes to the form, i.e. it does not override or copy the form. The following example demonstrates a `select` element that adds a tag to the form:
+This operation does not make any actual changes to the form, i.e. it does not override or copy the form. The following example demonstrates a `select` element that adds a [tag](Rules | Coding | Tags) to the form:
 
     <select>
     Source.Tag("WillProcessLater");
