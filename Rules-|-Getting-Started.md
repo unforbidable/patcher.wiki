@@ -90,6 +90,6 @@ If you chose a rule folder other than `default`, such as `testing`, run the tool
 
     patcher --rules=testing --debug=Dummy.esp --consoleloglevel=4
 
-And there you go!
+And there you go! If all went well there is a new plugin file named `Patcher-default.esp` (or `Patcher-testing.esp`) in your data folder.
 
 > TIP: Consider creating a .bat file that will run the tool with frequently used options.
