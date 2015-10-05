@@ -30,7 +30,7 @@ Method `AsArmo()` filters the list to forms that are of type `ARMO` and method `
 
 > TIP: Consider using list filters such as `Where` as much as possible and avoid iterating huge list when you know you only need a more specific list of forms in advance.
 
-While any form can be retrieved with the help of the Forms class, remember they cannot be modified. They can only be tagged, evaluated or assigned as a reference or its parts copied to the `Target` form. 
+While any form can be retrieved with the help of the Forms class, remember they cannot be modified. They can only be tagged or assigned as a reference or its parts copied to the properties of the `Target` form. 
 
 ### Math
 This class provides some handy mathematical functions.
