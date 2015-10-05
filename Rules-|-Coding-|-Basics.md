@@ -12,13 +12,13 @@ Value assignment always make a copy of the original value and places in to the t
 
     Target = Source;
 
-What happens then is that `Target` refers to the same form as `Source` which means `Target` form can no longer be edited. The following assignment will work as intended, however, which is that it will copy all `Effects` from one Consumable to another (`ALCH`).
+What happens then is that `Target` refers to the same form as `Source` which means `Target` form can no longer be edited. The following assignment will work as intended, however, which is that it will copy all `Effects` from one Consumable (`ALCH`) to another.
 
     Target.Effects = Source.Effects;
 
-> TIP: Keep in mind lists and data structures are copied on assignment and try not copy them to temporary local variable unnecessarily.
+> TIP: Keep in mind lists and data structures are copied on assignment so avoid copying them to temporary local variable unnecessarily.
 
-### Variables
+### Local Variables
 `Source` and `Target` are variables that refer to forms. `Source` refers to the form being queried or read from and `Target` refers to the form that is being overridden or created. They are special variables provided by the engine that should never be reassigned.
 
 New local variables can be declared, such as `myVariable` in the following construct:
@@ -33,4 +33,4 @@ In other words, the type of a variable is decided with its first value assignmen
 
 > TIP: Use descriptive variable names as opposed to short ones or even acronyms.
 
-> TIP: Consider naming variables following the *camelCase* style, capitalizing the first letter of each word except the first word. This will help you distinguish local variables from special variables `Target` and `Source`, properties, methods and helper classes that follow the *PascalStyle*, capitalizing the first letter of every word.
+> TIP: Consider naming local variables following the *camelCase* style, capitalizing the first letter of each word except the first word. This will help you distinguish local variables from special variables `Target` and `Source`, properties, methods and helper classes that follow the *PascalStyle*, capitalizing the first letter of every word.
