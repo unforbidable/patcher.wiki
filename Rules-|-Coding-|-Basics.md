@@ -8,15 +8,13 @@ The most common statement is value assignment. The following code assigns a new 
     Target.EditorId = "MyNewForm";
     Target.Color = Source.Color;
 
-Value assignment always make a copy of the original value and places in to the target variable or property, be it a number, `string`, an arbitrary data structure or a whole [list](Common | List). Because form variables (including `Source` and `Target`) are actually references to forms, when assigned only the references is copied and not the whole form. That is why the following assignment will NOT copy data of the `Source` form into the `Target` form:
+When properties are assigned a copy of the original value is created, be it a number, `string`, an arbitrary data structure or a whole [list](Common | List). Because form variables (including `Source` and `Target`) are actually references to forms, when assigned only the references is copied and not the whole form. That is why the following assignment will NOT copy data of the `Source` form into the `Target` form:
 
     Target = Source;
 
 What happens then is that `Target` refers to the same form as `Source` which means `Target` form can no longer be edited. The following assignment will work as intended, however, which is that it will copy all `Effects` from one Consumable (`ALCH`) to another.
 
     Target.Effects = Source.Effects;
-
-> TIP: Keep in mind lists and data structures are copied on assignment so avoid copying them to temporary local variable unnecessarily.
 
 ### Local Variables
 `Source` and `Target` are variables that refer to forms. `Source` refers to the form being queried or read from and `Target` refers to the form that is being overridden or created. They are special variables provided by the engine that should never be reassigned.
