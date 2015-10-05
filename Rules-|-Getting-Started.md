@@ -82,7 +82,7 @@ This line will print information about the form (or forms) that was updated in t
 
 Also, when making rules, it's a good idea to specify the most verbose console logging, using `--consoleloglevel` [option](Option).
 
-Now run the tool, enabling debug mode for all rules associated with your `Dummy.esp` plugin:
+Now run the tool, enabling debug mode for all rules associated with your `Dummy.esp` plugin and setting the most verbose console logging:
 
     patcher --debug=Dummy.esp --consoleloglevel=4
 
@@ -91,3 +91,5 @@ If you chose a rule folder other than `default`, such as `testing`, run the tool
     patcher --rules=testing --debug=Dummy.esp --consoleloglevel=4
 
 And there you go!
+
+> TIP: Consider creating a .bat file that will run the tool with frequently used options.
