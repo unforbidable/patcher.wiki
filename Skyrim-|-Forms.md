@@ -2,6 +2,8 @@ The following forms are supported for game The Elder Scrolls: Skyrim.
 
 Beside specific form type properties and methods the following properties and methods are available to every form type, including generic type forms:
 * `readonly uint FormId` - Form ID associated with this form.
+* `void Tag(string tag)` - Tag the form with a text `tag`.
+* `bool HasTag(string tag)` - Check whether the form has been tagged with text `tag`.
 * `var As*()` - Tries to cast a form of generic type to a specific form type. Method will return `null` if the actual type of the form is not the same as the requested type.
 
 `*` stands for a 4-letter form type name with the first letter capitalized, such as `AsGlob()` which will try to use a generic form as a `GLOB` from.
