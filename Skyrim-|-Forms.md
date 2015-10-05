@@ -6,7 +6,7 @@ Beside specific form type properties and methods the following properties and me
 * `bool HasTag(string tag)` - Check whether the form has been [tagged](Rules | Coding | Tags) with text `tag`.
 * `var As*()` - Tries to cast a form of generic type to a specific form type. Method will return `null` if the actual type of the form is not the same as the requested type.
 
-`*` stands for a 4-letter form type name with the first letter capitalized, such as `AsGlob()` which will try to use a generic form as a `GLOB` from.
+`*` stands for a 4-letter form type name with the first letter capitalized, such as `AsGlob()` which will try to cast a generic form to a `GLOB` from.
 
 Forms of generic type are retrieved by the [helper](Rules | Coding | Helpers) function `Forms.Find()` and by iterating a `list` of generic forms, such as list of forms associated with a Form List form (`FLST`).
 
