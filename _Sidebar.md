@@ -1,6 +1,7 @@
 * [Home](Home)
 * [Options](Options)
 * [Rules](Rules)
+  * [Getting Started](Rules | Getting Started)
   * [Coding](Rules | Coding)
     * [Methods](Rules | Coding | Methods)
     * [Basics](Rules | Coding | Basics)
