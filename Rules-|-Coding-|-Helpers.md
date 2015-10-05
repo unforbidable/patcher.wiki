@@ -15,7 +15,16 @@ The following one-liner can be used to find and cast a form of a specific type, 
 
 While Editor IDs are not strictly unique this method never returns more than one form. In the event when two forms share the same Editor ID the form loaded or created last will be returned.
 
-While any form can be retrieved this way, they cannot be modified, just like the `Source` form. They can only be tagged, evaluated or assigned as a reference or its parts copied to the `Target` form. 
+    list Forms.FindAll();
+    list Forms.FindAllHavingTag(string tag);
+
+This set of methods return a list of forms. `Forms.FindAll()` retrieves every single form while `Forms.FindAllHavingTag()` retrieves any form that has been tagged with a certain tag. A returned list of forms may be empty, but never `null`.
+
+Method `Forms.FindAll()` will retrieve a huge number of forms and on its own is not very practical. It is used as a starting point in a scheme to retrieve a very specific set of forms. Consider the following one-liner that will retrieve a list armors that have keyword `ArmorLight`:
+
+  
+
+While any form can be retrieved with the help of the Forms class, they cannot be modified. They can only be tagged, evaluated or assigned as a reference or its parts copied to the `Target` form. 
 
 ### Math
 This class provides some handy mathematical functions.
