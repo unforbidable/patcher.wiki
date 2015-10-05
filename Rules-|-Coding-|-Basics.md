@@ -8,7 +8,7 @@ The most common statement is value assignment. The following code assigns a new 
     Target.EditorId = "MyNewForm";
     Target.Color = Source.Color;
 
-Value assignment always make a copy of the original value and places in to the target variable or property, be it a number, `string` or some structure of data or a whole [list](Common | List). Because form variables (including `Source` and `Target`) are actually references to forms, when assigned only the references is copied and not the whole form. That is why the following assignment will NOT copy data of the `Source` form into the `Target` form:
+Value assignment always make a copy of the original value and places in to the target variable or property, be it a number, `string`, an arbitrary data structure or a whole [list](Common | List). Because form variables (including `Source` and `Target`) are actually references to forms, when assigned only the references is copied and not the whole form. That is why the following assignment will NOT copy data of the `Source` form into the `Target` form:
 
     Target = Source;
 
