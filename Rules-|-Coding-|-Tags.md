@@ -38,7 +38,8 @@ Forms tagged in one rule can also be used as references in another rule. The fol
         // Copy the list of tagged forms to the form list
         Target.Forms = Forms.FindAllHavingTag("MagicEffectUsedByFireBrandWine");
         // Print a helpful message
-        Debug.Message("Added " + Target.Forms.Count + " effects to new form list " + Target);
+        Debug.Message("Added " + Target.Forms.Count + 
+          " effects to new form list " + Target);
       </insert>
     </rule>
 
