@@ -1,4 +1,4 @@
-Compiler errors may appear during rule compilation, i.e. when rules are loaded. An error (red text) will appear in the console similar to example below:
+Compiler errors may appear during rule compilation right after rule files were loaded. An error (red text) will appear in the console similar to example below:
 
     Rule compilation error in file '...' at line 103: The name 'XYZ' does not exist in the current context.
 
