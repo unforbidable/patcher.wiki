@@ -4,6 +4,7 @@
   * [Coding](Rules | Coding)
     * [Methods](Rules | Coding | Methods)
     * [Basics](Rules | Coding | Basics)
+    * [Tags](Rules | Coding | Tags)
     * [Helpers](Rules | Coding | Helpers)
     * [Compiler Errors](Rules | Coding | Compiler Errors)
     * [Run-time Errors](Rules | Coding | Runtime Errors)
