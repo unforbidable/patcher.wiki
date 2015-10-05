@@ -20,11 +20,17 @@ While Editor IDs are not strictly unique this method never returns more than one
 
 This set of methods return a list of forms. `Forms.FindAll()` retrieves every single form while `Forms.FindAllHavingTag()` retrieves any form that has been tagged with a certain tag. A returned list of forms may be empty, but never `null`.
 
-Method `Forms.FindAll()` will retrieve a huge number of forms and on its own is not very practical. It is used as a starting point in a scheme to retrieve a very specific set of forms. Consider the following one-liner that will retrieve a list armors that have keyword `ArmorLight`:
+Method `Forms.FindAll()` will retrieve a huge number of forms and on its own is not very practical and and working with such a huge list is not very effective. This method is used as a starting point in a chain of filters that is used to retrieve a very specific set of forms. Consider the following one-liner that will retrieve a list armors that have armor rating greater than `100`:
 
-  
+    var lightArmors = Forms.FindAll().AsArmo().Where(a => a.ArmorRating > 100);
 
-While any form can be retrieved with the help of the Forms class, they cannot be modified. They can only be tagged, evaluated or assigned as a reference or its parts copied to the `Target` form. 
+Method `AsArmo()` filters the list to forms that are of type `ARMO` and method `Where` applies another filter based on condition `a.ArmorRating > 100`. The result is a much more specific list of forms of known type, i.e. `ARMO`, that should be much more fun to work with.
+
+> TIP: Do not hesitate to use the method `Forms.FindAll()` even if you know you will end up with a list containing only a handful of forms once all filers are applied. This methods never actually works with a huge list of forms and the final list of forms is created only then when it is assigned to a property of a form (such as `Forms` property of `FLST`) or during a `foreach` iteration.
+
+> TIP: Consider using list filters such as `Where` as much as possible and avoid iterating huge list when you know you only need a more specific list of forms in advance.
+
+While any form can be retrieved with the help of the Forms class, remember they cannot be modified. They can only be tagged, evaluated or assigned as a reference or its parts copied to the `Target` form. 
 
 ### Math
 This class provides some handy mathematical functions.
