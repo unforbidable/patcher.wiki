@@ -1,7 +1,7 @@
 Following classes and methods may be used in the source code of rule methods.
 
 ### Forms
-This class provides methods that retrieve forms.
+`Forms` class provides methods that can be used to retrieve forms.
 
     var Forms.Find(string editorId)
 
@@ -30,10 +30,10 @@ Method `AsArmo()` filters the list to forms that are of type `ARMO` and method `
 
 > TIP: Consider using list filters such as `Where` as much as possible and avoid iterating huge list when you know you only need a more specific list of forms in advance.
 
-While any form can be retrieved with the help of the Forms class, remember they cannot be modified. They can only be tagged or assigned as a reference or its parts copied to the properties of the `Target` form. 
+While any form can be retrieved with the help of the `Forms` class, remember they cannot be modified. They can only be tagged or assigned as a reference or its parts copied to the properties of the `Target` form. 
 
 ### Math
-This class provides some handy mathematical functions.
+`Math` class provides some handy mathematical functions.
 
     int Math.Min(int a, int b)
     short Math.Min(short a, short b)
@@ -48,7 +48,7 @@ Returns either `a` or `b`, whichever is lesser.
 Returns either `a` or `b`, whichever is greater.
 
 ### Debug
-This class provides methods that may assist during rule development and troubleshooting.
+`Debug` class provides methods that may assist during rule development and troubleshooting.
 
     void Debug.Message(string text)
 
