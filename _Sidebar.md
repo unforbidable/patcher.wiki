@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Frequently Asked Questions](FAQ)
+* [FAQ](Frequently Asked Questions)
 * [Options](Options)
 * [Rules](Rules)
   * [Getting Started](Rules | Getting Started)
