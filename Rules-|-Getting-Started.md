@@ -80,8 +80,14 @@ Before you run the tool look at the rule you wrote one more time, specifically a
 
 This line will print information about the form (or forms) that was updated in the console, as long as debugging is enabled for the rule. When debugging is disable this line will do absolutely nothing at all. You can enable debugging for a specific rule file, for a specific plugin or for everything, using `--debug` [option](Options).
 
-When making rules, it's a good idea to enable fine console logging, using `--min
+Also, when making rules, it's a good idea to specify the most verbose console logging, using `--consoleloglevel` [option](Option).
 
 Now run the tool, enabling debug mode for all rules associated with your `Dummy.esp` plugin:
 
-    patcher --debug=Dummy.esp
+    patcher --debug=Dummy.esp --consoleloglevel=4
+
+If you chose a rule folder other than `default`, such as `testing`, run the tool like this, instead:
+
+    patcher --rules=testing --debug=Dummy.esp --consoleloglevel=4
+
+And there you go!
