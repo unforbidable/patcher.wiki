@@ -34,4 +34,4 @@ Use your favorite favorite XML editor and create a new file in rule folder of yo
 
 Make sure the file extension is `.rules`, and not `.xml`. More than one rule file can be created eventually. Rule files will be loaded in the alphabetical order.
 
-> TIP: Consider starting rule names with numbers including leading zeros, i.e. `10` or `05` to make ordering and inserting rule files easier.
+> TIP: Consider starting rule names with numbers including leading zeros, i.e. `10`, `05`, `90` to make ordering and files easier.
