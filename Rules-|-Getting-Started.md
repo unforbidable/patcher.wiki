@@ -43,3 +43,28 @@ Copy the following text into your new file and save the file:
       <!-- Delete this line and place rule elements here! -->
     </rules>
 
+##### 5. Write a Rule 
+In order to keep things simple let us create a rather simple rule that will change a single game setting. Insert the following text between `<rules>` and `</rules>` in your rule file:
+
+    <rule>
+      <name>Change fBribeScale</name>
+      <description>Set fBribeScale to 1.5</description>
+      <from>
+        // The rule will consider only Game Setting (GMST) forms
+        GMST
+      </from>
+      <where>
+        // Look for a form with Editor ID equal to "fBribeScale"
+        // The update operation below will be performed on which ever forms match the following condition
+        // Source refers to each form that is being evaluated
+        Source.EditorId == "fBribeScale"
+      </where>
+      <update>
+        // Updating a form means that it will be overridden by the generated plugin
+        // When updating Target refers to the exact copy of the Source form, 
+        //   meaning there is no need to set the Editor ID
+        // Set the value of game setting that matched the condition above
+        Target.Value = 1.5f;
+        Debug.Message("Rule updated form " + Source);
+      </update>
+    </rule>
