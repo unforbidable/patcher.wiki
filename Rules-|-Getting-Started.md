@@ -27,7 +27,7 @@ If you created a new plugin it should automatically appear at the very bottom of
 
 At the other hand, if you chose the main game plugin (i.e. `Skyrim.esm`) as the designated rule plugin, your rules will be run first before any other rule that might be loaded.
 
-##### 4. Create Your First Rule
+##### 4. Create Your First Rule File
 Use your favorite favorite XML editor and create a new file in rule folder of your designated plugin:
 
     Data\Patcher\rules\default\Dummy.esp\10-my.rules
@@ -35,3 +35,11 @@ Use your favorite favorite XML editor and create a new file in rule folder of yo
 Make sure the file extension is `.rules`, and not `.xml`. More than one rule file can be created eventually. Rule files will be loaded in the alphabetical order.
 
 > TIP: Consider starting rule names with numbers including leading zeros, i.e. `10`, `05`, `90` to make ordering and files easier.
+
+Copy the following text into your new file and save the file:
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <rules>
+      <!-- Delete this line and place rule elements here! -->
+    </rules>
+
