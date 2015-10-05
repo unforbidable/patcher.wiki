@@ -9,6 +9,7 @@
     * [Helpers](Rules | Coding | Helpers)
     * [Compiler Errors](Rules | Coding | Compiler Errors)
     * [Run-time Errors](Rules | Coding | Runtime Errors)
+    * [Bad Ideas](Rules | Coding | Bad Ideas)
   * [Samples](Rules | Samples)
 * Skyrim
   * [Forms](Skyrim | Forms)
