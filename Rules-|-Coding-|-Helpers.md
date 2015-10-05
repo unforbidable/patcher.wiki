@@ -24,11 +24,11 @@ Method `Forms.FindAll()` will retrieve a huge number of forms and on its own is 
 
     var lightArmors = Forms.FindAll().AsArmo().Where(a => a.ArmorRating > 100);
 
-Method `AsArmo()` filters the list to forms that are of type `ARMO` and method `Where` applies another filter based on condition `a.ArmorRating > 100`. The result is a much more specific list of forms of known type, i.e. `ARMO`, that should be much more fun to work with.
+Method `AsArmo()` filters the list to forms that are of type `ARMO` and method `Where()` applies another filter based on condition `a.ArmorRating > 100`. The result is a much more specific list of forms of known type, i.e. `ARMO`, that should be much more fun to work with.
 
 > TIP: Do not hesitate to use the method `Forms.FindAll()` even if you know you will end up with a list containing only a handful of forms once all filers are applied. This methods never actually works with a huge list of forms and the final list of forms is created only then when it is assigned to a property of a form (such as `Forms` property of `FLST`) or during a `foreach` iteration.
 
-> TIP: Consider using list filters such as `Where` as much as possible and avoid iterating huge list when you know you only need a more specific list of forms in advance.
+> TIP: Consider using list filters such as `Where()` as much as possible and avoid iterating huge list when you know in advance you only need a more specific list of forms.
 
 While any form can be retrieved with the help of the `Forms` class, remember they cannot be modified. They can only be tagged or assigned as a reference or its parts copied to the properties of the `Target` form. 
 
