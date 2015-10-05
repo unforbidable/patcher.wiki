@@ -61,7 +61,7 @@ In order to keep things simple let us create a rather simple rule that will chan
       </update>
     </rule>
 
-> TIP: Consider giving each rule a name and description, and comment the source code to humor whoever is going to figure out what exactly is the rule supposed to do. Because that might be you.
+> TIP: Consider giving each rule a name and description, and comment the source code to humor whoever might be going to try to figure out what exactly is the rule supposed to do. Because that might be you.
 
 Elements `name` and `description` are optional but keep in mind naming rules will help when troubleshooting them.
 
