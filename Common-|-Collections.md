@@ -25,7 +25,7 @@ void Remove(string editorId)     // Removes a form with given `editorId` from th
 If no form with the specified `editorId` can be found, an error will occur.
 
 ### Specific Form Collections
-A specific form collection is a collection that may contain only forms of one specific kind. An example is `Keyword Collection` which represents property `Keywords` of an armor form (`ARMO`) and of other forms that can be assigned a keyword i.e. Keyword form (`KYWD`).
+A specific form collection is a collection that may contain only forms of one specific kind. An example of a specific form collection is `Keyword Collection` which represents property `Keywords` of an Armor form (`ARMO`) and of other forms that can be assigned a keyword i.e. Keyword form (`KYWD`).
 
 An attempt to add a 
 
