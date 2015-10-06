@@ -1,6 +1,6 @@
 **Form List** (`FLST`) forms represent an arbitrary list of forms of any kind, not to be confused with forms providing leveled lists.
 
-**Form List** forms inherit methods and properties from `Generic Form` (see [Forms](Common | Forms)) and in adition have the following properties:
+**Form List** forms inherit methods and properties from `Generic Form` (see [Objects](Objects)) and in addition have the following properties:
 ```C#
 string EditorId    // Editor ID associated with this form
 var Forms          // The collection of forms unspecified kind
