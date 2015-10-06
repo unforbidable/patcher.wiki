@@ -15,4 +15,4 @@
 * Skyrim
   * [Forms](Skyrim | Forms)
 * Common
-  * [Lists](Common | Lists)
+  * [Collections](Common | Collections)
