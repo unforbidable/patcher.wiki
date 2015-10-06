@@ -42,7 +42,7 @@ A specific form collection is a collection that may contain only forms of one sp
 
 An attempt to add a form of incompatible form type to a specific form collection will result in an error.
 
-A `Generic Form Collection` can be specialized using a form type filter method into a specific form collection, which is demonstrated by the following code:
+A `Generic Form Collection` can be specialized using a form type filter method, the name of which can be found in the appropriate row in the table of [forms](Forms). This is demonstrated in the following code:
 ```C#
 var allArmors = Forms.FindAll().OfArmo();
 var keywordsFromList = Forms.Find("MyList").AsFlst().Forms.OfKywd();
