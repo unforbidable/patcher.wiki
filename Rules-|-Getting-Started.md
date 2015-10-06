@@ -37,30 +37,30 @@ Make sure the file extension is `.rules`, and not `.xml`. More than one rule fil
 > TIP: Consider starting rule names with numbers including leading zeros, i.e. `10`, `05`, `90` to indicate the order of rule files explicitly.
 
 Copy the following text into your new file and save the file:
-
-    <?xml version="1.0" encoding="UTF-8"?>
-    <rules>
-      <!-- Delete this line and place rule elements here! -->
-    </rules>
-
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+  <!-- Delete this line and place rule elements here! -->
+</rules>
+```
 ##### 5. Write a Rule 
 In order to keep things simple let us create a rather simple rule that will change a single game setting. Insert the following text between `<rules>` and `</rules>` inside your rule file:
-
-    <rule>
-      <name>Change fBribeScale</name>
-      <description>Set fBribeScale to 1.5</description>
-      <from>GMST</from>
-      <where>
-        // Look for a form with Editor ID equal to "fBribeScale"
-        Source.EditorId == "fBribeScale"
-      </where>
-      <update>
-        // Set the value of game setting that matched the condition above
-        Target.Value = 1.5f;
-        Debug.Message("Rule updated form " + Source);
-      </update>
-    </rule>
-
+```XML
+<rule>
+  <name>Change fBribeScale</name>
+  <description>Set fBribeScale to 1.5</description>
+  <from>GMST</from>
+  <where>
+    // Look for a form with Editor ID equal to "fBribeScale"
+    Source.EditorId == "fBribeScale"
+  </where>
+  <update>
+    // Set the value of game setting that matched the condition above
+    Target.Value = 1.5f;
+    Debug.Message("Rule updated form " + Source);
+  </update>
+</rule>
+```
 > TIP: Consider giving each rule a name and description, and comment the source code to humor whoever might be going to try to figure out what exactly is the rule supposed to do. Because that might be you.
 
 Elements `name` and `description` are optional but keep in mind naming rules will help when troubleshooting them.
@@ -75,9 +75,9 @@ Save your rule file again.
 
 ##### 6. Run the Tool
 Before you run the tool look at the rule you wrote one more time, specifically at the following line:
-
-    Debug.Message("Rule updated form " + Source);
-
+```C#
+Debug.Message("Rule updated form " + Source);
+```
 This line will print information about the form (or forms) that was updated in the console, as long as debug mode is enabled for the rule. When debug mode is disable this line will do absolutely nothing at all. You can enable debug mode for a specific rule file, for a specific plugin or for everything, using `--debug` [option](Options).
 
 Also, when making rules, it's a good idea to specify the most verbose console logging, using `--consoleloglevel` [option](Option).
