@@ -9,6 +9,7 @@ int Count                 // Gets the number of items in the collection
 bool Contains(var item)   // Checks whether an item is in the collection
 void Add(var item)        // Adds an item into the collection
 void Remove(var item)     // Removes an item from the collection
+void Clear()              // Removes all items from the collection
 ```
 
 A collection may be empty.
