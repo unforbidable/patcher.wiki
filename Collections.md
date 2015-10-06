@@ -5,30 +5,42 @@ There is several kinds of collections and all are based on the `Generic Collecti
 
 `Generic Collection` (and also every other collection) has the following properties and methods:
 ```C#
-int Count                 // Gets the number of items in the collection
-bool Contains(var item)   // Checks whether an item is in the collection
-void Add(var item)        // Adds an item into the collection
-void Remove(var item)     // Removes an item from the collection
-void Clear()              // Removes all items from the collection
-```
+// Gets the number of items in the collection.
+int Count { get; }
 
-A collection may be empty.
+// Checks whether an item is in the collection.
+bool Contains(var item);
+
+// Adds an item into the collection.
+void Add(var item);
+
+// Removes an item from the collection.
+void Remove(var item);
+
+// Removes all items from the collection.
+void Clear();
+```
 
 ### Generic Form Collections
 `Generic Form Collection` is a collection that may contain forms of any kind. 
 
-An example of `Generic Form Collection` is property `Forms` of a Form List (`FLST`) form. Helper methods such as  `Forms.FindAll()` return a `Generic Form Collection` as well.
+An example of `Generic Form Collection` is property `Forms` of a (Form List)[FLST] form. Helper methods such as  `Forms.FindAll()` return a `Generic Form Collection` as well.
 
 In addition to properties and methods inherited from `Generic Collection`, `Generic Form Collection` provides the following methods:
 ```C#
-bool Contains(string editorId)   // Checks whether a form with given `editorId` is in the collection.
-void Add(string editorId)        // Adds a form with given `editorId` to the collection. 
-void Remove(string editorId)     // Removes a form with given `editorId` from the collection.
+// Checks whether a form with given `editorId` is in the collection.
+bool Contains(string editorId);
+
+// Adds a form with given `editorId` to the collection.
+void Add(string editorId);
+
+// Removes a form with given `editorId` from the collection.
+void Remove(string editorId);
 ```
 If no form with the specified `editorId` can be found, an error will occur.
 
 ### Specific Form Collections
-A specific form collection is a collection that may contain only forms of one specific kind. An example of a specific form collection is `Keyword Collection` which represents property `Keywords` of an [Armor](ARMO) (`ARMO`) form  and of other forms that can be assigned a keyword i.e. [Keyword](KYWD) (`KYWD`) form.
+A specific form collection is a collection that may contain only forms of one specific kind. An example of a specific form collection is `Keyword Collection` which represents property `Keywords` of an [Armor](ARMO) form  and of other forms that can be assigned a keyword i.e. [Keyword](KYWD) form.
 
 An attempt to add a form of incompatible form type to a specific form collection will result in an error.
 
