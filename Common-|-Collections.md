@@ -11,6 +11,8 @@ void Add(var item)        // Adds an item into the collection
 void Remove(var item)     // Removes an item from the collection
 ```
 
+A collection may be empty.
+
 ### Generic Form Collections
 `Generic Form Collection` is a collection that may contain forms of any kind. 
 
