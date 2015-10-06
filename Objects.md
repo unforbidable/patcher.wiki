@@ -1,4 +1,5 @@
-Beside specific form type properties and methods the following properties and methods are available to every form type, including generic type forms:
+### Generic Form
+`Generic Form` object serves as the base for all [forms](Forms) and privides.
 * `readonly uint FormId` - Form ID associated with this form.
 * `void Tag(string tag)` - [Tag](Rules | Coding | Tags) the form with a text `tag`.
 * `bool HasTag(string tag)` - Check whether the form has been [tagged](Rules | Coding | Tags) with text `tag`.
