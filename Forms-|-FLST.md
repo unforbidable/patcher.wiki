@@ -6,7 +6,7 @@ string EditorId    // Editor ID associated with this form
 var Forms          // The [list](Common | List) of forms of any type
 ```
 
-Because the `Forms` property represents a `Generic Form Collection` (see [Collections](Common | Collections), when retrieving forms from the collection it is necessary to cast each form into its specific type before their properties can be accessed. The following example demonstrates how to iterate through the Form List for with Editor ID `SilverWeapons` and then prints the name of each weapon in the console:
+Because the `Forms` property represents a `Generic Form Collection` (see [Collections](Common | Collections)), when retrieving forms from the collection it is necessary to cast each form into its specific type before their properties can be accessed. The following example demonstrates how to iterate through the Form List for with Editor ID `SilverWeapons` and then prints the name of each weapon in the console:
 ```C#
 var silverWeaponsList = Forms.Find("SilverWeapons").AsFlst();
 foreach (var form in silverWeaponsList.Forms)
