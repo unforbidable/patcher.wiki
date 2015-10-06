@@ -1,29 +1,27 @@
 There is several kinds of collections and all are based on the `Generic Item Collection`.
 
-### Generic Item Collection
-`Generic Item Collection` and also every other collection has the following properties and methods:
+### Generic Collection
+`Generic Collection` serves as the base for more specific collections. The type of parameter `item` is variable (i.e. generic) and depends what type of items the specific collection can contain. 
+
+`Generic Collection` (and also every other collection) has the following properties and methods:
 ```C#
-int Count // Gets the number of items in the collection
-bool Contains(var item) // Checks whether an item is in the collection
-void Add(var item) // Adds an item into the collection
-void Remove(var item) // Removes an item from the collection
+int Count                 // Gets the number of items in the collection
+bool Contains(var item)   // Checks whether an item is in the collection
+void Add(var item)        // Adds an item into the collection
+void Remove(var item)     // Removes an item from the collection
 ```
-`Generic Item Collection` serves as the base for every other collection. The type of `var`
 
 ### Generic Form Collection
+`Generic Form Collection` is a collection that may contain forms of any type. 
 
-There is several kinds of `lists` that share the same functionality and differ only in the kind of item they contain. `Lists` may contain primitive values (such is `int` or `sting`), forms of mixed or a specific type, and various structures (such as `Effect` entries in `ALCH` forms).
+An example of `Generic Form Collection` is property `Forms` of a `FLST` form (Form List). Helper methods such as  Forms.FindAll() return a `Generic Form Collection` as well.
 
-Every kind of `list` provides the following methods and properties:
-* `int Count` - Gets the number of items in the `list`.
-* `bool Contains(var item)` - Checks whether an item is in the `list` or not.
-* `void Add(var item)` - Adds an item to the `list`. 
-* `void Remove(var item)` - Removes an item from the `list`.
-
-In addition, `list` of forms provides the following methods:
-* `bool Contains(string editorId)` - Checks whether a form with given `editorId` is in the `list` or not.
-* `void Add(string editorId)` - Adds a form with given `editorId` to the `list`. 
-* `void Remove(string editorId)` - Removes a form with given `editorId` from the `list`.
+In addition to inherited properties and methods from `Generic Collection`, `Generic Form Collection` provides the following methods:
+```C#
+bool Contains(string editorId)   // Checks whether a form with given `editorId` is in the `list` or not.
+void Add(string editorId)        // Adds a form with given `editorId` to the `list`. 
+void Remove(string editorId)     // Removes a form with given `editorId` from the `list`.
+```
 
 ##### Item Iteration
 Items in a `list` can be iterated using the `foreach` statement:
