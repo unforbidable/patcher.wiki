@@ -16,7 +16,7 @@ Each rule may contain the following properties:
 
 * `where` specifies the criteria on which forms are queried, e.g. `Source.HasKeyword("ArmorLight")`. When `where` property is not provided the rule will run on all forms of type specified by the `from` property.
 
-* `select` makes no actual change and can be used for debugging or to tag a form for further processing.
+* `select` makes no actual change and can be used for debugging or to tag a referenced form for further processing.
 
 * `update` overrides an existing form or edits the form if it has been already overridden during an update operation of a previous rule. 
 
