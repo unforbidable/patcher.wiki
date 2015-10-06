@@ -6,7 +6,7 @@ string EditorId { get; set; }
 // Gets or sets the type of the value
 char Type { get; set; }
 
-// Gets or sets the value
+// Gets or sets the value of this Global Variable
 var Value { get; set; }
 ```
 Supported `Type` values are `'s'` for `short` (`Int16`), `'l'` for `int` (`Int32`) and `'f'` for `float` (`Single`). When creating a new **Global Variable** form `Type` must be set before `Value` can be set.
