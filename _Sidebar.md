@@ -4,7 +4,7 @@
 * [Rules](Rules)
 * [Methods](Methods)
 * [Getting Started](Getting Started)
-* [Samples](Samples)
+* [Examples](Examples)
 * [Coding](Coding)
   * [Basics](Basics)
   * [Objects](Objects)
