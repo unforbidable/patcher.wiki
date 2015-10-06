@@ -6,11 +6,11 @@ The most common statement is value assignment. The following code assigns a new 
 Target.EditorId = "MyNewForm";
 Target.Color = Source.Color;
 ```
-When properties are assigned a copy of the original value is created, be it a number, `string`, an arbitrary data structure or a whole [list](Common | List). Because form variables (including `Source` and `Target`) and properties are actually references to forms, when assigned only the references is copied and not the whole form. That is why the following assignment will NOT copy all data of the `Source` form into the `Target` form although it might seem like it would:
+When properties are assigned a copy of the original value is created, be it a number, `string`, a [object](Objects) or a whole [collection](Collections). Because form variables (including `Source` and `Target`) and properties are actually references to forms, when assigned only the references is copied and not the whole form. That is why the following assignment will NOT copy all data of the `Source` form into the `Target` form although it might very much seem like it would:
 ```C#
 Target = Source;
 ```
-What happens then is that `Target` refers to the same form as `Source` which means `Target` form can no longer be edited. The following assignment will work as intended, however, which is that it will copy all `Effects` from one Consumable (`ALCH`) to another.
+What happens then is that `Target` refers to the same form as `Source` which means `Target` form can no longer be edited. The following assignment will work as intended, however, which is that it will copy all `Effects` from one [Consumable](ALCH) (`ALCH`) to another.
 ```C#
 Target.Effects = Source.Effects;
 ```
