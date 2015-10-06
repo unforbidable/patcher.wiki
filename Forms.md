@@ -4,10 +4,10 @@ Follow the links to learn more about what methods and properties each form provi
 
 Name            | Type   | Cast       | Filter     | Skyrim      | Notes
 :---------------|:-------|:----------:|:----------:|:-----------:|:------
-Form List       | `FLST` | `AsFlst()` | `OfFlst()` | [YES](FLST) | 
-Global Variable | `GLOB` | `AsGlob()` | `OfGlob()` | [YES](GLOB) |
-Game Setting    | `GMST` | `AsGmst()` | `OfGmst()` | [YES](GMST) |
-Keyword         | `KYWD` | `AsKywd()` | `OfKywd()` | [YES](KYWD) |
+Form List       | `FLST` | `AsFlst()` | `OfFlst()` | [Yes](FLST) | 
+Global Variable | `GLOB` | `AsGlob()` | `OfGlob()` | [Yes](GLOB) |
+Game Setting    | `GMST` | `AsGmst()` | `OfGmst()` | [Yes](GMST) |
+Keyword         | `KYWD` | `AsKywd()` | `OfKywd()` | [Yes](KYWD) |
 
 Method in column **Cast** can be used to cast a `Generic Form` (see [Objects](Objects)) into the respective form (so that its methods and properties can be accessed) and will return `null` if the `Generic Form` is not actually the requested kind of form.
 
