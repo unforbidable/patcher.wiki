@@ -1,7 +1,7 @@
 There is several kinds of collections and all are based on the `Generic Collection`.
 
 ### Generic Collection
-`Generic Collection` serves as the base for more specific collections. The type of parameter `item` is variable (i.e. generic) and depends what type of items the specific collection can contain. 
+`Generic Collection` serves as the base for more specific collections. The type of parameter `item` is variable (i.e. generic) and depends on which type of items the specific collection may contain. 
 
 `Generic Collection` (and also every other collection) has the following properties and methods:
 ```C#
@@ -27,7 +27,7 @@ If no form with the specified `editorId` can be found, an error will occur.
 ### Specific Form Collections
 A specific form collection is a collection that may contain only forms of one specific kind. An example of a specific form collection is `Keyword Collection` which represents property `Keywords` of an Armor form (`ARMO`) and of other forms that can be assigned a keyword i.e. Keyword form (`KYWD`).
 
-An attempt to add a 
+An attempt to add a form of incompatible form type to a specific form collection will result in an error.
 
 A `Generic Form Collection` can be specialized using a form type filter method into a specific form collection, which is demonstrated by the following code:
 ```C#
