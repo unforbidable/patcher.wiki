@@ -1,7 +1,5 @@
 Coding rules requires only the basic knowledge of the C# programming language. This page is hoping to introduce the language to users who are strangers to it. 
 
-[Rule samples](Rules | Samples) may provide further help and inspiration. 
-
 ### Value Assignment
 The most common statement is value assignment. The following code assigns a new Editor ID `"MyNewForm"` to property `EditorId` of the `Target` form and then copies the value of property `Color` from the `Source` form to the `Target` form:
 ```C#
