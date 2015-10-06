@@ -1,10 +1,8 @@
-The following forms are supported for game The Elder Scrolls: Skyrim.
+The following is the complete list of forms supported by the tool. 
 
 Type | Name | Skyrim | Notes
-:-----|:------:|:--------:|:------
-`FLST` | Form List | [YES](FLST)| 
-
-* [Form List](Forms | FLST) (`FLST`) 
-* [Global Variable](Forms | GLOB) (`GLOB`)
-* [Game Setting](Forms | GMST) (`GMST`)
-* [Keyword](Forms | KYWD) (`KYWD`)
+:-----|:------|:--------:|:------
+`FLST` | Form List | [YES](FLST) | 
+`GLOB` | Global Variable | [YES](GLOB) |
+`GMST` | Game Setting | [YES](GMST) |
+`KYWD` | Keyword | [YES](KYWD) |
