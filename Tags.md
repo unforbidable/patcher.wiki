@@ -10,7 +10,7 @@ A rule can modify only the form (or forms) that matched the condition of the rul
   <select>
     // Tag each base effects it is using
     foreach (var effect in Source.Effects)
-    effect.BaseEffect.Tag("MagicEffectUsedByFireBrandWine");
+      effect.BaseEffect.Tag("MagicEffectUsedByFireBrandWine");
   </select>
 </rule>
 <rule>
