@@ -4,5 +4,5 @@ Each method has parameter `Source` and some also have parameter `Target`. Which 
 
 Beside normal [C# language features](Basics) several predefined [helper classes and methods](Helpers) can be used from any of the methods. It is not permitted to directly use general classes that are part of .NET Framework, however.
 
-For assistance with errors that may occur during rule compilation and execution see [troubleshooting](Troubleshooting).
+For assistance when dealing with errors that may occur during rule compilation and execution see [troubleshooting](Troubleshooting).
 
