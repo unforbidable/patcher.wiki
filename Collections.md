@@ -28,7 +28,7 @@ void Remove(string editorId)     // Removes a form with given `editorId` from th
 If no form with the specified `editorId` can be found, an error will occur.
 
 ### Specific Form Collections
-A specific form collection is a collection that may contain only forms of one specific kind. An example of a specific form collection is `Keyword Collection` which represents property `Keywords` of an Armor form (`ARMO`) and of other forms that can be assigned a keyword i.e. Keyword form (`KYWD`).
+A specific form collection is a collection that may contain only forms of one specific kind. An example of a specific form collection is `Keyword Collection` which represents property `Keywords` of an [Armor](ARMO) (`ARMO`) form  and of other forms that can be assigned a keyword i.e. [Keyword](KYWD) (`KYWD`) form.
 
 An attempt to add a form of incompatible form type to a specific form collection will result in an error.
 
@@ -37,7 +37,7 @@ A `Generic Form Collection` can be specialized using a form type filter method i
 var allArmors = Forms.FindAll().AsArmo();
 var keywordsFromList = Forms.Find("MyList").AsFlst().Forms.AsKeyword();
 ```
-In example above, variable `allArmors` will be a specialized form collection, `Armor Collection` containing all armors. Variable `keywordsFromList` will be a `Keyword Collection` containing every keyword that is contained in the Form List (`FLST`) with Editor ID `MyList`. 
+In example above, variable `allArmors` will be a specialized form collection, `Armor Collection` containing all armors. Variable `keywordsFromList` will be a `Keyword Collection` containing every keyword that is contained in the (Form List)[FLST] (`FLST`) form with Editor ID `MyList`. 
 
 ## Using Collections
 
