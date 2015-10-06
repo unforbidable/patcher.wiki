@@ -11,17 +11,23 @@ void Add(var item)        // Adds an item into the collection
 void Remove(var item)     // Removes an item from the collection
 ```
 
-### Generic Form Collection
-`Generic Form Collection` is a collection that may contain forms of any type. 
+### Generic Form Collections
+`Generic Form Collection` is a collection that may contain forms of any kind. 
 
-An example of `Generic Form Collection` is property `Forms` of a `FLST` form (Form List). Helper methods such as  Forms.FindAll() return a `Generic Form Collection` as well.
+An example of `Generic Form Collection` is property `Forms` of a `FLST` (Form List) form. Helper methods such as  `Forms.FindAll()` return a `Generic Form Collection` as well.
 
-In addition to inherited properties and methods from `Generic Collection`, `Generic Form Collection` provides the following methods:
+In addition to properties and methods inherited from `Generic Collection`, `Generic Form Collection` provides the following methods:
 ```C#
-bool Contains(string editorId)   // Checks whether a form with given `editorId` is in the `list` or not.
-void Add(string editorId)        // Adds a form with given `editorId` to the `list`. 
-void Remove(string editorId)     // Removes a form with given `editorId` from the `list`.
+bool Contains(string editorId)   // Checks whether a form with given `editorId` is in the collection.
+void Add(string editorId)        // Adds a form with given `editorId` to the collection. 
+void Remove(string editorId)     // Removes a form with given `editorId` from the collection.
 ```
+If no form with the specified `editorId` can be found, an error will occur.
+
+### Specific Form Collections
+A specific form collection is a collection that may contain only forms of one specific kind. An example is `Keyword Collection` which represents property `Keywords` of a `ARMO` (Armor) form and of other forms that can be assigned a keyword i.e. `KYWD` (Keyword) form.
+
+
 
 ##### Item Iteration
 Items in a `list` can be iterated using the `foreach` statement:
