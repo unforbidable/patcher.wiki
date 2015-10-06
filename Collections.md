@@ -31,13 +31,13 @@ In addition to properties and methods inherited from `Generic Collection`, `Gene
 // Checks whether a form with given `editorId` is in the collection.
 bool Contains(string editorId);
 
-// Adds a form with given `editorId` to the collection.
+// Adds a form with given Editor ID to the collection.
 void Add(string editorId);
 
-// Removes a form with given `editorId` from the collection.
+// Removes a form with given Editor ID from the collection.
 void Remove(string editorId);
 ```
-If no form with the specified `editorId` can be found, an error will occur.
+If no form with the specified Editor ID can be found, an error will occur.
 
 ### Specific Form Collections
 A specific form collection is a collection that may contain only forms of one specific kind. An example of a specific form collection is `Keyword Collection` which represents property `Keywords` of an [Armor](ARMO) form  and of other forms that can be assigned a keyword i.e. [Keyword](KYWD) form.
