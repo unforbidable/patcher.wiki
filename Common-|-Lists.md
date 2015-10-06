@@ -1,3 +1,17 @@
+There is several kinds of collections and all are based on the `Generic Item Collection`.
+
+### Generic Item Collection
+`Generic Item Collection` and also every other collection has the following properties and methods:
+```C#
+int Count // Gets the number of items in the collection
+bool Contains(var item) // Checks whether an item is in the collection
+void Add(var item) // Adds an item into the collection
+void Remove(var item) // Removes an item from the collection
+```
+`Generic Item Collection` serves as the base for every other collection. The type of `var`
+
+### Generic Form Collection
+
 There is several kinds of `lists` that share the same functionality and differ only in the kind of item they contain. `Lists` may contain primitive values (such is `int` or `sting`), forms of mixed or a specific type, and various structures (such as `Effect` entries in `ALCH` forms).
 
 Every kind of `list` provides the following methods and properties:
