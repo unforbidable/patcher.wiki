@@ -12,8 +12,8 @@
     * [Run-time Errors](Rules | Coding | Runtime Errors)
     * [Bad Ideas](Rules | Coding | Bad Ideas)
   * [Samples](Rules | Samples)
+* Common
+  * [Forms](Common | Forms)
+  * [Collections](Common | Collections)
 * Skyrim
   * [Supported Forms](Skyrim | Supported Forms)
-* Common
-  * [Collections](Common | Collections)
-  * [Forms](Common | Forms)
