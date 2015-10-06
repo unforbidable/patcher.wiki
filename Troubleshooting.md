@@ -28,7 +28,7 @@ The stack trace will be written to the log file regardless of whether this optio
 
 The most telling piece of information is probably `Patcher.Rules.Compiled.Rule.Insert_8` which tells you the error occurred while executing the 9th `insert` operation of the rule. Which rule caused the error is apparent from the error message itself, i.e. `My_Rule` in the example above as explained earlier.
 
-Sometimes it is very difficult to know exactly what is going on in a complex rule code and that's where the `Debug` helper class comes in. The class provides `Debug.Message()` method that allows an arbitrary text to be printed in the console and also `Debug.Assert()` method which will stop the rule execution unless a condition is met. Consider the following code:
+Sometimes it is very difficult to know exactly what is going on in a complex rule code and that's where the `Debug` helper object comes in. It provides `Debug.Message()` method that allows an arbitrary text to be printed in the console and also `Debug.Assert()` method which will stop the rule execution unless a condition is met. Consider the following code:
 
     // Find form ArmorBanditCuirass0
     var form = Forms.Find("ArmorBanditCuirass0");
@@ -49,6 +49,6 @@ Note that this concept should be used to find errors in rule code only and stand
     else
       ; // Do something else if armor was not found
 
-After all, `Debug` helper functionality is disabled by default so relying on it for any other purpose than to troubleshoot a rule code is not possible. Use the `--debug` [option](Options) to enable debug mode for a specific rule as follows:
+After all, `Debug` helper object functionality is disabled by default so relying on it for any other purpose than to troubleshoot a rule code is not possible. Use the `--debug` [option](Options) to enable debug mode for a specific rule as follows:
 
     patcher --debug="Test.esp/10-my.rules"
