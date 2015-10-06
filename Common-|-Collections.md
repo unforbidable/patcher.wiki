@@ -34,39 +34,41 @@ A `Generic Form Collection` can be specialized using a form type filter method i
 var allArmors = Forms.FindAll().AsArmo();
 var keywordsFromList = Forms.Find("MyList").AsFlst().Forms.AsKeyword();
 ```
-In example above, variable `allArmors` will be a specialized form collection, `Armor Collection` containing all armors. Variable `keywordsFromList will be a `Keyword Collection` containing every keyword that is in the Form List (`FLST`) `MyList`. 
+In example above, variable `allArmors` will be a specialized form collection, `Armor Collection` containing all armors. Variable `keywordsFromList` will be a `Keyword Collection` containing every keyword that is contained in the Form List (`FLST`) with Editor ID `MyList`. 
+
+## Using Collections
 
 ##### Item Iteration
-Items in a `list` can be iterated using the `foreach` statement:
-
-    // Tag all armatures used by this armor
-    foreach (var armature in armor.Armatures)
-    {
-      // Cannot edit armature but we can tag it for further processing
-      armature.Tag("Used by armor: " + armor.Name);
-    }
-
+Items in a collection can be iterated using the `foreach` statement:
+```C#
+// Tag all armatures used by this armor
+foreach (var armature in armor.Armatures)
+{
+  // Cannot edit armature but we can tag it for further processing
+  armature.Tag("UsedByArmor_" + armor.EditorId);
+}
+```
 ##### Removing Items During an Iteration
-Items can be removed from a `list` during an iteration like so:
-
-    // Remove an unwanted effect from a consumable (referred by Target)
-    var unwantedEffect = Forms.Find("BadEffect");
-    foreach (var effect in Target.Effects)
-    {
-      if (effect.BaseEffect == unwantedEffect)
-        Target.Effects.Remove(effect);
-    }
-
+Items can be removed from a `Generic Collection` during an iteration like so:
+```C#
+// Remove an unwanted effect from a consumable (referred by Target)
+var unwantedEffect = Forms.Find("BadEffect");
+foreach (var effect in Target.Effects)
+{
+  if (effect.BaseEffect == unwantedEffect)
+    Target.Effects.Remove(effect);
+}
+```
 ##### Removing Forms Without an Iteration
-Forms can be removed from a `list` without an iteration like so:
-
-    var armature = Forms.Find("BanditCuiras1AA");
-    // Target is a Fur armor (ARMO)
-    Target.Armatures.Remove(armature);
-
+Forms can be removed from a form collection without an iteration like so:
+```C#
+var armature = Forms.Find("BanditCuiras1AA");
+// Target is a Fur armor (ARMO)
+Target.Armatures.Remove(armature);
+```
 ##### Adding and Removing Forms by Their Editor ID
-Alternatively, forms can be removed and added from a `list` by their Editor ID like so:
-
-    // Target is a Fur armor (ARMO)
-    Target.Armatures.Remove("BanditCuiras1AA");
-
+Alternatively, forms can be removed from (and added to) a form collection by their Editor ID like so:
+```C#
+// Target is a Fur armor (ARMO)
+Target.Armatures.Remove("BanditCuiras1AA");
+```
