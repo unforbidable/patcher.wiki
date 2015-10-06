@@ -9,3 +9,6 @@ Global Variable | `GLOB` | `AsGlob()` | `OfGlob()` | [YES](GLOB) |
 Game Setting    | `GMST` | `AsGmst()` | `OfGmst()` | [YES](GMST) |
 Keyword         | `KYWD` | `AsKywd()` | `OfKywd()` | [YES](KYWD) |
 
+Method in column **Cast** (*) can be used to cast a `Generic Form` (see [Objects](Objects)) into the respective form (so that its methods and properties can be accessed) and will return `null` if the `Generic Form` is not actually the requested kind of form.
+
+Method in column **Filter** (**) can be used to create the respective specific form collection from a `Generic Form Collection` (see [Collections](Collections)) that will contain only forms of the specific kind. The result can be an empty collection in case the `Generic Form Collection` contained no forms of the specific kind.
