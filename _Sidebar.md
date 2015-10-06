@@ -13,6 +13,6 @@
     * [Bad Ideas](Rules | Coding | Bad Ideas)
   * [Samples](Rules | Samples)
 * Skyrim
-  * [Forms](Skyrim | Forms)
+  * [Supported Forms](Skyrim | Supported Forms)
 * Common
   * [Collections](Common | Collections)
