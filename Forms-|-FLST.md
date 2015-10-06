@@ -1,12 +1,12 @@
-Form List forms (`FLST`) represent a arbitrary list of forms of any kind, not to be confused with leveled lists.
+**Form List** (`FLST`) forms represent an arbitrary list of forms of any kind, not to be confused with forms providing leveled lists.
 
-Properties:
+**Form List** forms inherit methods and properties from `Generic Form` (see [Forms](Common | Forms)) and in adition have the following properties:
 ```C#
 string EditorId    // Editor ID associated with this form
-var Forms          // The [list](Common | List) of forms of any type
+var Forms          // The collection of forms unspecified kind
 ```
 
-Because the `Forms` property represents a `Generic Form Collection` (see [Collections](Common | Collections)), when retrieving forms from the collection it is necessary to cast each form into its specific type before their properties can be accessed. The following example demonstrates how to iterate through the Form List for with Editor ID `SilverWeapons` and then prints the name of each weapon in the console:
+Because the `Forms` property represents a `Generic Form Collection` (see [Collections](Common | Collections)) items retrieved from the the collection must be to cast each form into its specific type before their properties and methods can be accessed. The following example demonstrates how to iterate through the **Form List**  `SilverWeapons` and then print the name of each weapon in the console:
 ```C#
 var silverWeaponsList = Forms.Find("SilverWeapons").AsFlst();
 foreach (var form in silverWeaponsList.Forms)
@@ -24,3 +24,5 @@ foreach (var armor in silverWeaponsList.Forms.AsArmo())
   Debug.Message("Silver weapon: " + armor.Name);
 }
 ```
+
+Method `AsFlst()` first turns `Generic Form` retrieved by `Forms.Find()` into a **Form List** form so that that its `Forms` property can be accessed. Then, method `AsArmo()` turns the `Generic Form Collection` of property `Forms` into an `Armor Collection` that contains only **Armor** forms.
