@@ -1,5 +1,3 @@
-There is several kinds of collections and all are based on the `Generic Collection`.
-
 ### Generic Collection
 `Generic Collection` serves as the base for more specific collections. The type of parameter `item` is variable (i.e. generic) and depends on which type of items the specific collection may contain. A collection may contain primitives types such as `int` and `string`, data structures (see [Objects](Objects)) or [forms](Forms).
 
