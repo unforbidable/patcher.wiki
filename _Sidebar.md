@@ -15,5 +15,4 @@
 * Common
   * [Forms](Common | Forms)
   * [Collections](Common | Collections)
-* Skyrim
-  * [Supported Forms](Skyrim | Supported Forms)
+* [Supported Forms](Supported Forms)
