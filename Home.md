@@ -6,4 +6,4 @@ The tool is a console application which accepts several command line [options](O
 
     patcher --data="C:\Program Files\Steam\steamapps\common\skyrim\Data"
 
-Note that the tool can only override or copy the kind of forms it supports. Supported forms for The Elder Scrolls V: Skyrim are listed [here](Skyrim | Forms).
+Note that the tool can only override or copy the kind of forms it supports. Supported forms for The Elder Scrolls V: Skyrim are listed [here](Skyrim | Supported Forms).
