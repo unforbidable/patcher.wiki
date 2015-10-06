@@ -44,8 +44,8 @@ An attempt to add a form of incompatible form type to a specific form collection
 
 A `Generic Form Collection` can be specialized using a form type filter method into a specific form collection, which is demonstrated by the following code:
 ```C#
-var allArmors = Forms.FindAll().AsArmo();
-var keywordsFromList = Forms.Find("MyList").AsFlst().Forms.AsKeyword();
+var allArmors = Forms.FindAll().OfArmo();
+var keywordsFromList = Forms.Find("MyList").AsFlst().Forms.OfKywd();
 ```
 In example above, variable `allArmors` will be a specialized form collection, `Armor Collection` containing all armors. Variable `keywordsFromList` will be a `Keyword Collection` containing every keyword that is contained in the [Form List](FLST) form with Editor ID `MyList`. 
 
