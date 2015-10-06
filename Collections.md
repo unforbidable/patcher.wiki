@@ -28,13 +28,13 @@ An example of `Generic Form Collection` is property `Forms` of a [Form List](FLS
 
 In addition to properties and methods inherited from `Generic Collection`, `Generic Form Collection` provides the following methods:
 ```C#
-// Checks whether a form with given `editorId` is in the collection.
+// Checks whether a form with specified Editor ID is in the collection.
 bool Contains(string editorId);
 
-// Adds a form with given Editor ID to the collection.
+// Adds a form with specified Editor ID to the collection.
 void Add(string editorId);
 
-// Removes a form with given Editor ID from the collection.
+// Removes a form with specified Editor ID from the collection.
 void Remove(string editorId);
 ```
 If no form with the specified Editor ID can be found, an error will occur.
