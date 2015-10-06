@@ -2,28 +2,28 @@ Following classes and methods may be used in the source code of rule methods.
 
 ### Forms
 `Forms` class provides methods that can be used to retrieve forms.
-
-    var Forms.Find(string editorId)
-
+```C#
+var Forms.Find(string editorId)
+```
 Finds and returns a form with the specified Editor ID or null if no form with the specified Editor ID could be found. The returned form is that of generic type and only generic form type properties are available (such as `FormId`). To convert the returned generic type form to a specific type use the appropriate casting method (such as `AsGlob()`).
 
 The following one-liner can be used to find and cast a form of a specific type, i.e. `GLOB`:
-
-    // Beware, myGlobalVariable will be null if Editor ID is not found
-    // or if Editor ID refers to a form that is not a GLOB
-    var myGlobalVariable = Forms.FindForm("MyGlobalVariable").AsGlob();
-
+```C#
+// Beware, myGlobalVariable will be null if Editor ID is not found
+// or if Editor ID refers to a form that is not a GLOB
+var myGlobalVariable = Forms.FindForm("MyGlobalVariable").AsGlob();
+```
 While Editor IDs are not strictly unique this method never returns more than one form. In the event when two forms share the same Editor ID the form loaded or created last will be returned.
-
-    list Forms.FindAll();
-    list Forms.FindAllHavingTag(string tag);
-
+```C#
+var Forms.FindAll();
+var Forms.FindAllHavingTag(string tag);
+```
 This set of methods return a list of forms. `Forms.FindAll()` retrieves every single form while `Forms.FindAllHavingTag()` retrieves any form that has been tagged with a certain tag. A returned list of forms may be empty, but never `null`.
 
 Method `Forms.FindAll()` will retrieve a huge number of forms and on its own is not very practical and and working with such a huge list is not very effective. This method is used as a starting point in a chain of filters that is used to retrieve a very specific set of forms. Consider the following one-liner that will retrieve a list armors that have armor rating greater than `100`:
-
-    var lightArmors = Forms.FindAll().AsArmo().Where(a => a.ArmorRating > 100);
-
+```C#
+var lightArmors = Forms.FindAll().AsArmo().Where(a => a.ArmorRating > 100);
+```
 Method `AsArmo()` filters the list to forms that are of type `ARMO` and method `Where()` applies another filter based on condition `a.ArmorRating > 100`. The result is a much more specific list of forms of known type, i.e. `ARMO`, that should be much more fun to work with.
 
 > TIP: Do not hesitate to use the method `Forms.FindAll()` even if you know you will end up with a list containing only a handful of forms once all filers are applied. This methods never actually works with a huge list of forms and the final list of forms is created only then when it is assigned to a property of a form (such as `Forms` property of `FLST`) or during a `foreach` iteration.
@@ -34,26 +34,26 @@ While any form can be retrieved with the help of the `Forms` class, remember the
 
 ### Math
 `Math` class provides some handy mathematical functions.
-
-    int Math.Min(int a, int b)
-    short Math.Min(short a, short b)
-    float Math.Min(float a, float b)
-
+```C#
+int Math.Min(int a, int b)
+short Math.Min(short a, short b)
+float Math.Min(float a, float b)
+```
 Returns either `a` or `b`, whichever is lesser.
-
-    int Math.Max(int a, int b)
-    short Math.Max(short a, short b)
-    float Math.Max(float a, float b)
-
+```C#
+int Math.Max(int a, int b)
+short Math.Max(short a, short b)
+float Math.Max(float a, float b)
+```
 Returns either `a` or `b`, whichever is greater.
 
 ### Debug
 `Debug` class provides methods that may assist during rule development and troubleshooting.
-
-    void Debug.Message(string text)
-
+```C#
+void Debug.Message(string text)
+```
 Prints `text` on the console.
-
-    void Debug.Assert(bool expression, string text)
-
+```C#
+void Debug.Assert(bool expression, string text)
+```
 Raises an error with message `text` if `expression` evaluates as `false`. This causes the rule execution to abort and any changes made by the rule are discarded.
