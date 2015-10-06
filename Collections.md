@@ -24,7 +24,7 @@ void Clear();
 ### Generic Form Collections
 `Generic Form Collection` is a collection that may contain forms of any kind. 
 
-An example of `Generic Form Collection` is property `Forms` of a ]Form List](FLST) form. Helper methods such as  `Forms.FindAll()` return a `Generic Form Collection` as well.
+An example of `Generic Form Collection` is property `Forms` of a [Form List](FLST) form. Helper methods such as  `Forms.FindAll()` return a `Generic Form Collection` as well.
 
 In addition to properties and methods inherited from `Generic Collection`, `Generic Form Collection` provides the following methods:
 ```C#
