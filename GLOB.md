@@ -1,5 +1,3 @@
-**Global Variable** forms represent Global Variables.
-
 **Global Variable** forms inherit methods and properties from `Generic Form` (see [Objects](Objects)) and in addition have the following properties:
 ```C#
 // Gets or sets the Editor ID associated with this form
