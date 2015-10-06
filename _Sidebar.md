@@ -15,4 +15,4 @@
 * Common
   * [Forms](Common | Forms)
   * [Collections](Common | Collections)
-* [Supported Forms](Supported Forms)
+* [Forms](Forms)
