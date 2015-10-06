@@ -25,4 +25,4 @@ foreach (var armor in silverWeaponsList.Forms.AsArmo())
 }
 ```
 
-Method `AsFlst()` first turns `Generic Form` retrieved by `Forms.Find()` into a **Form List** form so that that its `Forms` property can be accessed. Then, method `AsArmo()` turns the `Generic Form Collection` of property `Forms` into an `Armor Collection` that contains only [Armor](Forms | ARMO) forms.
+Method `AsFlst()` first turns `Generic Form` retrieved by `Forms.Find()` into a **Form List** form so that that its `Forms` property can be accessed. Then, method `AsArmo()` turns the `Generic Form Collection` of property `Forms` into an `Armor Collection` that contains only [Armor](ARMO) forms.
