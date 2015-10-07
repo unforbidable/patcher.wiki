@@ -3,9 +3,16 @@ Following global objects and methods may be used in the source code of rule meth
 ### Forms
 `Forms` object provides methods that can be used to retrieve forms.
 ```C#
+// Finds form with the specified Form ID in the main plugin.
+var Forms.Find(uint formId)
+
+// Finds form with the specified Form ID in the specified plugin.
+var Forms.Find(string plugin, uint formId)
+
+// Finds form with the specified Editor ID.
 var Forms.Find(string editorId)
 ```
-Finds and returns a form with the specified Editor ID or null if no form with the specified Editor ID could be found. The returned form is that of generic type and only generic form type properties are available (such as `FormId`). To convert the returned generic type form to a specific type use the appropriate casting method (such as `AsGlob()`).
+These methods return the appropriate form or null if no such form could be found. The returned form is a `Generic Form` (see [Objects|Opbjects]) and only generic properties are available (such as `FormId` and `EditorId`). To convert the returned generic type form to a specific type use the appropriate casting method (such as `AsGlob()`).
 
 The following one-liner can be used to find and cast a form of a specific type, i.e. `GLOB`:
 ```C#
@@ -13,7 +20,7 @@ The following one-liner can be used to find and cast a form of a specific type, 
 // or if Editor ID refers to a form that is not a GLOB
 var myGlobalVariable = Forms.FindForm("MyGlobalVariable").AsGlob();
 ```
-While Editor IDs are not strictly unique this method never returns more than one form. In the event when two forms share the same Editor ID the form loaded or created last will be returned.
+While Editor IDs are not strictly unique method `Forms.Find(string editorId)` never returns more than one form. In the event when two or more forms share the same Editor ID the form loaded or created last will be returned.
 ```C#
 var Forms.FindAll();
 var Forms.FindAllHavingTag(string tag);
