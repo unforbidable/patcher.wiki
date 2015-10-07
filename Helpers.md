@@ -7,7 +7,7 @@ Following global objects and methods may be used in the source code of rule meth
 var Forms.Find(uint formId)
 
 // Finds form with the specified Form ID in the specified plugin.
-var Forms.Find(string plugin, uint formId)
+var Forms.Find(uint formId, string plugin)
 
 // Finds form with the specified Editor ID.
 var Forms.Find(string editorId)
@@ -57,10 +57,16 @@ Returns either `a` or `b`, whichever is greater.
 ### Debug
 `Debug` object provides methods that may assist during rule development and troubleshooting.
 ```C#
+// Prints any text on the console.
 void Debug.Message(string text)
-```
-Prints `text` on the console.
-```C#
+
+// Prints various details about an object.
+void Debug.Dump(string name, var value)
+
+// Raises an error with the specified message if the specified expression is false.
 void Debug.Assert(bool expression, string text)
 ```
-Raises an error with message `text` if `expression` evaluates as `false`. This causes the rule execution to abort and any changes made by the rule are discarded.
+
+Method `Debug.Dump()` will print useful information of just about any object - variables, properties, forms and collections.
+
+When method `Debug.Assert()` raises an error the rule execution is aborted and any changes made by the rule are discarded.
