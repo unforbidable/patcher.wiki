@@ -35,12 +35,12 @@ void Add(string editorId);
 // Removes a form with specified Editor ID from the collection.
 void Remove(string editorId);
 
-// Provides a new form collection that contains only froms from the original collection 
-// that have been tagged with a specified text.
+// Provides a new form collection that contains only froms from the current
+// collection that have been tagged with a specified text.
 var HavingTag(string text)
 
-// Provides a new form collection that contains only forms from the original collection 
-// that satisfy the specified predicate.
+// Provides a new form collection that contains only forms from the current
+// collection  that satisfy the specified predicate.
 var Where(delegate predicate);
 ```
 If no form with the specified Editor ID can be found, an error will occur.
