@@ -34,6 +34,14 @@ void Add(string editorId);
 
 // Removes a form with specified Editor ID from the collection.
 void Remove(string editorId);
+
+// Provides a new form collection that contains only froms from the original collection 
+// that have been tagged with a specified text.
+var HavingTag(string text)
+
+// Provides a new form collection that contains only forms from the original collection 
+// that satisfy the specified predicate.
+var Where(delegate predicate);
 ```
 If no form with the specified Editor ID can be found, an error will occur.
 
@@ -47,7 +55,7 @@ A `Generic Form Collection` can be specialized using a form type filter method, 
 var allArmors = Forms.FindAll().OfArmo();
 var keywordsFromList = Forms.Find("MyList").AsFlst().Forms.OfKywd();
 ```
-In example above, variable `allArmors` will be a specialized form collection, `Armor Collection` containing all armors. Variable `keywordsFromList` will be a `Keyword Collection` containing every keyword that is contained in the [Form List](FLST) form with Editor ID `MyList`. 
+In example above, variable `allArmors` will become a specialized form collection, `Armor Collection` containing all armors. Variable `keywordsFromList` will be a `Keyword Collection` containing every keyword that is contained in the [Form List](FLST) form with Editor ID `MyList`. 
 
 ## Using Collections
 
