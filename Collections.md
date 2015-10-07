@@ -40,7 +40,7 @@ void Remove(string editorId);
 var HavingTag(string text)
 
 // Provides a new form collection that contains only forms from the current
-// collection  that satisfy the specified predicate.
+// collection that satisfy the specified predicate.
 var Where(delegate predicate);
 ```
 If no form with the specified Editor ID can be found, an error will occur.
