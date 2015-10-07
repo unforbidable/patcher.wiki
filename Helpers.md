@@ -63,7 +63,8 @@ void Debug.Message(string text)
 // Prints various details about an object.
 void Debug.Dump(string name, var value)
 
-// Raises an error with the specified message if the specified expression is false.
+// Raises an error with the specified message if the specified expression 
+// is false.
 void Debug.Assert(bool expression, string text)
 ```
 
