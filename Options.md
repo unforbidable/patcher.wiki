@@ -2,7 +2,8 @@ The complete list of all available options will be printed when option `-h` or `
 
     patcher -h
 
-### Prominent options
-By default, the tool will use a folder named `Data` located in the same folder from which it has been run from. This works well as long as the tool is run directly from the game folder but that is not always convenient. Option `-d` or `--data` allows the user to specify path to the game data folder. 
+Option | Default | Description
+-------|---------|---------|------------
+`-d`, `--data` | Data | Path to data folder to use e.g. `-data="C:\Program Files\Steam\steamapps\common\skyrim\Data"`)
+`-r`, `--rules` | default | Rules folder in `Data\Patcher\rules\` to load rules from e.g. `--rules=myrules`
 
-By default, the tool will load rules from rule folder named `default`. Option `-r` or `--rules` allows the user to specify another rule folder.
