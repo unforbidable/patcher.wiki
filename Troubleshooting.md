@@ -5,6 +5,10 @@ Compiler errors may appear during rule compilation right after rule files were l
 
 The line number (`103` in example above) refers to the line in the generated rule source code where the error occurred - not the source XML rule file. To see the rule source code open the file `...` as indicated in the error above.
 
+The source files can be found in the following folder:
+
+    {Data}\Patcher\Cache\{rule-set}\{plugin.ext}\
+
 ### Run-time Errors
 Run-time errors appear during rule execution. The following error or similar will occur if you try to add a `null` form to a `FLST` (Form List) form:
 
