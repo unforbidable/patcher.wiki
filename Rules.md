@@ -24,5 +24,5 @@ Each rule may contain the following properties:
 
 The value of `where`, `select`, `update` and `insert` is an actual [C# code](Coding) that is compiled into [methods](Methods).
 
-The following graph shows every possible path a rule can be processed and the path depends on which properties are defined for the rule:
+The following graph shows every possible way a rule can be processed. The path depends on which properties are defined for the rule:
 ![Rule Processing](https://raw.githubusercontent.com/unforbidable/patcher/master/doc/graphs/ruleprocessing.png)
