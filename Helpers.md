@@ -67,7 +67,7 @@ void Debug.Message(string text)
 
 // Prints various details about an object.
 // Since: 1.1.0
-void Debug.Dump(string name, var value)
+void Debug.Dump(string name, var variable)
 
 // Raises an error with the specified message if the specified expression 
 // is false.
