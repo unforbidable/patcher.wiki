@@ -4,7 +4,7 @@
 string EditorId { get; set; }
 
 // Gets or sets the collection of forms of unspecified kind
-var Forms { get; set; }
+var Items { get; set; }
 ```
 
 Because the `Forms` property represents a `Generic Form Collection` (see [Collections](Common | Collections)) items retrieved from the the collection must be to cast each form into its specific type before their properties and methods can be accessed. The following example demonstrates how to iterate through the **Form List**  `SilverWeapons` and then print the name of each weapon in the console:
