@@ -7,10 +7,10 @@ string EditorId { get; set; }
 var Items { get; set; }
 ```
 
-Because the `Forms` property represents a `Generic Form Collection` (see [Collections](Common | Collections)) items retrieved from the the collection must be to cast each form into its specific type before their properties and methods can be accessed. The following example demonstrates how to iterate through the **Form List**  `SilverWeapons` and then print the name of each weapon in the console:
+Because the `Items` property represents a `Generic Form Collection` (see [Collections](Common | Collections)) items retrieved from the the collection must be to cast each form into its specific type before their properties and methods can be accessed. The following example demonstrates how to iterate through the **Form List**  `SilverWeapons` and then print the name of each weapon in the console:
 ```C#
 var silverWeaponsList = Forms.Find("SilverWeapons").AsFlst();
-foreach (var form in silverWeaponsList.Forms)
+foreach (var form in silverWeaponsList.Items)
 {
   var armor = form.AsArmo();
   if (armor != null)
@@ -20,10 +20,10 @@ foreach (var form in silverWeaponsList.Forms)
 Following example does exactly the same but is more effective, because it iterates only items that are needed:
 ```C#
 var silverWeaponsList = Forms.Find("SilverWeapons").AsFlst();
-foreach (var armor in silverWeaponsList.Forms.AsArmo())
+foreach (var armor in silverWeaponsList.Items.AsArmo())
 {
   Debug.Message("Silver weapon: " + armor.Name);
 }
 ```
 
-Method `AsFlst()` first turns `Generic Form` retrieved by `Forms.Find()` into a **Form List** form so that that its `Forms` property can be accessed. Then, method `AsArmo()` turns the `Generic Form Collection` of property `Forms` into an `Armor Collection` that contains only [Armor](ARMO) forms.
+Method `AsFlst()` first turns `Generic Form` retrieved by `Forms.Find()` into a **Form List** form so that that its `Items` property can be accessed. Then, method `AsArmo()` turns the `Generic Form Collection` of property `Items` into an `Armor Collection` that contains only [Armor](ARMO) forms.
