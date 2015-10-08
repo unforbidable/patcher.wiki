@@ -5,7 +5,7 @@ Follow the links to learn more about what methods and properties each form provi
 
 Name            | Kind   | Cast       | Filter     | Skyrim      | Since
 :---------------|:-------|:----------:|:----------:|:-----------:|:------
-Form List       | `FLST` | `AsFlst()` | `OfFlst()` | [Yes](FLST) | 1.0.2
+Form List       | `FLST` | `AsFlst()` | `OfFlst()` | [Yes](FLST) | 1.0.0
 Global Variable | `GLOB` | `AsGlob()` | `OfGlob()` | [Yes](GLOB) | 1.0.0
 Game Setting    | `GMST` | `AsGmst()` | `OfGmst()` | [Yes](GMST) | 1.0.0
 Keyword         | `KYWD` | `AsKywd()` | `OfKywd()` | [Yes](KYWD) | 1.0.0
