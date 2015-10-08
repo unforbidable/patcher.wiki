@@ -20,10 +20,10 @@ foreach (var form in silverWeaponsList.Items)
 Following example does exactly the same but is more effective, because it iterates only items that are needed:
 ```C#
 var silverWeaponsList = Forms.Find("SilverWeapons").AsFlst();
-foreach (var armor in silverWeaponsList.Items.AsArmo())
+foreach (var armor in silverWeaponsList.Items.OfArmo())
 {
   Debug.Message("Silver weapon: " + armor.Name);
 }
 ```
 
-Method `AsFlst()` first turns `Generic Form` retrieved by `Forms.Find()` into a **Form List** form so that that its `Items` property can be accessed. Then, method `AsArmo()` turns the `Generic Form Collection` of property `Items` into an `Armor Collection` that contains only [Armor](ARMO) forms.
+Method `AsFlst()` first turns `Generic Form` retrieved by `Forms.Find()` into a **Form List** form so that that its `Items` property can be accessed. Then, method `OfArmo()` turns the `Generic Form Collection` of property `Items` into an `Armor Collection` that contains only [Armor](ARMO) forms.
