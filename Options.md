@@ -49,5 +49,5 @@ The complete list of all available options will be printed when option `-h` or `
                           rows.
                           Default: 20
      --version            Print the program version information.
- -h, --help               Show this help screen.
+ -h, --help               Print this help screen (again).
 ```
