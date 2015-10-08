@@ -39,7 +39,7 @@ The complete list of all available options will be printed when option `-h` or `
                           0 - Show no messages (not recommended)
                           1 - Show errors only
                           2 - Show errors and warnings
-                          3 - Show the above and status messages (recommended)
+                          3 - Show the above and general messages (recommended)
                           4 - Show all messages
                           Default: 3
      --consolewidth       Set the width of the console to given number of
@@ -48,6 +48,6 @@ The complete list of all available options will be printed when option `-h` or `
      --consoleheight      Set the height of the console to given number of
                           rows.
                           Default: 20
-     --version            Print the program version information
+     --version            Print the program version information.
  -h, --help               Show this help screen.
 ```
