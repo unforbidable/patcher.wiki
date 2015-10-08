@@ -22,7 +22,7 @@ var myGlobalVariable = Forms.FindForm("MyGlobalVariable").AsGlob();
 ```
 While Editor IDs are not strictly unique method `Forms.Find(string editorId)` never returns more than one form. In the event when two or more forms share the same Editor ID the form loaded or created last will be returned.
 
-Following methods of `Forms` helper object can bu used to retrieve form [collections](Collections):
+Following methods of `Forms` helper object can be used to retrieve form [collections](Collections):
 ```C#
 // Retrieves the collection of all forms.
 var Forms.FindAll()
