@@ -1,3 +1,4 @@
+### Supported Forms
 The following is the complete list of forms supported by the tool. See the respective column to see whether a form is supported for a specific game.
 
 Follow the links to learn more about what methods and properties each form provides and other details.
@@ -9,6 +10,26 @@ Global Variable | `GLOB` | `AsGlob()` | `OfGlob()` | [Yes](GLOB) |
 Game Setting    | `GMST` | `AsGmst()` | `OfGmst()` | [Yes](GMST) |
 Keyword         | `KYWD` | `AsKywd()` | `OfKywd()` | [Yes](KYWD) |
 
-Method in column **Cast** can be used to cast a `Generic Form` (see [Objects](Objects)) into the respective form (so that its methods and properties can be accessed) and will return `null` if the `Generic Form` is not actually the requested kind of form.
+Method in column **Cast** can be used to cast a `Generic Form` (see below) into the respective form (so that its methods and properties can be accessed) and will return `null` if the `Generic Form` is not actually the requested kind of form.
 
 Method in column **Filter** can be used to create the respective specific form collection from a `Generic Form Collection` (see [Collections](Collections)) that will contain only forms of the specific kind. The result can be an empty collection in case the `Generic Form Collection` contained no forms of the specific kind.
+
+### Generic Form
+`Generic Form` serves as the base for all [forms](Forms) and provides the following methods and properties:
+```C#
+// Gets the Form ID associated with this form.
+uint FormId { get; }
+
+// Gets or sets the Editor ID associated with this form.
+string EditorId { get; set; }
+
+// Tags the form with the specified text.
+void Tag(string text)
+
+// Checks whether the form has been tagged with the specified text.
+bool HasTag(string text)
+```
+
+When a variable or property is a `Generic Form` it means than the variable or property is a form of unknown kind and only the properties and methods above are available. In order to access all properties of the form the property or value must to be cast using the appropriate method, the name of which can be found in the appropriate row in the table of [forms](Forms).
+
+`Generic Forms` can be retrieved from the [helper](Helpers) method `Forms.Find()` or by iterating a `Generic Form Collection` (see [collections](Collections)) such as the collection of forms associated with a [Form List](FLST) form.
