@@ -23,3 +23,5 @@ Each rule may contain the following properties:
 * `insert` creates a new form either based on an existing form or entirely form scratch. The type of the new form has to be specified as well. A rule may contain any number of `insert` properties.
 
 The value of `where`, `select`, `update` and `insert` is an actual [C# code](Coding) that is compiled into [methods](Methods).
+
+![Rule Processing](https://raw.githubusercontent.com/unforbidable/patcher/master/doc/graphs/ruleprocessing.png)
