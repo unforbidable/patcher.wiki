@@ -10,4 +10,4 @@ The tool is a console application which accepts several command line [options](O
 That the tool can only work with (override or copy) the kind of [forms](Forms) it supports.
 
 ##### Requirements
-[.NET Framework 4.0](http://www.microsoft.com/en-us/download/details.aspx?id=17718) or higher likely already installed.
+[.NET Framework 4.0](http://www.microsoft.com/en-us/download/details.aspx?id=17718) or higher, very likely already installed.
