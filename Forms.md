@@ -2,7 +2,7 @@ The following is the complete list of forms supported by the tool. See the respe
 
 Follow the links to learn more about what methods and properties each form provides and other details.
 
-Name            | Type   | Cast       | Filter     | Skyrim      | Notes
+Name            | Kind   | Cast       | Filter     | Skyrim      | Notes
 :---------------|:-------|:----------:|:----------:|:-----------:|:------
 Form List       | `FLST` | `AsFlst()` | `OfFlst()` | [Yes](FLST) | 
 Global Variable | `GLOB` | `AsGlob()` | `OfGlob()` | [Yes](GLOB) |
