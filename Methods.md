@@ -22,7 +22,7 @@ The expression may consist of several operands and logical operators such as `!`
 ### Select
 `select` element is compiled into a method that has a single parameter `Source` and returns no value.  `Source` parameter represents the form that has met the criteria of the rule.
 
-It is not possible to changes any form in this operation, i.e. the operation does not override or copy the source form. The following example demonstrates a `select` element that adds a [tag](Rules | Coding | Tags) to the form:
+It is not possible to changes any form in this operation, i.e. the operation does not override or copy the source form. The following example demonstrates a `select` element that adds a [tag](Tags) to the form:
 ```XML
 <select>
   Source.Tag("ProcessMeLater");
@@ -34,7 +34,7 @@ A `select` operation may also assist during rule development because it allows p
   Debug.Message("Found form: " + Source.EditorId);
 </select>
 ```
-When `select` elements that are part of a non-query rule (meaning a rule that lacks the `from` element) the `Source` parameter will not be available. One can still retrieve forms via `Forms.Find()` and similar methods and [tag](Tagging) them for later.
+When `select` elements that are part of a non-query rule (meaning a rule that lacks the `from` element) the `Source` parameter will not be available. One can still retrieve forms via `Forms.Find()` and similar methods and [tag](Tags) them for later.
 
 ### Update
 `update` element is compiled into a method that has two parameters, `Source` and `Target` and returns `true` or `false`. `Source` parameter represents the form that has met the criteria of the rule and `Target` parameter represents a copy of that form that will accept changes made inside the method. If the method returns `true` the copy will replace the original form.
