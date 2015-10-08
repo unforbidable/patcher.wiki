@@ -1,6 +1,9 @@
-**Global Variable** forms inherit methods and properties from `Generic Form` (see [Objects](Objects)) and in addition have the following properties:
+**Global Variable** forms have the following properties:
 ```C#
-// Gets or sets the Editor ID associated with this form
+// Gets the Form ID associated with this form.
+uint FormId { get; }
+
+// Gets or sets the Editor ID associated with this form.
 string EditorId { get; set; }
 
 // Gets or sets the type of the value
