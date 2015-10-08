@@ -6,10 +6,10 @@ uint FormId { get; }
 // Gets or sets the Editor ID associated with this form.
 string EditorId { get; set; }
 
-// Gets or sets the type of the value
+// Gets or sets the type of the value.
 char Type { get; set; }
 
-// Gets or sets the value of this Global Variable
+// Gets or sets the value of this Global Variable.
 var Value { get; set; }
 ```
 Supported `Type` values are `'s'` for `short`, `'l'` for `int` and `'f'` for `float`. When creating a new **Global Variable** form `Type` must be set before `Value` can be set.
