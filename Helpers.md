@@ -30,7 +30,7 @@ var Forms.FindAll()
 // Retrieves a collection of forms that have been tagged with specified text.
 var Forms.FindAllHavingTag(string tag)
 ```
-This set of methods return a collection of forms. `Forms.FindAll()` retrieves every single form while `Forms.FindAllHavingTag()` retrieves any form that has been tagged with a certain tag. A returned list of forms may be empty, but never `null`.
+This set of methods return a collection of forms. `Forms.FindAll()` retrieves every single form while `Forms.FindAllHavingTag()` retrieves any form that has been tagged with a certain tag. A returned forms collection may be empty, but never `null`.
 
 Method `Forms.FindAll()` will retrieve a huge number of forms and on its own is not very practical and and working with such a huge list is not very effective. This method is used as a starting point in a chain of filters that is used to retrieve a very specific set of forms. Consider the following one-liner that will retrieve a list armors that have armor rating greater than `100`:
 ```C#
