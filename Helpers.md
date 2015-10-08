@@ -21,11 +21,16 @@ The following one-liner can be used to find and cast a form of a specific type, 
 var myGlobalVariable = Forms.FindForm("MyGlobalVariable").AsGlob();
 ```
 While Editor IDs are not strictly unique method `Forms.Find(string editorId)` never returns more than one form. In the event when two or more forms share the same Editor ID the form loaded or created last will be returned.
+
+Following methods of `Forms` helper object can bu used to retrieve form [collections](Collections):
 ```C#
-var Forms.FindAll();
-var Forms.FindAllHavingTag(string tag);
+// Retrieves the collection of all forms.
+var Forms.FindAll()
+
+// Retrieves a collection of forms that have been tagged with specified text.
+var Forms.FindAllHavingTag(string tag)
 ```
-This set of methods return a list of forms. `Forms.FindAll()` retrieves every single form while `Forms.FindAllHavingTag()` retrieves any form that has been tagged with a certain tag. A returned list of forms may be empty, but never `null`.
+This set of methods return a collection of forms. `Forms.FindAll()` retrieves every single form while `Forms.FindAllHavingTag()` retrieves any form that has been tagged with a certain tag. A returned list of forms may be empty, but never `null`.
 
 Method `Forms.FindAll()` will retrieve a huge number of forms and on its own is not very practical and and working with such a huge list is not very effective. This method is used as a starting point in a chain of filters that is used to retrieve a very specific set of forms. Consider the following one-liner that will retrieve a list armors that have armor rating greater than `100`:
 ```C#
@@ -33,9 +38,9 @@ var lightArmors = Forms.FindAll().OfArmo().Where(a => a.ArmorRating > 100);
 ```
 Method `OfArmo()` filters the list to forms that are of type `ARMO` and method `Where()` applies another filter based on condition `a.ArmorRating > 100`. The result is a much more specific list of forms of known type, i.e. `ARMO`, that should be much more fun to work with.
 
-> TIP: Do not hesitate to use the method `Forms.FindAll()` even if you know you will end up with a list containing only a handful of forms once all filers are applied. This methods never actually works with a huge list of forms and the final list of forms is created only then when it is assigned to a property of a form (such as `Forms` property of `FLST`) or during a `foreach` iteration.
+> TIP: Do not hesitate to use the method `Forms.FindAll()` even if you know you will end up with a collection containing only a handful of forms once all filers are applied. This methods never actually works with a huge list of forms and the final collection of forms is created only then when it is assigned to a property of a form (such as `Items` property of `FLST`) or during a `foreach` iteration.
 
-> TIP: Consider using list filters such as `Where()` as much as possible and avoid iterating huge list when you know in advance you only need a more specific list of forms.
+> TIP: Consider using list filters such as `Where()` as much as possible and avoid iterating huge list when you know in advance you only need a more specific collection of forms.
 
 While any form can be retrieved with the help of the `Forms` helper object, remember they cannot be modified. They can only be tagged or assigned as a reference or its parts copied to the properties of the `Target` form. 
 
@@ -61,6 +66,7 @@ Returns either `a` or `b`, whichever is greater.
 void Debug.Message(string text)
 
 // Prints various details about an object.
+// Since: 1.1.0
 void Debug.Dump(string name, var value)
 
 // Raises an error with the specified message if the specified expression 
