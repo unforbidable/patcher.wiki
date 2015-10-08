@@ -12,7 +12,7 @@ Each rule may contain the following properties:
 
 * `description` represents a long description of the rule which is not used by the tool in any way.
 
-* `from` informs the engine which type of forms will be queried, e.g. `GLOB`, `ARMO`, `ALCH`. When `from` property is not provided the rule will run only once, which is handy for creating new forms from scratch (not by making copies of existing forms). Note that when `FROM` property is not provided properties `where`, `select` and `update` properties are ignored.
+* `from` informs the engine which type of forms will be queried, e.g. `GLOB`, `ARMO`, `ALCH`. When `from` property is not provided the rule will run only once, which is handy for creating new forms from scratch (not by making copies of existing forms). Note that when `FROM` property is not provided properties `where` and `update` properties are ignored, and each `select` and `insert` methods are run executed exactly once.
 
 * `where` specifies the criteria on which forms are queried, e.g. `Source.HasKeyword("ArmorLight")`. When `where` property is not provided the rule will run on all forms of type specified by the `from` property.
 
@@ -24,4 +24,5 @@ Each rule may contain the following properties:
 
 The value of `where`, `select`, `update` and `insert` is an actual [C# code](Coding) that is compiled into [methods](Methods).
 
+The following graph shows every possible path a rule can be processed, depending on which properties are defined:
 ![Rule Processing](https://raw.githubusercontent.com/unforbidable/patcher/master/doc/graphs/ruleprocessing.png)
