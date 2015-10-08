@@ -1,50 +1,48 @@
-### Generic Collection
-`Generic Collection` serves as the base for more specific collections. The type of parameter `item` is variable (i.e. generic) and depends on which type of items the specific collection may contain. A collection may contain primitives types such as `int` and `string`, data structures (see [Objects](Objects)) or [forms](Forms).
-
-`Generic Collection` (and also every other collection) has the following properties and methods:
-```C#
-// Gets the number of items in the collection.
-int Count { get; }
-
-// Checks whether an item is in the collection.
-bool Contains(var item);
-
-// Adds an item into the collection.
-void Add(var item);
-
-// Removes an item from the collection.
-void Remove(var item);
-
-// Removes all items from the collection.
-void Clear();
-```
-
 ### Generic Form Collections
 `Generic Form Collection` is a collection that may contain forms of any kind. 
 
-An example of `Generic Form Collection` is property `Forms` of a [Form List](FLST) form. Helper methods such as  `Forms.FindAll()` return a `Generic Form Collection` as well.
+An example of `Generic Form Collection` is property `Items` of a [Form List](FLST) form. Helper methods such as  `Forms.FindAll()` return a `Generic Form Collection` as well.
 
-In addition to properties and methods inherited from `Generic Collection`, `Generic Form Collection` provides the following methods:
+`Generic Form Collection` provides the following properties and methods:
 ```C#
-// Checks whether a form with specified Editor ID is in the collection.
-bool Contains(string editorId);
+// Gets the number of forms in the collection.
+int Count { get; }
 
-// Adds a form with specified Editor ID to the collection.
-void Add(string editorId);
+// Adds specified from to the collection.
+void Add(var form)
 
-// Removes a form with specified Editor ID from the collection.
-void Remove(string editorId);
+// Adds the form with specified Editor ID to the collection.
+void Add(string editorId)
 
-// Provides a new form collection that contains only froms from the current
+// Removes specified from from the collection.
+void Remove(var form)
+
+// Removes the form with specified Editor ID from the collection.
+void Remove(string editorId)
+
+// Checks whether specified form is in the collection.
+bool Contains(var form)
+
+// Checks whether the form with specified Editor ID is in the collection.
+bool Contains(string editorId)
+
+// Provides a new form collection that contains only forms from the current
 // collection that have been tagged with a specified text.
 var HavingTag(string text)
 
 // Provides a new form collection that contains only forms from the current
 // collection that satisfy the specified predicate.
-var Where(delegate predicate);
-```
-If no form with the specified Editor ID can be found, an error will occur.
+var Where(delegate predicate)
 
+// Tags all forms in the collection with specified text.
+void TagAll(string text)
+```
+If no form with the specified Editor ID can be found, nothing happens but a warning appears in the console.
+
+Method `Where()` accepts a function `delegate` that takes each form as the input and returns true if the form meets the criteria. Delegates are similar to inline functions in other programming languages. Following example uses method `Where()` to retrieve the collection of [armors](ARMO) with armor rating greater than 50:
+```C#
+
+```
 ### Specific Form Collections
 A specific form collection is a collection that may contain only forms of one specific kind. An example of a specific form collection is `Keyword Collection` which represents property `Keywords` of an [Armor](ARMO) form  and of other forms that can be assigned a [Keyword](KYWD).
 
