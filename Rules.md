@@ -1,6 +1,6 @@
 Rules are stored in XML files called rule files. Multiple rule files may be associated with a plugin and multiple rules may be stored in a single rule file. The order in which rules are run depends on the plugin load order, file name and position in the rule file.
 
-The tool will look for rules using the following path and pattern:
+The tool will look for rule files using the following path and pattern:
 
     {DataFolder}/Patcher/rules/{RuleSet}/{plugin.ext}/*.rules
 
