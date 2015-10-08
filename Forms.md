@@ -3,12 +3,12 @@ The following is the complete list of forms supported by the tool. See the respe
 
 Follow the links to learn more about what methods and properties each form provides and other details.
 
-Name            | Kind   | Cast       | Filter     | Skyrim      | Notes
+Name            | Kind   | Cast       | Filter     | Skyrim      | Since
 :---------------|:-------|:----------:|:----------:|:-----------:|:------
-Form List       | `FLST` | `AsFlst()` | `OfFlst()` | [Yes](FLST) | 
-Global Variable | `GLOB` | `AsGlob()` | `OfGlob()` | [Yes](GLOB) |
-Game Setting    | `GMST` | `AsGmst()` | `OfGmst()` | [Yes](GMST) |
-Keyword         | `KYWD` | `AsKywd()` | `OfKywd()` | [Yes](KYWD) |
+Form List       | `FLST` | `AsFlst()` | `OfFlst()` | [Yes](FLST) | 1.0.0
+Global Variable | `GLOB` | `AsGlob()` | `OfGlob()` | [Yes](GLOB) | 1.0.0
+Game Setting    | `GMST` | `AsGmst()` | `OfGmst()` | [Yes](GMST) | 1.0.0
+Keyword         | `KYWD` | `AsKywd()` | `OfKywd()` | [Yes](KYWD) | 1.0.0
 
 Method in column **Cast** can be used to cast a `Generic Form` (see below) into the respective form (so that its methods and properties can be accessed) and will return `null` if the `Generic Form` is not actually the requested kind of form.
 
