@@ -11,11 +11,17 @@ The `where` element value consists only of the expression without a `return` key
 ```
 The expression is evaluated and the result is passed back to the engine indicating whether the form meets the criteria of the rule. Only if the returned value is `true` the operations associated with this rule will be applied to the form.
 
-The expression may consist of several operands and logical operators such as `!`, `&&` and `||` but remember that inside an XML element you cannot use `&` directly (unless you use CDATA but that may look even uglier):
+The expression may consist of several operands and logical operators such as `!`, `&&` and `||` but remember that in an XML file you cannot use `&` (and `<`) directly:
 ```XML
 <where>
-  Source.Name.Contains("Iron") &amp;&amp; Source.HasKeyword("WeaponTwoHanded")
+  Source.Name.Contains("Iron") &amp;&amp; Source.Armatures.Count &lt; 5
 </where>
+```
+An alternative is to use CDATA like this:
+```XML
+<where><![CDATA[
+  Source.Name.Contains("Iron") && Source.Armatures.Count < 5
+]]></where>
 ```
 > TIP: Performance cost of `where` methods should be considered because it will be called for each form of the queried type. The engine will try to optimize expressions when it can, such as when a single indexed property is being compared, such as `Source.EditorId == "SomeEditorID"`, however.
 
