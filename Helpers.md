@@ -34,7 +34,7 @@ This set of methods return a collection of forms. `Forms.FindAll()` retrieves ev
 
 Method `Forms.FindAll()` will retrieve a huge number of forms and on its own is not very practical and and working with such a huge list is not very effective. This method is used as a starting point in a chain of filters that is used to retrieve a very specific set of forms. Consider the following one-liner that will retrieve a list armors that have armor rating greater than `100`:
 ```C#
-var lightArmors = Forms.FindAll().OfArmo().Where(a => a.ArmorRating > 100);
+var toughArmors = Forms.FindAll().OfArmo().Where(a => a.ArmorRating > 100);
 ```
 Method `OfArmo()` filters the list to forms that are of type `ARMO` and method `Where()` applies another filter based on condition `a.ArmorRating > 100`. The result is a much more specific list of forms of known type, i.e. `ARMO`, that should be much more fun to work with.
 
