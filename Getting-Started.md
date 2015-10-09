@@ -20,7 +20,7 @@ Activate the new plugin, i.e. `Dummy.esp`, and create another folder in your rul
 
     Data\Patcher\rules\default\Dummy.esp\
 
->Note: The hosting plugin and any existing plugin for that matter will never be modified.
+>**note** The hosting plugin and any existing plugin for that matter will never be modified.
 
 ##### 3. Consider the Load Order
 Rules are run in the same order in which the plugins they belong to are loaded. Unless you are going to place your rules into the `default` rule folder where other rules might be placed, eventually, the load order is not relevant.
@@ -36,7 +36,7 @@ Use your favorite favorite text editor and create a new file in the folder named
 
 Make sure the file extension is `.rules`, and not `.xml`. More than one rule file can be created, eventually. Rule files will be loaded in the alphabetical order.
 
-> Tip: Consider starting rule names with numbers including leading zeros, i.e. `10`, `05`, `90` to indicate the order of rule files explicitly, and leave room for numbers to be inserted later.
+> **tip** Consider starting rule names with numbers including leading zeros, i.e. `10`, `05`, `90` to indicate the order of rule files explicitly, and leave room for numbers to be inserted later.
 
 Copy the following text into your new file and save the file:
 ```XML
@@ -63,11 +63,11 @@ In order to keep things simple let us create a rather simple rule that will chan
   </update>
 </rule>
 ```
-> TIP: Consider giving each rule a name and description, and comment the source code to humor whoever might be going to try to figure out what exactly is the rule supposed to do. Because that might be you.
+> **tip** Consider giving each rule a name and description, and comment the source code to humor whoever might be going to try to figure out what exactly is the rule supposed to do. Because that might be you.
 
 Elements `name` and `description` are optional but keep in mind naming rules will help when troubleshooting them.
 
-Element `from` specifies which type of form the rule will consider, i.e. `GMST`.
+Element `from` specifies which kind of form the rule will consider, i.e. `GMST`.
 
 Element `where` specifies the condition the forms must meet, i.e. having a specific Editor ID. `Source` refers to each form that is being evaluated.
 
@@ -94,4 +94,4 @@ If you chose a rule folder other than `default`, such as `testing`, run the tool
 
 And there you go! If all went well there is a new plugin file named `Patcher-default.esp` (or `Patcher-testing.esp`) in your data folder.
 
-> TIP: Consider creating a .bat file that will run the tool with frequently used options.
+> **tip** Consider creating a .bat file that will run the tool with frequently used options.
