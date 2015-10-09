@@ -5,7 +5,7 @@ The complete list of all available options will be printed when option `-h` or `
 ```
  -d, --data               Path to the game data folder.
                           A path relative to the executable is allowed.
-                          Default: Data
+                          Default: ..
  -r, --rules              Name of the folder contaning rules to run that is
                           located in Patcher\rules
                           in the game data folder.
