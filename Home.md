@@ -7,7 +7,7 @@ Feel free to download the compiled tool with some demos as a mod at [nexusmods.c
 > **!** Source files will be available the moment I figure GIT out.
 
 ##### Usage
-The tool is a console application which accepts several command line [options](Options). Unless the tool is run from `Patcher` folder the the game data folder is is necessary to specify the path to the game data folder using option `-d` or `--data` as follows:
+The tool is a console application which accepts several command line [options](Options). Unless the tool is run from `Patcher` folder in the game data folder it is necessary to specify the path to the game data folder using option `-d` or `--data` as follows:
 
     patcher --data="C:\Program Files\Steam\steamapps\common\skyrim\Data"
 
