@@ -1,5 +1,5 @@
 ### Supported Forms
-The following is the complete list of forms supported by the tool. See the respective column to see whether a form is supported for a specific game.
+The following is the complete list of forms supported by the tool. See the respective column that indicates whether a form is supported for a specific game.
 
 Follow the links to learn more about what methods and properties each form provides and other details.
 
