@@ -42,7 +42,7 @@ Copy the following text into your new file and save the file:
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <rules>
-  <!-- Delete this line and place rule elements here! -->
+  <!-- Delete this line and place a rule definition here! -->
 </rules>
 ```
 ##### 5. Write a Rule 
