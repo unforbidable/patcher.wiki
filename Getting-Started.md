@@ -12,13 +12,15 @@ If you plan to do some minor tweaks and fixes just for yourself, feel free to us
 ##### 2. Choose a Plugin That Will Host Your Rules
 Every rule needs to belong to a plugin. You can choose any one - it depends on what you plan to do. If you are making a patch for a certain plugin, choose that plugin. If you plan to make some minor but broad changes, you can create a new, empty plugin.
 
-You can create an empty plugin by running the very tool while specifying a rule folder that does not exist. The tool will complain a bit, but it will do the job:
+You can create an empty plugin by running this tool and specifying a rule folder that does not exist. The tool may complain a bit, but it will do the job:
 
     patcher --rules=dummy --output="Dummy.esp"
 
 Activate the new plugin, i.e. `Dummy.esp`, and create another folder in your rule folder named after the plugin:
 
     Data\Patcher\rules\default\Dummy.esp\
+
+> NOTE: The hosting plugin and any existing plugin for that matter will never be modified.
 
 ##### 3. Consider the Load Order
 Rules are run in the same order in which the plugins they belong to are loaded. Unless you are going to place your rules into the `default` rule folder where other rules might be placed, eventually, the load order is not relevant.
