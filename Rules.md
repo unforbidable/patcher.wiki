@@ -4,7 +4,7 @@ The tool will look for rule files using the following path and pattern:
 
     {DataFolder}/Patcher/rules/{RuleSet}/{plugin.ext}/*.rules
 
-By default, a folder named `Data` located where the tool is installed will be used as the Data Folder and rule set named `default` will be used as the rule set to run, but another data folder and rule set name may be specified via command line [options](Options). Note that only folders named after active plugins will be run.
+By default, the tool will used the parent folder where its run from as as the Data Folder and rule set named `default` will be used as the rule set to run, but another data folder and rule set name may be specified via command line [options](Options). Note that only folders named after active plugins will be run.
 
 Each rule may contain the following properties:
 
