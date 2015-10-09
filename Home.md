@@ -3,11 +3,11 @@ This tool allows automatic creation of plugin files according to predefined [rul
 Rules are stored in XML files located in the Data folder and consist largely of C# source [code](Rules | Coding) that is compiled and executed at run-time.
 
 ##### Usage
-The tool is a console application which accepts several command line [options](Options). Unless the tool is run from the game folder is is necessary to specify the path to the game data folder using option `-d` or `--data` as follows:
+The tool is a console application which accepts several command line [options](Options). Unless the tool is run from `Patcher` folder the the game data folder is is necessary to specify the path to the game data folder using option `-d` or `--data` as follows:
 
     patcher --data="C:\Program Files\Steam\steamapps\common\skyrim\Data"
 
 The tool can only work with (override or copy) the kind of [forms](Forms) it supports.
 
 ##### Requirements
-[.NET Framework 4.0](http://www.microsoft.com/en-us/download/details.aspx?id=17718) or higher, very likely already installed.
+[.NET Framework 4.0](http://www.microsoft.com/en-us/download/details.aspx?id=17718) or higher, very likely already installed on your computer.
