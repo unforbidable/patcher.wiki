@@ -20,7 +20,7 @@ Activate the new plugin, i.e. `Dummy.esp`, and create another folder in your rul
 
     Data\Patcher\rules\default\Dummy.esp\
 
-> NOTE: The hosting plugin and any existing plugin for that matter will never be modified.
+>Note: The hosting plugin and any existing plugin for that matter will never be modified.
 
 ##### 3. Consider the Load Order
 Rules are run in the same order in which the plugins they belong to are loaded. Unless you are going to place your rules into the `default` rule folder where other rules might be placed, eventually, the load order is not relevant.
@@ -36,7 +36,7 @@ Use your favorite favorite text editor and create a new file in the folder named
 
 Make sure the file extension is `.rules`, and not `.xml`. More than one rule file can be created, eventually. Rule files will be loaded in the alphabetical order.
 
-> TIP: Consider starting rule names with numbers including leading zeros, i.e. `10`, `05`, `90` to indicate the order of rule files explicitly.
+> Tip: Consider starting rule names with numbers including leading zeros, i.e. `10`, `05`, `90` to indicate the order of rule files explicitly, and leave room for numbers to be inserted later.
 
 Copy the following text into your new file and save the file:
 ```XML
