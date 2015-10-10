@@ -14,6 +14,11 @@ Method in column **Cast** can be used to cast a `Generic Form` (see below) into 
 
 Method in column **Filter** can be used to create the respective specific form collection from a `Generic Form Collection` (see [Collections](Collections)) that will contain only forms of the specific kind. The result can be an empty collection in case the `Generic Form Collection` contained no forms of the specific kind.
 
+### Unsupported Forms
+Unsupported forms differ from supported forms in that they cannot be overridden, copied or created and their properties other than Form ID and Editor ID are not available - they will be treated as a `Generic Form` that cannot be cast to a specific kind of form. 
+
+They can still be retrieved by methods such as `Forms.Find()` and `Forms.FindAll()` and assigned to properties of supported forms as a reference, or added to collection.
+
 ### Generic Form
 `Generic Form` serves as the base for all [forms](Forms) and provides the following methods and properties:
 ```C#
