@@ -19,6 +19,13 @@ Unsupported forms differ from supported forms in that they cannot be overridden,
 
 They can still be retrieved by methods such as `Forms.Find()` and `Forms.FindAll()` and assigned to properties of supported forms as a reference, or added to collection.
 
+### Unresolved Forms
+Unresolved forms are treated much like unsupported forms except they have only a Form ID.
+
+Unresolved forms come about from references to forms that do not exist, or because the tool will deliberately skip these forms while loading plugin.
+
+Saving plugin that reference unresolved forms will produce a warning, but will work as intended as long as the form really exists.
+
 ### Generic Form
 `Generic Form` serves as the base for all [forms](Forms) and provides the following methods and properties:
 ```C#
