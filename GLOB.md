@@ -22,4 +22,4 @@ Supported `Type` values are `'s'` for `short`, `'l'` for `int` and `'f'` for `fl
 
 Changing a constant **Global Variable** value will result in a warning.
 
-Note that the value is always saved as a `float` internally, meaning large numbers may loose some precision.
+Note that the value is always saved as a `float` internally, meaning large numbers may loose some precision. (More at [uesp.net](http://www.uesp.net/wiki/Tes5Mod:Mod_File_Format/GLOB).)
