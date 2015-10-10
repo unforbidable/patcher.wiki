@@ -20,6 +20,6 @@ Supported `Type` values are `'s'` for `short`, `'l'` for `int` and `'f'` for `fl
 
 `Value` should be set to a value of the correct type as specified by `Type`. The framework will try to convert the value if necessary to avoid run-time errors but large numbers may get truncated or precision may get lost if the type cannot contain such a value.
 
-Changing a constant GLOB value will result in a warning.
+Changing a constant **Global Variable** value will result in a warning.
 
 Note that the value is always saved as a `float` internally, meaning large numbers may loose some precision.
