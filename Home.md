@@ -9,7 +9,7 @@ The tool is a console application which accepts several command line [options](O
 
     patcher --data="C:\Program Files\Steam\steamapps\common\skyrim\Data"
 
-The tool can only work with (override or copy) the kind of [forms](Forms) it supports.
+The tool can only override, copy and create the kind of [forms](Forms) it supports.
 
 ##### Requirements
 * [.NET Framework 4.0](http://www.microsoft.com/en-us/download/details.aspx?id=17718) or higher, very likely already installed on your computer.
