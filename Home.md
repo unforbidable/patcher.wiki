@@ -14,3 +14,7 @@ The tool can only override, copy and create the kind of [forms](Forms) it suppor
 ##### Requirements
 * [.NET Framework 4.0](http://www.microsoft.com/en-us/download/details.aspx?id=17718) or higher, very likely already installed on your computer.
 * [The Elder Scrolls V: Skyrim](http://store.steampowered.com/agecheck/app/72850/)
+
+##### Credits
+* [Unofficial Elder Scrolls Pages](http://www.uesp.net/wiki/Tes5Mod:Main_Page)
+* [TES5Edit](http://www.nexusmods.com/skyrim/mods/25859/)
