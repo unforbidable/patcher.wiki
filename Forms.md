@@ -5,7 +5,8 @@ Follow the links to learn more about what methods and properties each form provi
 
 Name            | Kind   | Cast       | Filter     | Skyrim      | Since
 :---------------|:-------|:----------:|:----------:|:-----------:|:------
-Armor           | `ARMO` | `AsArmo()` | `OfArmo()` | [No](ARMO) | 1.1.0
+Consumable      | `ALCH` | `AsAlch()` | `OfAlch()` | [No](ALCH)  | 1.2.0
+Armor           | `ARMO` | `AsArmo()` | `OfArmo()` | [No](ARMO)  | 1.1.0
 Form List       | `FLST` | `AsFlst()` | `OfFlst()` | [Yes](FLST) | 1.0.0
 Global Variable | `GLOB` | `AsGlob()` | `OfGlob()` | [Yes](GLOB) | 1.0.0
 Game Setting    | `GMST` | `AsGmst()` | `OfGmst()` | [Yes](GMST) | 1.0.0
