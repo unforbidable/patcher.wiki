@@ -6,6 +6,12 @@ uint FormId { get; }
 // Gets or sets the Editor ID associated with this form.
 string EditorId { get; set; }
 
+// Tags the form with the specified text.
+void Tag(string text)
+
+// Checks whether the form has been tagged with the specified text.
+bool HasTag(string text)
+
 // Gets or sets the type of the value.
 char Type { get; set; }
 
