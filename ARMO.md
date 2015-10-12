@@ -1,6 +1,6 @@
 ##### Properties
 
-Property | Description
+Name | Description
 -----|------------
 `FormId` | Gets the Form ID of this **Armor**.
 `EditorId` | Gets or sets the Editor ID of this **Armor**.
@@ -23,7 +23,7 @@ Property | Description
 
 ##### Methods
 
-Method | Description
--------|------------
+Name | Description
+-----|------------
 `Tag(string)` | Tags the form with a text.
 `HasTag(string)` | Determines whether the form has been tagged with a text.
