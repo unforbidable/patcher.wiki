@@ -10,7 +10,7 @@ Name | Description
 `ObjectBounds` | Gets or sets the [Object Bounds](Objects#object-bounds) of this **Armor**.
 `FullName` | Gets or sets the in-game name (`string`) of this **Armor**.
 `Enchantment` | Gets or sets the [Enchantment](ENCH) of this **Armor**.
-`UsingSkill` | Gets or sets the [Skill](Constants#skill) that is used when this **Armor** is worn.
+`Skill` | Gets or sets the [Skill](Constants#skill) that is used when this **Armor** is worn.
 `PickUpSound` | Gets or sets the [Sound](SNDR) that plays when this **Armor** is picked up.
 `DropSound` | Gets or sets the [Sound](SNDR) that plays when this **Armor** is dropped.
 `EquipmentSlot` | Gets or sets the shield [Equipment Slot](EQUP) (shields only).
@@ -32,4 +32,4 @@ Name | Description
 `HasTag(string)` | Determines whether the form has been tagged with a text.
 
 ##### Remarks
-Property `UsingSkill` can be assigned values `Skill.LightArmor`, `Skill.HeavyArmor` and `Skill.None` only. If no value is assigned the value will default to `Skill.LightArmor` for newly created **Armors**.
+Property `Skill` can be assigned values `Skill.LightArmor`, `Skill.HeavyArmor` and `Skill.None` only. If no value is assigned the value will default to `Skill.LightArmor` for newly created **Armors**.
