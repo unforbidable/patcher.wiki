@@ -46,7 +46,7 @@ var myArmors = Forms.FindAll().OfArmo().Where(a => a.ArmorRating > 50);
 For more on delegates see [Basics](Basics). Notice method `OfArmo()` has two purposes: For one, `Where()` is called only on a subset of all forms, i.e. of kind `ARMO`, and second, it converts the `Generic Form Collection` retrieved by `Forms.FindAll()` into a `Specific Form Collection` which makes specific form properties, i.e. `ArmorRating`, available.
 
 ### Specific Form Collections
-A specific form collection is a collection that may contain only forms of one specific kind. An example of a specific form collection is `Keyword Collection` which represents property `Keywords` of an [Armor](ARMO) form  and of other forms that can be assigned a [Keyword](KYWD).
+A specific form collection is a collection that may contain only forms of one specific kind. An example of a specific form collection is `Keyword Collection` which represents property `Keywords` of an [Armor](ARMO) form  which can only be assigned a [Keyword](KYWD).
 
 An attempt to add a form of incompatible form type to a specific form collection will result in an error.
 
