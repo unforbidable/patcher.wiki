@@ -17,9 +17,9 @@ Name | Description
 `BashImpact` | Gets or sets the shield bash [Impact Data Set](IPDS) (shields only).
 `BashMaterial` | Gets or sets the shield bash [Material](MATT) (shields only).
 `Race` | Gets or sets the [Race](RACE) for some reason.
-`Keywords` | Gets or sets the [Keyword](KYWD) [Form Collection](Collections#specific-form-collection).
+`Keywords` | Gets or sets the [Keyword](KYWD) [Form Collection](Collections#specific-form-collections).
 `Description` | Gets or sets the description that may override the enchantment description.
-`Armatures` | Gets or sets the [Armature](ARMA) [Form Collection](Collections#specific-form-collection).
+`Armatures` | Gets or sets the [Armature](ARMA) [Form Collection](Collections#specific-form-collections).
 `Value` | Gets or sets the value (`float`) of this **Armor**.
 `Weight` | Gets or sets the weight (`float`) of this **Armor**.
 `Template` | Gets or sets the **Armor** that is used as the template.
