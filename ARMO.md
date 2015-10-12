@@ -15,17 +15,17 @@ Name | Description
 `Skill` | Gets or sets the [Skill](Constants#skill) that is used when this **Armor** is worn.
 `BodyNodes` | Gets or sets the [Body Nodes](Constants#body-nodes) used to determine which body parts this **Armor** uses.
 `PickUpSound` | Gets or sets the [Sound](SNDR) that plays when this **Armor** is picked up.
-`DropSound` | Gets or sets the [Sound](SNDR) that plays when this **Armor** is dropped.
-`EquipmentSlot` | Gets or sets the shield [Equipment Slot](EQUP) (shields only).
-`BashImpact` | Gets or sets the shield bash [Impact Data Set](IPDS) (shields only).
-`BashMaterial` | Gets or sets the shield bash [Material](MATT) (shields only).
-`Race` | Gets or sets the [Race](RACE) that may use this armor.
+`PutDownSound` | Gets or sets the [Sound](SNDR) that plays when this **Armor** is dropped.
+`EquipType` | Gets or sets the shield [Equip Type](EQUP) (shields only).
+`BlockImpactDataSet` | Gets or sets the shield bash [Impact Data Set](IPDS) (shields only).
+`AlternateBlockMaterial` | Gets or sets the alternate [Material](MATT) used when blocking (shields only).
+`Race` | Gets or sets the [Race](RACE) that is allowed to wear this **Armor**.
 `Keywords` | Gets or sets the [Keyword](KYWD) [Form Collection](Collections#specific-form-collections).
 `Description` | Gets or sets the description (`string`) that may override the enchantment description.
-`Armatures` | Gets or sets the [Armature](ARMA) [Form Collection](Collections#specific-form-collections).
+`Models` | Gets or sets the [ArmorAddon](ARMA) [Form Collection](Collections#specific-form-collections).
 `Value` | Gets or sets the value (`float`) of this **Armor**.
 `Weight` | Gets or sets the weight (`float`) of this **Armor**.
-`Template` | Gets or sets the **Armor** that is used as the template.
+`TemplateArmor` | Gets or sets the **Armor** that is used as the template.
 
 ##### Methods
 
