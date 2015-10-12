@@ -11,6 +11,7 @@ Name | Description
 `FullName` | Gets or sets the in-game name (`string`) of this **Armor**.
 `Enchantment` | Gets or sets the [Enchantment](ENCH) of this **Armor**.
 `Skill` | Gets or sets the [Skill](Constants#skill) that is used when this **Armor** is worn.
+`BodyNodes` | Gets or sets the [Body Nodes](Constants#body-nodes) used to determine which body parts this **Armor** uses.
 `PickUpSound` | Gets or sets the [Sound](SNDR) that plays when this **Armor** is picked up.
 `DropSound` | Gets or sets the [Sound](SNDR) that plays when this **Armor** is dropped.
 `EquipmentSlot` | Gets or sets the shield [Equipment Slot](EQUP) (shields only).
