@@ -5,16 +5,16 @@ Follow the links to learn more about which methods and properties each form prov
 
 Name            | Kind   | Cast       | Filter     | Skyrim      | Since
 :---------------|:-------|:----------:|:----------:|:-----------:|:------
-Consumable      | `ALCH` | `AsAlch()` | `OfAlch()` | [No](ALCH)  | 1.2.0
-Armor           | `ARMO` | `AsArmo()` | `OfArmo()` | [No](ARMO)  | 1.1.0
-Form List       | `FLST` | `AsFlst()` | `OfFlst()` | [Yes](FLST) | 1.0.0
-Global Variable | `GLOB` | `AsGlob()` | `OfGlob()` | [Yes](GLOB) | 1.0.0
-Game Setting    | `GMST` | `AsGmst()` | `OfGmst()` | [Yes](GMST) | 1.0.0
-Keyword         | `KYWD` | `AsKywd()` | `OfKywd()` | [Yes](KYWD) | 1.0.0
+Consumable      | `ALCH` | `AsAlch()` | `OfAlch()` | [No](ALCH#skyrim)  | 1.2.0
+Armor           | `ARMO` | `AsArmo()` | `OfArmo()` | [No](ARMO#skyrim)  | 1.1.0
+Form List       | `FLST` | `AsFlst()` | `OfFlst()` | [Yes](FLST#skyrim) | 1.0.0
+Global Variable | `GLOB` | `AsGlob()` | `OfGlob()` | [Yes](GLOB#skyrim) | 1.0.0
+Game Setting    | `GMST` | `AsGmst()` | `OfGmst()` | [Yes](GMST#skyrim) | 1.0.0
+Keyword         | `KYWD` | `AsKywd()` | `OfKywd()` | [Yes](KYWD#skyrim) | 1.0.0
 
 Method in column **Cast** can be used to cast a `Generic Form` (see below) into the respective form (so that its methods and properties can be accessed) and will return `null` if the `Generic Form` is not actually the requested kind of form.
 
-Method in column **Filter** can be used to create the respective specific form collection from a `Generic Form Collection` (see [Collections](Collections)) that will contain only forms of the specific kind. The result can be an empty collection in case the `Generic Form Collection` contained no forms of the specific kind.
+Method in column **Filter** can be used to create the respective specific form collection from a `Generic Form Collection` (see [Collections](Collections#generic-form-collection)) that will contain only forms of the specific kind. The result can be an empty collection in case the `Generic Form Collection` contained no forms of the specific kind.
 
 ### Unsupported Forms
 Unsupported forms differ from supported forms in that they cannot be overridden, copied or created and their properties other than `FormId` and `EditorId` are not available - they will be treated as a `Generic Form` that cannot be cast to a specific kind of form. 
