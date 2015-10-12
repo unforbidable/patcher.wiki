@@ -1,4 +1,4 @@
-`ARMO` forms represent **Armors** but also shields.
+`ARMO` forms represent **Armors** and also shields.
 
 ##### Properties
 
