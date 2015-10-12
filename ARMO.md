@@ -30,3 +30,6 @@ Name | Description
 -----|------------
 `Tag(string)` | Tags the form with a text.
 `HasTag(string)` | Determines whether the form has been tagged with a text.
+
+##### Remarks
+Property `UsingSkill` can be assigned values `Skill.LightArmor`, `Skill.HeavyArmor` and `Skill.None` only.
