@@ -63,10 +63,10 @@ In example above, variable `allArmors` will become a specialized form collection
 Items in a collection can be iterated using the `foreach` statement:
 ```C#
 // Tag all armatures used by this armor
-foreach (var armature in armor.Armatures)
+foreach (var arma in armor.Models)
 {
-  // Cannot edit armature but we can tag it for further processing
-  armature.Tag("UsedByArmor_" + armor.EditorId);
+  // Cannot edit ARMA forms now but we can tag it to process in another rule
+  arma.Tag("UsedByArmor_" + armor.EditorId);
 }
 ```
 ##### Removing Items During an Iteration
