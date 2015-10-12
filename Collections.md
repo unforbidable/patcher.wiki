@@ -1,4 +1,4 @@
-### Generic Form Collections
+### Generic Form Collection
 `Generic Form Collection` is a collection that may contain forms of any kind. 
 
 An example of `Generic Form Collection` is property `Items` of a [Form List](FLST) form. Helper methods such as  `Forms.FindAll()` return a `Generic Form Collection` as well.
