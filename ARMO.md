@@ -8,7 +8,7 @@ Name | Description
 `EditorId` | Gets or sets the Editor ID of this **Armor**.
 `Scripts` | Gets or sets the [Script Collection](Collections#script-collection) containing scripts attached to this **Armor**.
 `ObjectBounds` | Gets or sets the [Object Bounds](Objects#object-bounds) of this **Armor**.
-`FullName` | Gets or sets the in-game name of this **Armor**.
+`FullName` | Gets or sets the in-game name (`string`) of this **Armor**.
 `Enchantment` | Gets or sets the [Enchantment](ENCH) of this **Armor**.
 `UsedSkill` | Gets or sets the [Skill](Constants#skill) that is used when this **Armor** is worn.
 `PickUpSound` | Gets or sets the [Sound](SNDR) that plays when this **Armor** is picked up.
@@ -18,7 +18,7 @@ Name | Description
 `BashMaterial` | Gets or sets the shield bash [Material](MATT) (shields only).
 `Race` | Gets or sets the [Race](RACE) that may use this armor.
 `Keywords` | Gets or sets the [Keyword](KYWD) [Form Collection](Collections#specific-form-collections).
-`Description` | Gets or sets the description that may override the enchantment description.
+`Description` | Gets or sets the description (`string`) that may override the enchantment description.
 `Armatures` | Gets or sets the [Armature](ARMA) [Form Collection](Collections#specific-form-collections).
 `Value` | Gets or sets the value (`float`) of this **Armor**.
 `Weight` | Gets or sets the weight (`float`) of this **Armor**.
