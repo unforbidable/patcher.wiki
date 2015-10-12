@@ -32,4 +32,4 @@ Name | Description
 `HasTag(string)` | Determines whether the form has been tagged with a text.
 
 ##### Remarks
-Property `UsingSkill` can be assigned values `Skill.LightArmor`, `Skill.HeavyArmor` and `Skill.None` only.
+Property `UsingSkill` can be assigned values `Skill.LightArmor`, `Skill.HeavyArmor` and `Skill.None` only. If no value is assigned the value will default to `Skill.LightArmor` for newly created **Armors**.
