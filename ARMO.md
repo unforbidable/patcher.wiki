@@ -10,6 +10,7 @@ Name | Description
 `ObjectBounds` | Gets or sets the [Object Bounds](Objects) of this **Armor**.
 `FullName` | Gets or sets the in-game name of this **Armor**.
 `Enchantment` | Gets or sets the [Enchantment](ENCH) of this **Armor**.
+`UsedSkill` | Gets or sets the [Skill](Constants) that is used when this **Armor** is worn.
 `PickUpSound` | Gets or sets the [Sound](SNDR) that plays when this **Armor** is picked up.
 `DropSound` | Gets or sets the [Sound](SNDR) that plays when this **Armor** is dropped.
 `EquipmentSlot` | Gets or sets the shield [Equipment Slot](EQUP) (shields only).
