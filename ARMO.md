@@ -6,20 +6,20 @@ Name | Description
 -----|------------
 `FormId` | Gets the Form ID of this **Armor**.
 `EditorId` | Gets or sets the Editor ID of this **Armor**.
-`Scripts` | Gets or sets the [Script Collection](Collections) containing scripts attached to this **Armor**.
-`ObjectBounds` | Gets or sets the [Object Bounds](Objects) of this **Armor**.
+`Scripts` | Gets or sets the [Script Collection](Collections#script-collection) containing scripts attached to this **Armor**.
+`ObjectBounds` | Gets or sets the [Object Bounds](Objects#object-bounds) of this **Armor**.
 `FullName` | Gets or sets the in-game name of this **Armor**.
 `Enchantment` | Gets or sets the [Enchantment](ENCH) of this **Armor**.
-`UsedSkill` | Gets or sets the [Skill](Constants) that is used when this **Armor** is worn.
+`UsedSkill` | Gets or sets the [Skill](Constants#skill) that is used when this **Armor** is worn.
 `PickUpSound` | Gets or sets the [Sound](SNDR) that plays when this **Armor** is picked up.
 `DropSound` | Gets or sets the [Sound](SNDR) that plays when this **Armor** is dropped.
 `EquipmentSlot` | Gets or sets the shield [Equipment Slot](EQUP) (shields only).
 `BashImpact` | Gets or sets the shield bash [Impact Data Set](IPDS) (shields only).
 `BashMaterial` | Gets or sets the shield bash [Material](MATT) (shields only).
 `Race` | Gets or sets the [Race](RACE) for some reason.
-`Keywords` | Gets or sets the [Keyword](KYWD) [Form Collection](Collections).
+`Keywords` | Gets or sets the [Keyword](KYWD) [Form Collection](Collections#specific-form-collection).
 `Description` | Gets or sets the description that may override the enchantment description.
-`Armatures` | Gets or sets the [Armature](ARMA) [Form Collection](Collections).
+`Armatures` | Gets or sets the [Armature](ARMA) [Form Collection](Collections#specific-form-collection).
 `Value` | Gets or sets the value (`float`) of this **Armor**.
 `Weight` | Gets or sets the weight (`float`) of this **Armor**.
 `Template` | Gets or sets the **Armor** that is used as the template.
