@@ -10,7 +10,7 @@ Name | Description
 `EditorId` | Gets or sets the Editor ID of this **Armor**.
 `Scripts` | Gets or sets the [Script Collection](Collections#script-collection) containing scripts attached to this **Armor**.
 `ObjectBounds` | Gets or sets the [Object Bounds](Objects#object-bounds) of this **Armor**.
-`FullName` | Gets or sets the in-game name (`string`) of this **Armor**.
+`FullName` | Gets or sets the in-game name of this **Armor**.
 `Enchantment` | Gets or sets the [Enchantment](ENCH) of this **Armor**.
 `MaleWorldModel` | Gets or sets the path to the world model (`.nif` file) that will be used by male player characters.
 `FemaleWorldModel` | Gets or sets the path to the world model (`.nif` file) that will be used by female player characters. If not specified the male world model will be used.
@@ -25,7 +25,7 @@ Name | Description
 `AlternateBlockMaterial` | Gets or sets the alternate [Material](MATT) used when blocking (shields only).
 `Race` | Gets or sets the [Race](RACE) that is allowed to wear this **Armor**.
 `Keywords` | Gets or sets the [Keyword](KYWD) [Form Collection](Collections#specific-form-collections).
-`Description` | Gets or sets the description (`string`) that may override the enchantment description.
+`Description` | Gets or sets the description that may override the enchantment description.
 `Models` | Gets or sets the [ArmorAddon](ARMA) [Form Collection](Collections#specific-form-collections).
 `Value` | Gets or sets the value (`float`) of this **Armor**.
 `Weight` | Gets or sets the weight (`float`) of this **Armor**.
