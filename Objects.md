@@ -27,7 +27,7 @@ Name | Description
 ##### Remarks
 When a new **Script** is added to a [Script Collection](Collections#script-collection) with method `Add(string)` properties are not added automatically. Properties must be added manually with method `AddProperty(string, Type)`. 
 
-Methods `SetProperty` will raise an error if a value of a wrong type is being set to a property. A `float` value can be assigned to a property of type `Int` however the value might get truncated. 
+Methods `SetProperty` will raise an error if a value of a wrong type is being set to a property. A `float` value can be assigned to a property of `Type.Int` however the value might get truncated. 
 
 When index `-1` is specified when adding a value to an array property the new value will be added at the end of an array:
 ```XML
