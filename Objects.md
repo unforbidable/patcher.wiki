@@ -31,8 +31,9 @@ Methods `SetProperty` will raise an error if a value of a wrong type is being se
 
 When index `-1` is specified when adding a value to an array property the new value will be added at the end of an array:
 ```XML
-Target.Script["MyScript"].AddProperty("MyProperty", Type.ArrayOfInt);
-Target.Script["MyScript"].SetProperty("MyProperty", 10, -1);
-Target.Script["MyScript"].SetProperty("MyProperty", 20, -1);
-Target.Script["MyScript"].SetProperty("MyProperty", 30, -1);
+Target.Scripts.Add("MyScript");
+Target.Scripts["MyScript"].AddProperty("MyProperty", Type.ArrayOfInt);
+Target.Scripts["MyScript"].SetProperty("MyProperty", 10, -1);
+Target.Scripts["MyScript"].SetProperty("MyProperty", 20, -1);
+Target.Scripts["MyScript"].SetProperty("MyProperty", 30, -1);
 ```
