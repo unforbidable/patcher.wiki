@@ -57,7 +57,26 @@ var keywordsFromList = Forms.Find("MyList").AsFlst().Forms.OfKywd();
 ```
 In example above, variable `allArmors` will become a specialized form collection, `Armor Collection` containing all armors. Variable `keywordsFromList` will be a `Keyword Collection` containing every keyword that is contained in the [Form List](FLST) form with Editor ID `MyList`. 
 
-## Using Collections
+### Script Collection
+A **Script Collection** represents a collection of [Scripts](Objects#scripts) that can be attached to any form that supports Papyrus scripting.
+
+##### Propterties
+
+Name | Description
+-----|------------
+`Count` | Gets the number of [Scripts](Objects#scripts) in this collection.
+
+##### Methods
+
+Name | Description
+-----|------------
+Contains(string) | Determines whether a script with specified name exists in this collection.
+Add(string) | Adds a new [Script](Objects#scripts) with specified name.
+Add(script) | Adds an existing [Scripts](Objects#scripts) that has been retrieved from another collection. 
+
+
+
+### Using Collections
 
 ##### Item Iteration
 Items in a collection can be iterated using the `foreach` statement:
