@@ -17,11 +17,11 @@ Name | Description
 `SetProperty(string, float)` | Sets the value of a scalar property with a specific name.
 `SetProperty(string, bool)` | Sets the value of a scalar property with a specific name.
 `SetProperty(string, Form)` | Sets the value of a scalar property with a specific name.
-`SetProperty(string, int, int)` | Sets a value of an array property with a specific name, at a given index.
-`SetProperty(string, string, int)` | Sets a value of an array property with a specific name, at a given index.
-`SetProperty(string, float, int)` | Sets a value of an array property with a specific name, at a given index.
-`SetProperty(string, bool, int)` | Sets a value of an array property with a specific name, at a given index.
-`SetProperty(string, Form, int)` | Sets a value of an array property with a specific name, at a given index.
+`SetProperty(string, int, int)` | Sets a value of an array property with a specific name, at a given index, or appends the value at the end, if index is -1.
+`SetProperty(string, string, int)` | Sets a value of an array property with a specific name, at a given index, or appends the value at the end, if index is -1.
+`SetProperty(string, float, int)` | Sets a value of an array property with a specific name, at a given index, or appends the value at the end, if index is -1.
+`SetProperty(string, bool, int)` | Sets a value of an array property with a specific name, at a given index, or appends the value at the end, if index is -1.
+`SetProperty(string, Form, int)` | Sets a value of an array property with a specific name, at a given index, or appends the value at the end, if index is -1.
 `ResetProperty(string)` | Resets a property so that the default value will be used.
 
 ##### Remarks
