@@ -27,8 +27,9 @@ Name | Description
 `Keywords` | Gets or sets the [Keyword](KYWD) [Form Collection](Collections#specific-form-collections).
 `Description` | Gets or sets the description that may override the enchantment description.
 `Models` | Gets or sets the [ArmorAddon](ARMA) [Form Collection](Collections#specific-form-collections).
-`Value` | Gets or sets the value (`float`) of this **Armor**.
+`Value` | Gets or sets the value (`int`) of this **Armor**.
 `Weight` | Gets or sets the weight (`float`) of this **Armor**.
+`ArmorRating` | Gets or sets the armor rating (`float`) of this **Armor**.
 `TemplateArmor` | Gets or sets the **Armor** that is used as the template.
 
 ##### Methods
