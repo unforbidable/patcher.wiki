@@ -35,7 +35,7 @@ It is usually better to set an absolute value instead of adding or multiplying b
 Notice letter `f` right after `1.5` which is necessary when assigning floating point numbers.
 
 ### Making all shields playable
-The following simple rule will make all shields are are currently non-playable playable:
+The following simple rule will make all shields playable:
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <rules>
@@ -51,4 +51,4 @@ The following simple rule will make all shields are are currently non-playable p
   </rule>
 </rules>
 ```
-Notice logical operator `&&` needs to be written as `&amp;&amp;` in a XML file.
+The rule is applied only to shields that are non-playable. Notice logical operator `&&` needs to be written as `&amp;&amp;` in a XML file.
