@@ -5,8 +5,8 @@ Follow the links to learn more about which methods and properties each form prov
 
 Name            | Kind   | Cast       | Filter     | Skyrim      | Since
 :---------------|:-------|:----------:|:----------:|:-----------:|:------
-Consumable      | `ALCH` | `AsAlch()` | `OfAlch()` | [No](ALCH#skyrim)  | 1.2.0
-Armor           | `ARMO` | `AsArmo()` | `OfArmo()` | [No](ARMO#skyrim)  | 1.1.0
+Consumable      | `ALCH` | `AsAlch()` | `OfAlch()` | [No](ALCH#skyrim) | 1.2.0
+Armor           | `ARMO` | `AsArmo()` | `OfArmo()` | [Yes](ARMO#skyrim) | 1.1.0
 Form List       | `FLST` | `AsFlst()` | `OfFlst()` | [Yes](FLST#skyrim) | 1.0.0
 Global Variable | `GLOB` | `AsGlob()` | `OfGlob()` | [Yes](GLOB#skyrim) | 1.0.0
 Game Setting    | `GMST` | `AsGmst()` | `OfGmst()` | [Yes](GMST#skyrim) | 1.0.0
