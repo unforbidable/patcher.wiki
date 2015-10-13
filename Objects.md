@@ -1,2 +1,38 @@
 ### Script
 **Scripts** can be attached to any [Form](Forms) that support Papyrus scripting via a [Script Collection](Collections#script-collection) that belongs to the specific [Form](Forms).
+
+##### Properties
+
+Name | Description
+-----|------------
+`Name` | Gets the name of this script.
+
+##### Methods
+
+Name | Description
+-----|------------
+`AddProperty(string, Type)` | Adds a property with a specific name and [Type](Constants#type) to this script.
+`SetProperty(string, int)` | Sets the value of a scalar property with a specific name.
+`SetProperty(string, string)` | Sets the value of a scalar property with a specific name.
+`SetProperty(string, float)` | Sets the value of a scalar property with a specific name.
+`SetProperty(string, bool)` | Sets the value of a scalar property with a specific name.
+`SetProperty(string, Form)` | Sets the value of a scalar property with a specific name.
+`SetProperty(string, int, int)` | Sets a value of an array property with a specific name, at a given index.
+`SetProperty(string, string, int)` | Sets a value of an array property with a specific name, at a given index.
+`SetProperty(string, float, int)` | Sets a value of an array property with a specific name, at a given index.
+`SetProperty(string, bool, int)` | Sets a value of an array property with a specific name, at a given index.
+`SetProperty(string, Form, int)` | Sets a value of an array property with a specific name, at a given index.
+`ResetProperty(string)` | Resets a property so that the default value will be used.
+
+##### Remarks
+When a new **Script** is added to a [Script Collection](Collections#script-collection) with method `Add(string)` properties are not added automatically. Properties must be added manually with method `AddProperty(string, Type)`. 
+
+Methods `SetProperty` will raise an error if a value of a wrong type is being set to a property. A `float` value can be assigned to a property of type `Int` however the value might get truncated. 
+
+When index `-1` is specified when adding a value to an array property the new value will be added at the end of an array:
+```XML
+Target.Script["MyScript"].AddProperty("MyProperty", Type.ArrayOfInt);
+Target.Script["MyScript"].SetProperty("MyProperty", 10, -1);
+Target.Script["MyScript"].SetProperty("MyProperty", 20, -1);
+Target.Script["MyScript"].SetProperty("MyProperty", 30, -1);
+```
