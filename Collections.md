@@ -58,29 +58,29 @@ var keywordsFromList = Forms.Find("MyList").AsFlst().Forms.OfKywd();
 In example above, variable `allArmors` will become a specialized form collection, `Armor Collection` containing all armors. Variable `keywordsFromList` will be a `Keyword Collection` containing every keyword that is contained in the [Form List](FLST) form with Editor ID `MyList`. 
 
 ### Script Collection
-A **Script Collection** represents a collection of [Scripts](Objects#scripts) that can be attached to any form that supports Papyrus scripting.
+A **Script Collection** represents a collection of [Script](Objects#script) that can be attached to any form that supports Papyrus scripting.
 
 ##### Propterties
 
 Name | Description
 -----|------------
-`Count` | Gets the number of [Scripts](Objects#scripts) in this collection.
-`this[string]` | Retrieves a [Script](Objects#scripts) with specified name from the collection.
+`Count` | Gets the number of [Scripts](Objects#script) in this collection.
+`this[string]` | Retrieves a [Script](Objects#script) with specified name from the collection.
 
 ##### Methods
 
 Name | Description
 -----|------------
-`Contains(string)` | Determines whether a [Script](Objects#scripts) with specified name exists in this collection.
-`Add(string)` | Adds a new [Script](Objects#scripts) with specified name.
-`Add(script)` | Adds an existing [Scripts](Objects#scripts) that has been retrieved from another collection. 
-`Remove(string)` | Removes a [Script](Objects#scripts) with specified name from the collection.
-`Clear()` | Removes all [Scripts](Objects#scripts) from this collection.
+`Contains(string)` | Determines whether a [Script](Objects#script) with specified name exists in this collection.
+`Add(string)` | Adds a new [Script](Objects#script) with specified name.
+`Add(script)` | Adds an existing [Scripts](Objects#script) that has been retrieved from another collection. 
+`Remove(string)` | Removes a [Script](Objects#script) with specified name from the collection.
+`Clear()` | Removes all [Scripts](Objects#script) from this collection.
 
 ##### Remarks
-A [Script](Objects#scripts) can appear in a **Script Collection** at most once.
+A [Script](Objects#script) can appear in a **Script Collection** at most once.
 
-Property `this[string]` represents an [Indexer](Basics#indexers) that can be used to retrieve a script with a specific name. The following example will copy a script (including script properties) from one form to another:
+Property `this[string]` represents an [Indexer](Basics#indexers) that can be used to retrieve a [Scripts](Objects#script) with a specific name. The following example will copy a [Scripts](Objects#script) (including all script properties and their values) from one form to another:
 
 ```C#
 var amulet = Forms.Find("dunGauldurAmuletFragmentGeirmund");
