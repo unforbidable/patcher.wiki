@@ -33,3 +33,22 @@ The following rules update a game setting value to 5-times the original value an
 It is usually better to set an absolute value instead of adding or multiplying because if some other plugin already changed the value the result might not end up as intended. `Source` form does not necessary represent the form in state of creation. If another plugin overrode it or a previous rule already changed it it might be in a completely different state.
 
 Notice letter `f` right after `1.5` which is necessary when assigning floating point numbers.
+
+### Making all shields playable
+The following simple rule will make all shields are are currently non-playable playable:
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+  <rule>
+    <name>Make non-playable shields playable</name>
+    <from>ARMO</from>
+    <where>
+      Source.IsShield &amp;&amp; !Source.IsPlayable
+    </where>
+    <update>
+      Target.IsPlayable = true;
+    </update>
+  </rule>
+</rules>
+```
+Notice logical operator `&&` needs to be written as `&amp;&amp;` in a XML file.
