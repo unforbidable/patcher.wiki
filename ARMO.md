@@ -42,12 +42,12 @@ Name | Description
 ##### Remarks
 Property `Skill` can be assigned values `Skill.LightArmor`, `Skill.HeavyArmor` and `Skill.None` only. If no value is assigned the value will default to `Skill.LightArmor` for newly created **Armors**.
 
-Property `BodyNodes` is a bit field can be assigned a set of values as follows:
+Property `BodyNodes` can be assigned a set of values as follows:
 ```C#
 Target.BodyNodes = BodyNodes.Hair | BodyNodes.Head;
 ```
 
-To determine whether a body node has been set in a `where` clause method `HasFlag()` can be used as follows:
+To determine whether a specific body node has been set in a `where` clause method `HasFlag()` can be used as follows:
 ```C#
 Source.BodyNodes.HasFlag(BodyNodes.Feet)
 ```
