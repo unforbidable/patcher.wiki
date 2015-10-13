@@ -65,16 +65,27 @@ A **Script Collection** represents a collection of [Scripts](Objects#scripts) th
 Name | Description
 -----|------------
 `Count` | Gets the number of [Scripts](Objects#scripts) in this collection.
+`this[string]` | Retrieves a [Script](Objects#scripts) with specified name from the collection.
 
 ##### Methods
 
 Name | Description
 -----|------------
-Contains(string) | Determines whether a script with specified name exists in this collection.
-Add(string) | Adds a new [Script](Objects#scripts) with specified name.
-Add(script) | Adds an existing [Scripts](Objects#scripts) that has been retrieved from another collection. 
+`Contains(string)` | Determines whether a [Script](Objects#scripts) with specified name exists in this collection.
+`Add(string)` | Adds a new [Script](Objects#scripts) with specified name.
+`Add(script)` | Adds an existing [Scripts](Objects#scripts) that has been retrieved from another collection. 
+`Remove(string)` | Removes a [Script](Objects#scripts) with specified name from the collection.
+`Clear()` | Removes all [Scripts](Objects#scripts) from this collection.
 
+##### Remarks
+A [Script](Objects#scripts) can appear in a **Script Collection** at most once.
 
+Property `this[string]` represents an [Indexer](Basics#indexers) that can be used to retrieve a script with a specific name. The following example will copy a script (including script properties) from one form to another:
+
+```C#
+var amulet = Forms.Find("dunGauldurAmuletFragmentGeirmund");
+Target.Scripts.Add(amulet.Scripts["defaultsetstageonplayeracquireitem"]);
+```
 
 ### Using Collections
 
