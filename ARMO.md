@@ -47,7 +47,7 @@ Property `BodyNodes` can be assigned a set of values as follows:
 Target.BodyNodes = BodyNodes.Hair | BodyNodes.Head;
 ```
 
-To determine whether a specific body node has been set in a `where` clause method `HasFlag()` can be used as follows:
+To determine whether a specific body node has been set (in a `if` statement or a `where` clause) method `HasFlag()` can be used as follows:
 ```C#
 Source.BodyNodes.HasFlag(BodyNodes.Feet)
 ```
