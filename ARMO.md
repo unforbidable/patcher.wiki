@@ -12,8 +12,8 @@ Name | Description
 `ObjectBounds` | Gets or sets the [Object Bounds](Objects#object-bounds) of this **Armor**.
 `FullName` | Gets or sets the in-game name (`string`) of this **Armor**.
 `Enchantment` | Gets or sets the [Enchantment](ENCH) of this **Armor**.
-`MaleWorldModel` | Gets or sets the path to the world model that will be used by male player characters.
-`FemaleWorldModel` | Gets or sets the path to the world model that will be used by female player characters. If not specified the male world model will be used.
+`MaleWorldModel` | Gets or sets the path to the world model (`.nif` file) that will be used by male player characters.
+`FemaleWorldModel` | Gets or sets the path to the world model (`.nif` file) that will be used by female player characters. If not specified the male world model will be used.
 `Skill` | Gets or sets the [Skill](Constants#skill) that is used when this **Armor** is worn.
 `BodyNodes` | Gets or sets the [Body Nodes](Constants#body-nodes) used to determine which body parts this **Armor** uses.
 `IsPlayable` | Gets or sets the value that indicates whether this **Armor** can be worn by the player character.
