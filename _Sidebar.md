@@ -1,4 +1,5 @@
 * [Home](Home)
+* [History](History)
 * [FAQ](Frequently Asked Questions)
 * [Options](Options)
 * [Rules](Rules)
