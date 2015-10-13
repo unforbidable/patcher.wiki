@@ -19,7 +19,7 @@ Name | Description
 `IsPlayable` | Gets or sets the value that indicates whether this **Armor** can be worn by the player character.
 `IsShield` | Gets or sets the value that indicates whether this item is a shield.
 `PickUpSound` | Gets or sets the [Sound](SNDR) that plays when this **Armor** is picked up.
-`PutDownSound` | Gets or sets the [Sound](SNDR) that plays when this **Armor** is dropped.
+`PutDownSound` | Gets or sets the [Sound](SNDR) that plays when this **Armor** is put down.
 `EquipType` | Gets or sets the shield [Equip Type](EQUP) (shields only).
 `BlockImpactDataSet` | Gets or sets the shield bash [Impact Data Set](IPDS) (shields only).
 `AlternateBlockMaterial` | Gets or sets the alternate [Material](MATT) used when blocking (shields only).
