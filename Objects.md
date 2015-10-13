@@ -29,7 +29,7 @@ When a new **Script** is added to a [Script Collection](Collections#script-colle
 
 Methods `SetProperty` will raise an error if a value of a wrong type is being set to a property. A `float` value can be assigned to a property of `Type.Int` however the value might get truncated. 
 
-When index `-1` is specified when adding a value to an array property the new value will be added at the end of an array:
+When index `-1` is specified when adding a value to an array property the new value will be added at the end of the array:
 ```XML
 Target.Scripts.Add("MyScript");
 Target.Scripts["MyScript"].AddProperty("MyProperty", Type.ArrayOfInt);
