@@ -51,3 +51,5 @@ To determine whether a specific body node has been set (in a `if` statement or a
 ```C#
 Source.BodyNodes.HasFlag(BodyNodes.Feet)
 ```
+
+> Setting alternate textures is not supported at the moment.
