@@ -1,42 +1,30 @@
 ### Generic Form Collection
-`Generic Form Collection` is a collection that may contain forms of any kind. 
+**Generic Form Collection** is a collection that may contain forms of any kind. 
 
-An example of `Generic Form Collection` is property `Items` of a [Form List](FLST) form. Helper methods such as  `Forms.FindAll()` return a `Generic Form Collection` as well.
+An example of **Generic Form Collection** is property `Items` of a [Form List](FLST) form. Helper methods such as  `Forms.FindAll()` return a **Generic Form Collection** as well.
 
-`Generic Form Collection` provides the following properties and methods:
-```C#
-// Gets the number of forms in the collection.
-int Count { get; }
+##### Properties
 
-// Adds specified from to the collection.
-void Add(var form)
+Name | Description
+-----|------------
+`Count` | Gets the number of forms in the collection.
 
-// Adds the form with specified Editor ID to the collection.
-void Add(string editorId)
+##### Methods
 
-// Removes specified form from the collection.
-void Remove(var form)
+Name | Description
+-----|------------
+`Add(Form)` | Adds specified [Form](Forms) to the collection.
+`Add(string)` | Adds [Form](Forms) with the specified Editor ID to the collection.
+`Remove(Form)` | Removes specified [Form](Forms) from the collection.
+`Remove(string)` | Removes [Form](Forms) with the specified Editor ID from the collection.
+`Contains(Form)` | Determines whether specified [Form](Forms) is in the collection.
+`Contains(string)` | Determines whether the form with specified Editor ID is in the collection.
+`HavingTag(string)` | Produces a new form collection that contains only forms from the current collection that have been tagged with a specified text.
+`Where(delegate)` | Produces a new form collection that contains only forms from the current collection that satisfy the specified predicate.
+`TagAll(string)` | Tags all forms in the collection with specified text.
 
-// Removes the form with specified Editor ID from the collection.
-void Remove(string editorId)
+##### Remarks
 
-// Checks whether specified form is in the collection.
-bool Contains(var form)
-
-// Checks whether the form with specified Editor ID is in the collection.
-bool Contains(string editorId)
-
-// Provides a new form collection that contains only forms from the current
-// collection that have been tagged with a specified text.
-var HavingTag(string text)
-
-// Provides a new form collection that contains only forms from the current
-// collection that satisfy the specified predicate.
-var Where(delegate predicate)
-
-// Tags all forms in the collection with specified text.
-void TagAll(string text)
-```
 If no form with the specified Editor ID can be found, nothing happens but a warning appears in the console.
 
 Method `Where()` accepts a function `delegate` that takes each form as the input and returns true if the form meets the criteria. Delegates are similar to inline functions in other programming languages. Following example uses method `Where()` to retrieve the collection of [armors](ARMO) with armor rating greater than 50:
@@ -46,16 +34,16 @@ var myArmors = Forms.FindAll().OfArmo().Where(a => a.ArmorRating > 50);
 For more on delegates see [Basics](Basics). Notice method `OfArmo()` has two purposes: For one, `Where()` is called only on a subset of all forms, i.e. of kind `ARMO`, and second, it converts the `Generic Form Collection` retrieved by `Forms.FindAll()` into a `Specific Form Collection` which makes specific form properties, i.e. `ArmorRating`, available.
 
 ### Specific Form Collections
-A specific form collection is a collection that may contain only forms of one specific kind. An example of a specific form collection is `Keyword Collection` which represents property `Keywords` of an [Armor](ARMO) form  which can only be assigned a [Keyword](KYWD).
+A specific **Form Collection** is a collection that may contain only forms of one specific kind. An example of a specific form collection is [Keyword](KYWD) **Form Collection** which represents property `Keywords` of an [Armor](ARMO) form which can only be assigned a [Keyword](KYWD) form.
 
 An attempt to add a form of incompatible form type to a specific form collection will result in an error.
 
-A `Generic Form Collection` can be specialized using a form type filter method, the name of which can be found in the appropriate row in the table of [forms](Forms). This is demonstrated in the following code:
+A **Generic Form Collection** can be specialized using a form type filter method, the name of which can be found in the appropriate row in the table of [forms](Forms). This is demonstrated in the following code:
 ```C#
 var allArmors = Forms.FindAll().OfArmo();
 var keywordsFromList = Forms.Find("MyList").AsFlst().Forms.OfKywd();
 ```
-In example above, variable `allArmors` will become a specialized form collection, `Armor Collection` containing all armors. Variable `keywordsFromList` will be a `Keyword Collection` containing every keyword that is contained in the [Form List](FLST) form with Editor ID `MyList`. 
+In example above, variable `allArmors` will become a specialized form collection, `Armor Collection` containing all armors. Variable `keywordsFromList` will be a [Keyword](KYWD) **Form Collection** containing every keyword that is contained in the [Form List](FLST) form with Editor ID `MyList`. 
 
 ### Script Collection
 A **Script Collection** represents a collection of [Script](Objects#script) that can be attached to any [Form](Forms) that supports Papyrus scripting.
