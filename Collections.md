@@ -27,7 +27,7 @@ Name | Description
 
 If no form with the specified Editor ID can be found, nothing happens but a warning appears in the console.
 
-Method `Where()` accepts a function `delegate` that takes each form as the input and returns true if the form meets the criteria. Delegates are similar to inline functions in other programming languages. Following example uses method `Where()` to retrieve the collection of [armors](ARMO) with armor rating greater than 50:
+Method `Where()` accepts a function [Delegate](Basics#delegates) that takes each form as the input and returns true if the form meets the criteria. [Delegates](Basics#delegates) are similar to inline functions in other programming languages. Following example uses method `Where()` to retrieve the collection of [armors](ARMO) with armor rating greater than 50:
 ```C#
 var myArmors = Forms.FindAll().OfArmo().Where(a => a.ArmorRating > 50);
 ```
