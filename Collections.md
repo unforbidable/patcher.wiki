@@ -43,7 +43,7 @@ A **Generic Form Collection** can be specialized using a form type filter method
 var allArmors = Forms.FindAll().OfArmo();
 var keywordsFromList = Forms.Find("MyList").AsFlst().Forms.OfKywd();
 ```
-In example above, variable `allArmors` will become a specialized form collection, `Armor Collection` containing all armors. Variable `keywordsFromList` will be a [Keyword](KYWD) **Form Collection** containing every keyword that is contained in the [Form List](FLST) form with Editor ID `MyList`. 
+In example above, variable `allArmors` will become a specialized **Form Collection**, i.e. [Armor](ARMO) **Form Collection** containing all armors. Variable `keywordsFromList` will be a [Keyword](KYWD) **Form Collection** containing every keyword that is contained in the [Form List](FLST) form with Editor ID `MyList`. 
 
 ### Script Collection
 A **Script Collection** represents a collection of [Script](Objects#script) that can be attached to any [Form](Forms) that supports Papyrus scripting.
