@@ -16,7 +16,7 @@ Name | Description
 `HasTag(string)` | Determines whether the form has been tagged with the specified text.
 
 ##### Remarks
-`Color` property is an integer that represents a color value in RGB color mode, in reverse order, i.e. `BBGGRR`. The following example sets the color of a **Keyword** to bright red:
+`Color` property is an integer that represents a color value in [RGB color model](https://en.wikipedia.org/wiki/RGB_color_model), in reverse order, i.e. `BBGGRR`. The following example sets the color of a **Keyword** to bright red:
 ```C##
 Target.Color = 0x0000ff;
 ```
