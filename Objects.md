@@ -41,3 +41,17 @@ Target.Scripts["MyScript"].SetProperty("MyProperty", 10, -1);
 Target.Scripts["MyScript"].SetProperty("MyProperty", 20, -1);
 Target.Scripts["MyScript"].SetProperty("MyProperty", 30, -1);
 ```
+
+### Object Bounds
+**Object Bounds** specify the dimension of an object.
+
+##### Properties
+
+Name | Description
+-----|------------
+X1 | Gets or sets the negative X dimension.
+Y1 | Gets or sets the negative Y dimension.
+Z1 | Gets or sets the negative Z dimension.
+X2 | Gets or sets the positive X dimension.
+Y2 | Gets or sets the positive Y dimension.
+Z2 | Gets or sets the positive Z dimension.
