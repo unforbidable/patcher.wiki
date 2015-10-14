@@ -27,13 +27,13 @@ Not all types are valid in every context.
 Name | Description
 -----|------------
 `None` | Represents no skill.
-`OneHanded` | Represents the One-Handed weapon skill.
-`TwoHanded` | Represents the Two-Handed weapon skill.
+`OneHanded` | Represents the One-handed weapon skill.
+`TwoHanded` | Represents the Two-handed weapon skill.
 `Marksman` | Represents the Marksman skill.
 `Block` | Represents the Block skill.
 `Smithing` | Represents the Smithing skill.
-`HeavyArmor` | Represents the Heavy Armor skill.
-`LightArmor` | Represents the Light Armor skill.
+`HeavyArmor` | Represents the Heavy armor skill.
+`LightArmor` | Represents the Light armor skill.
 `Pickpocket` | Represents the Pickpocket skill.
 `Lockpicking` | Represents the Lockpicking skill.
 `Sneak` | Represents the Sneak skill.
