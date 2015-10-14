@@ -18,7 +18,7 @@ Name | Description
 `HasTag(string)` | Determines whether the form has been tagged with the specified text.
 
 ##### Remarks
-Supported [Types](Constants#type) are: `Type.Short`, `Type.Int` and `Type.Float`. When creating a new **Global Variable** form `Type` must be set before `Value` can be set.
+Allowed [Types](Constants#type) for **Global Variables** are: `Type.Short`, `Type.Int` and `Type.Float`. When creating a new **Global Variable** form `Type` must be set before `Value` can be set.
 
 `Value` should be set to a value of the correct type as specified by `Type`. The framework will try to convert the value if necessary to avoid run-time errors but large numbers may get truncated or precision may get lost if the type cannot contain such a value.
 
