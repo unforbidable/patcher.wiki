@@ -1,21 +1,23 @@
-**Form List** forms have the following properties:
-```C#
-// Gets the Form ID associated with this form.
-uint FormId { get; }
+**Form List** forms represent lists of forms.
 
-// Gets or sets the Editor ID associated with this form.
-string EditorId { get; set; }
+##### Properties
 
-// Tags the form with the specified text.
-void Tag(string text)
+Name | Description
+-----|------------
+`FormId` | Gets the Form ID associated with this form.
+`EditorId` | Gets or sets the Editor ID associated with this form.
+`Items` | Gets or sets the collection of forms of unspecified kind associated with this **Form List**.
 
-// Checks whether the form has been tagged with the specified text.
-bool HasTag(string text)
+##### Methods
 
-// Gets or sets the collection of forms of unspecified kind.
-var Items { get; set; }
-```
-Because the `Items` property represents a `Generic Form Collection` (see [Collections](Common | Collections)) items retrieved from the the collection must be to cast each form into its specific type before their properties and methods can be accessed. The following example demonstrates how to iterate through the **Form List**  `SilverWeapons` and then print the name of each weapon in the console:
+Name | Description
+-----|------------
+`Tag(string)` | Tags the form with the specified text.
+`HasTag(string)` | Determines whether the form has been tagged with the specified text.
+
+##### Remarks
+
+Because the `Items` property represents a [Generic Form Collection](Collections#generic-form-collection) items retrieved from the the collection must be to cast each form into its specific type before their properties and methods can be accessed. The following example demonstrates how to iterate through the **Form List**  `SilverWeapons` and then print the name of each weapon in the console:
 ```C#
 var silverWeaponsList = Forms.Find("SilverWeapons").AsFlst();
 foreach (var form in silverWeaponsList.Items)
@@ -34,4 +36,4 @@ foreach (var armor in silverWeaponsList.Items.OfArmo())
 }
 ```
 
-Method `AsFlst()` first turns `Generic Form` retrieved by `Forms.Find()` into a **Form List** form so that that its `Items` property can be accessed. Then, method `OfArmo()` turns the `Generic Form Collection` of property `Items` into an `Armor Collection` that contains only [Armor](ARMO) forms.
+Method `AsFlst()` first turns the generic [Form](Forms) retrieved by `Forms.Find()` into a **Form List** form so that that its `Items` property can be accessed. Then, method `OfArmo()` turns the [Generic Form Collection](Collections#generic-form-collection) of property `Items` into an [Armor](ARMO) [Form Collection](specific-form-collections) that contains only [Armor](ARMO) forms.
