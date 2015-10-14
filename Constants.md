@@ -1,5 +1,5 @@
 ### Type
-**Type** enumeration provides list of types that be used in several contexts, e.g. when declaring [Script](Objects#script) properties and when specifying the type of a [Global Variable](GLOB).
+**Type** enumeration provides the list of types that are used in several contexts, e.g. when declaring [Script](Objects#script) properties and when specifying the type of a [Global Variable](GLOB).
 
 ##### Values
 
@@ -20,4 +20,29 @@ Name | Description
 
 ##### Remarks
 Not all types are valid in every context.
+
+### Skill
+**Skill** enumeration provides the list of skills.
+
+Name | Description
+-----|------------
+`None` | Represents no skill.
+`OneHanded` | Represents the One-Handed weapon skill.
+`TwoHanded` | Represents the Two-Handed weapon skill.
+`Marksman` | Represents the Marksman skill.
+`Block` | Represents the Block skill.
+`Smithing` | Represents the Smithing skill.
+`HeavyArmor` | Represents the Heavy Armor skill.
+`LightArmor` | Represents the Light Armor skill.
+`Pickpocket` | Represents the Pickpocket skill.
+`Lockpicking` | Represents the Lockpicking skill.
+`Sneak` | Represents the Sneak skill.
+`Alchemy` | Represents the Alchemy skill.
+`Speechcraft` | Represents the Speechcraft skill.
+`Alteration` | Represents the Alteration skill.
+`Conjuration` | Represents the Conjuration skill.
+`Destruction` | Represents the Destruction skill.
+`Illusion` | Represents the Illusion skill.
+`Restoration` | Represents the Restoration skill.
+`Enchanting` | Represents the Enchanting skill.
 
