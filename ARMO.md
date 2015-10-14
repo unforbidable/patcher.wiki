@@ -1,5 +1,3 @@
-### Skyrim
-
 `ARMO` forms represent **Armor** and clothing articles and also shields.
 
 ##### Properties
