@@ -14,4 +14,3 @@
   * [Tags](Tags)
   * [Helpers](Helpers)
   * [Troubleshooting](Troubleshooting)
-  * [Bad Ideas](Bad Ideas)
