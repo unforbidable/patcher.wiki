@@ -3,14 +3,15 @@ The following is the complete list of forms supported by the tool. See the respe
 
 Follow the links to learn more about which methods and properties each form provides and other details.
 
-Name            | Kind   | Cast       | Filter     | Skyrim      | Since
-:---------------|:-------|:----------:|:----------:|:-----------:|:------
-Consumable      | `ALCH` | `AsAlch()` | `OfAlch()` | [No](ALCH#skyrim) | 1.2.0
-Armor           | `ARMO` | `AsArmo()` | `OfArmo()` | [Yes](ARMO#skyrim) | 1.1.0
-Form List       | `FLST` | `AsFlst()` | `OfFlst()` | [Yes](FLST#skyrim) | 1.0.0
-Global Variable | `GLOB` | `AsGlob()` | `OfGlob()` | [Yes](GLOB#skyrim) | 1.0.0
-Game Setting    | `GMST` | `AsGmst()` | `OfGmst()` | [Yes](GMST#skyrim) | 1.0.0
-Keyword         | `KYWD` | `AsKywd()` | `OfKywd()` | [Yes](KYWD#skyrim) | 1.0.0
+Kind   |  Name           | Cast       | Filter     | Skyrim      | Since
+:------|:----------------|:----------:|:----------:|:-----------:|:------
+`ALCH` | Potion          | `AsAlch()` | `OfAlch()` | [No](ALCH#skyrim) | 1.2.0
+`ARMO` | Armor           | `AsArmo()` | `OfArmo()` | [Yes](ARMO#skyrim) | 1.1.0
+`COBJ` | Constructible Object |  `AsCobj()` | `OfCobj()` | [No](COBJ#skyrim) | 1.2.0
+`FLST` | Form List       | `AsFlst()` | `OfFlst()` | [Yes](FLST#skyrim) | 1.0.0
+`GLOB` | Global Variable | `AsGlob()` | `OfGlob()` | [Yes](GLOB#skyrim) | 1.0.0
+`GMST` | Game Setting    | `AsGmst()` | `OfGmst()` | [Yes](GMST#skyrim) | 1.0.0
+`KYWD` | Keyword         | `AsKywd()` | `OfKywd()` | [Yes](KYWD#skyrim) | 1.0.0
 
 Method in column **Cast** can be used to cast a `Generic Form` (see below) into the respective form (so that its methods and properties can be accessed) and will return `null` if the `Generic Form` is not actually the requested kind of form.
 
@@ -19,7 +20,7 @@ Method in column **Filter** can be used to create the respective specific form c
 ### Unsupported Forms
 Unsupported forms differ from supported forms in that they cannot be overridden, copied or created and their properties other than `FormId` and `EditorId` are not available - they will be treated as a `Generic Form` that cannot be cast to a specific kind of form. 
 
-They can still be retrieved by methods such as `Forms.Find()` and `Forms.FindAll()` and assigned to properties of supported forms as a reference, or added to collection.
+They can still be retrieved by methods such as `Forms.Find()` and `Forms.FindAll()` and assigned to properties of supported forms as a reference, or added to form collections.
 
 ### Unresolved Forms
 Unresolved forms are treated much like unsupported forms except they have only the property `FormId`.
