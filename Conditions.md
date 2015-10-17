@@ -21,7 +21,7 @@ Name | Description
 **Conditions** can be removed from a collection using the `Remove(condition)` function only during a `foreach` iteration.
 
 ### Condition
-A **Condition** represents a function with parameters, operand (value to compare with), operator used to compare the operand and the value returned from the function and information on which object the function will be run. Conditions are created with the **Condition** helper and set up with various methods.
+A **Condition** represents a function with parameters, operand (value to compare with), operator used to compare the operand and the value returned from the function and information on which object the function will be run. Conditions are created with the **Conditions Helper** and then set up using various methods.
 
 ##### Methods
 
@@ -49,4 +49,8 @@ Name | Description
 `OrNext()` | Indicates that logical `or` operation should be performed between this and the consecutive condition when the **Condition Collection** is evaluated.
 `AndNext()` | Indicates that logical `and` operation should be performed between this and the consecutive condition when the **Condition Collection** is evaluated. This is the default behavior.
 
+##### Remarks
 
+When a condition is created with the **Conditions Helper** its default state is as if the following methods where used: `OnSubject()`, `IsEqualTo(0)` and `AndNext()`.
+
+Methods can used in any order and if the 
