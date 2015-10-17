@@ -30,6 +30,7 @@ Name | Description
 `RunOnSubject()` | Causes the function to run on the subject. This is the default behavior.
 `RunOnTarget()` | Causes the function to run on the target.
 `RunOnCombatTarget()` | Causes the function to run on the current combat target.
+`RunOnPlayer()` | Causes the function to run on the player.
 `RunOn(reference)` | Causes the function to run on a reference.
 `IsTrue()` | Sets the operator to `==` and the operand to `1`.
 `IsFalse()` | Sets the operator to `!=` and the operand to `1`.
@@ -51,6 +52,18 @@ Name | Description
 
 ##### Remarks
 
-When a condition is created with the **Conditions Helper** its default state is as if the following methods where used: `OnSubject()`, `IsEqualTo(0)` and `AndNext()`.
+When a condition is created with the **Conditions Helper** its default state is as if the following methods where used: `RunOnSubject()`, `IsEqualTo(0)` and `AndNext()`. They can still be used to modify existing conditions.
 
-Methods can used in any order and if the 
+Methods can used in any order and when multiple methods that change the same aspect are used the changes made by the last one will be kept.
+
+In the following example, a simple condition that verifies the player's presence in the world map is created:
+```C#
+// Acquire location
+var tamriel = Forms.Find("TamrielLocation");
+// Create new condition
+var condition = Conditions.GetInCurrentLoc(tamriel);
+// Set up the condition
+condition.RunOnPlayer();
+condition.IsTrue();
+```
+Because each method returns 
