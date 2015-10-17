@@ -65,5 +65,21 @@ var condition = Conditions.GetInCurrentLoc(tamriel);
 // Set up the condition
 condition.RunOnPlayer();
 condition.IsTrue();
+// Attach condition to Target
+Target.Conditions.Add(condition);
 ```
-Because each method returns 
+Methods can be chained together in the following fashion to produce a more readable code:
+```C#
+// Acquire location
+var tamriel = Forms.Find("TamrielLocation");
+// Create new condition and set it up
+var condition = Conditions.GetInCurrentLoc(tamriel).RunOnPlayer().IsTrue();
+// Attach condition to Target
+Target.Conditions.Add(condition);
+```
+The following is still exactly the same code, compacted on a single line:
+```C#
+Target.Conditions.Add(Conditions.GetInCurrentLoc(Forms.Find("TamrielLocation")).RunOnPlayer().IsTrue());
+```
+> Feel free to compact your code as much as you feel comfortable but keep in mind that it might make troubleshooting a bit more difficult.
+
