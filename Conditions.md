@@ -18,7 +18,7 @@ Name | Description
 `Clear()` | Removes all **Conditions** from the collection.
 
 ##### Remarks
-**Conditions** can be removed from a collection using the `Remove(condition)` function only during a `foreach` iteration.
+**Conditions** can be removed from a collection using the `Remove(condition)` method only during a `foreach` iteration.
 
 ### Condition
 A **Condition** represents a function with parameters, operand, operator used to compare the result of the function with the specified operand and information on which object the function will be run. Conditions can be created using the [Conditions Helper](Helpers#conditions) and then set up using various methods.
