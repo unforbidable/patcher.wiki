@@ -30,21 +30,23 @@ Unresolved forms come about from references to forms that do not exist, or becau
 Saving plugin that reference unresolved forms will produce a warning, but will work as intended as long as the form really exists.
 
 ### Generic Form
-`Generic Form` serves as the base for all [forms](Forms) and provides the following methods and properties:
-```C#
-// Gets the Form ID associated with this form.
-uint FormId { get; }
+`Generic Form` serves as the base for all [forms](Forms).
 
-// Gets or sets the Editor ID associated with this form.
-string EditorId { get; set; }
+##### Properties
 
-// Tags the form with the specified text.
-void Tag(string text)
+Name | Description
+-----|------------
+`FormId` | Gets the Form ID associated with this form.
+`EditorId` | Gets or sets the Editor ID associated with this form.
 
-// Checks whether the form has been tagged with the specified text.
-bool HasTag(string text)
-```
+##### Methods
 
+Name | Description
+-----|------------
+`Tag(string)` | Tags the form with the specified text.
+`HasTag(string)` | Checks whether the form has been tagged with the specified text.
+
+##### Remarks
 When a variable or property is a `Generic Form` it means than the variable or property is a form of unknown kind and only the properties and methods above are available. In order to access all properties of the form the property or value must to be cast using the appropriate method, the name of which can be found in the appropriate row in the table of [forms](Forms).
 
 `Generic Forms` can be retrieved from the [helper](Helpers) method `Forms.Find()` or by iterating a `Generic Form Collection` (see [collections](Collections)) such as the collection of forms associated with a [Form List](FLST) form.
