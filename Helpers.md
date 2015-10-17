@@ -2,17 +2,18 @@ Following global objects and methods may be used in the source code of rule meth
 
 ### Forms
 `Forms` object provides methods that can be used to retrieve forms.
-```C#
-// Finds form with the specified Form ID in the main plugin.
-var Forms.Find(uint formId)
 
-// Finds form with the specified Form ID in the specified plugin.
-var Forms.Find(uint formId, string plugin)
+##### Methods
 
-// Finds form with the specified Editor ID.
-var Forms.Find(string editorId)
-```
-These methods return the appropriate form or null if no such form could be found. The returned form is a `Generic Form` (see [Objects|Opbjects]) and only generic properties are available (such as `FormId` and `EditorId`). To convert the returned generic type form to a specific type use the appropriate casting method (such as `AsGlob()`).
+Name | Description
+-----|------------
+`Forms.Find(uint)` | Acquires a form with the specified Form ID in the main plugin.
+`Forms.Find(uint, string)` | Acquires a form with the specified Form ID in the specified plugin.
+`Forms.Find(string)` | Acquires a form with the specified Editor ID.
+`Forms.FindAll()` | Retrieves the collection of all forms.
+`Forms.FindAllHavingTag(string)` | Retrieves a collection of forms that have been tagged with specified text.
+
+Methods `Form.Find()` return the appropriate form or null if no such form could be found. The returned form is a `Generic Form` (see [Objects|Opbjects]) and only generic properties are available (such as `FormId` and `EditorId`). To convert the returned generic type form to a specific type use the appropriate casting method (such as `AsGlob()`).
 
 The following one-liner can be used to find and cast a form of a specific type, i.e. `GLOB`:
 ```C#
@@ -22,17 +23,9 @@ var myGlobalVariable = Forms.FindForm("MyGlobalVariable").AsGlob();
 ```
 While Editor IDs are not strictly unique method `Forms.Find(string editorId)` never returns more than one form. In the event when two or more forms share the same Editor ID the form loaded or created last will be returned.
 
-Following methods of `Forms` helper object can be used to retrieve form [collections](Collections):
-```C#
-// Retrieves the collection of all forms.
-var Forms.FindAll()
+Method `Forms.FindAll()` retrieves every single form and `Forms.FindAllHavingTag()` retrieves any form that has been tagged with a certain tag. A returned forms collection may be empty, but never `null`.
 
-// Retrieves a collection of forms that have been tagged with specified text.
-var Forms.FindAllHavingTag(string tag)
-```
-This set of methods return a collection of forms. `Forms.FindAll()` retrieves every single form while `Forms.FindAllHavingTag()` retrieves any form that has been tagged with a certain tag. A returned forms collection may be empty, but never `null`.
-
-Method `Forms.FindAll()` will retrieve a huge number of forms and on its own is not very practical and and working with such a huge list is not very effective. This method is used as a starting point in a chain of filters that is used to retrieve a very specific set of forms. Consider the following one-liner that will retrieve a list armors that have armor rating greater than `100`:
+Method `Forms.FindAll()` will retrieve a huge number of forms and on its own is not very practical and iterating such a huge list is not very effective. This method is used as a starting point in a chain of filtering methods that are used to retrieve a very specific set of forms instead. Consider the following one-liner that will retrieve a list armors that have armor rating greater than `100`:
 ```C#
 var toughArmors = Forms.FindAll().OfArmo().Where(a => a.ArmorRating > 100);
 ```
