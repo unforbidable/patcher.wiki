@@ -81,5 +81,13 @@ The following is still exactly the same code, compacted on a single line:
 ```C#
 Target.Conditions.Add(Conditions.GetInCurrentLoc(Forms.Find("TamrielLocation")).RunOnPlayer().IsTrue());
 ```
-> Feel free to compact your code as much as you feel comfortable but keep in mind that it might make troubleshooting a bit more difficult.
+> Feel free to compact your code as much as you feel comfortable but keep in mind that it could make troubleshooting a bit more difficult.
 
+When chaining the methods together they needn't be on one single line. To improve the readability of a more complex conditions the following style can be employed:
+```C#
+Target.Conditions.Add(Conditions.GetFactionRankDifference(Forms.Find("MyFaction"))
+    .RunOnCombatTarget()
+    .IsGreaterThanOrEqualTo(Forms.Find("MyGlobalValue"))
+    .SwapSubjectAndTarget()
+    .OrNext());
+```
