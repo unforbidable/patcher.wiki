@@ -31,4 +31,22 @@ Name | Description
 `RunOnTarget()` | Causes the function to run on the target.
 `RunOnCombatTarget()` | Causes the function to run on the current combat target.
 `RunOn(reference)` | Causes the function to run on a reference.
-`IsTrue()` | Sets the operator to `==` and operand to `1`.
+`IsTrue()` | Sets the operator to `==` and the operand to `1`.
+`IsFalse()` | Sets the operator to `!=` and the operand to `1`.
+`IsEqualTo(float)` | Sets the operator to `==` and the operand to the specified `float` value.
+`IsEqualTo(glob)` | Sets the operator to `==` and the operand to the specified [Global Variable](GLOB).
+`IsNotEqualTo(float)` | Sets the operator to `!=` and the operand to the specified `float` value.
+`IsNotEqualTo(glob)` | Sets the operator to `!=` and the operand to the specified [Global Variable](GLOB).
+`IsLessThen(float)` | Sets the operator to `<` and the operand to the specified `float` value.
+`IsLessThen(glob)` | Sets the operator to `<` and the operand to the specified [Global Variable](GLOB).
+`IsLessThenOrEqualTo(float)` | Sets the operator to `<=` and the operand to the specified `float` value.
+`IsLessThenOrEqualTo(glob)` | Sets the operator to `<=` and the operand to the specified [Global Variable](GLOB).
+`IsGreaterThen(float)` | Sets the operator to `>` and the operand to the specified `float` value.
+`IsGreaterThen(glob)` | Sets the operator to `>` and the operand to the specified [Global Variable](GLOB).
+`IsGreaterThenOrEqualTo(float)` | Sets the operator to `>=` and the operand to the specified `float` value.
+`IsGreaterThenOrEqualTo(glob)` | Sets the operator to `>=` and the operand to the specified [Global Variable](GLOB).
+`SwapSubjectAndTarget()` | Causes the condition to swap the subject and the target when it is evaluated.
+`OrNext()` | Indicates that logical `or` operation should be performed between this and the consecutive condition when the **Condition Collection** is evaluated.
+`AndNext()` | Indicates that logical `and` operation should be performed between this and the consecutive condition when the **Condition Collection** is evaluated. This is the default behavior.
+
+
