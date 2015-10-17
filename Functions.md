@@ -4,7 +4,7 @@ A condition based on any function can be created using the [Conditions Helper](H
 
 Name | Description
 -----|------------
-`Conditions.EPTemperingItemIsEnchanted()` | [www.creationkit.com EPTemperingItemIsEnchanted](http://www.creationkit.com/EPTemperingItemIsEnchanted)
+`Conditions.EPTemperingItemIsEnchanted()` | [EPTemperingItemIsEnchanted() at www.creationkit.com](http://www.creationkit.com/EPTemperingItemIsEnchanted)
 `Conditions.GetGlobalValue(global)` | 
 `Conditions.GetInCurrentLoc(location)` | 
 `Conditions.GetItemCount(item)` | 
