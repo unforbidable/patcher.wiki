@@ -63,6 +63,6 @@ Name | Description
 `Debug.Dump(var, string)` | Prints various details about an object preceded by the object name. (Since: 1.1.0)
 `Debug.Assert(bool, string)` | Raises an error with the specified message if the specified expression is false.
 
-Method `Debug.Dump()` will print useful information of just about any object - variables, properties, forms and collections.
+Method `Debug.Dump()` will print useful information just about any object - variables, properties, forms and collections.
 
-When method `Debug.Assert()` raises an error the rule execution is aborted and any changes made by the rule are discarded.
+When method `Debug.Assert()` raises an error, the rule execution is aborted and any changes made by the rule are discarded.
