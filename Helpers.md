@@ -48,7 +48,15 @@ Name | Description
 `Conditions.GenericFunction(int,var)` | Creates a new condition based on a function that has the specified number and one parameter.
 `Conditions.GenericFunction(int,var,var)` | Creates a new condition based on a function that has the specified number and two parameters.
 
-This set of methods can be used to create a new condition based on basically any function when the proper function number and appropriate arguments are provided. Specific methods that create conditions based on commonly used functions have been added and eventually all functions will be added. These methods are part of the `Conditions` helper but are (or will be) too many to list here and are instead listed at [Functions](Functions) page.
+This set of methods can be used to create a new condition based on basically any function when the proper function number and appropriate arguments are provided. 
+
+The engine knows what arguments each function requires and will issue a warning when it detects an error in the number of the type of arguments. In the following example, a condition based on the `GetItemCount` function:
+```C#
+var condition = Conditions.GenericFunction(47, Forms.Find("IngotIron"))
+    .RunOnPlayer()
+    .IsNotEqual(0);
+```
+Specific methods that create conditions based on commonly used functions have been added and eventually all functions will be added. These methods are part of the `Conditions` helper but are (or will be) too many to list here and are instead listed at [Functions](Functions) page.
 
 ### Math
 `Math` helper provides some handy mathematical functions.
