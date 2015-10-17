@@ -21,4 +21,14 @@ Name | Description
 **Conditions** can be removed from a collection using the `Remove(condition)` function only during a `foreach` iteration.
 
 ### Condition
+A **Condition** represents a function with parameters, operand (value to compare with), operator used to compare the operand and the value returned from the function and information on which object the function will be run. Conditions are created with the **Condition** helper and set up with various methods.
 
+##### Methods
+
+Name | Description
+-----|------------
+`RunOnSubject()` | Causes the function to run on the subject. This is the default behavior.
+`RunOnTarget()` | Causes the function to run on the target.
+`RunOnCombatTarget()` | Causes the function to run on the current combat target.
+`RunOn(reference)` | Causes the function to run on a reference.
+`IsTrue()` | Sets the operator to `==` and operand to `1`.
