@@ -1,7 +1,7 @@
 Following global objects and methods may be used in the source code of rule methods.
 
 ### Forms
-`Forms` object provides methods that can be used to retrieve forms.
+`Forms` helper provides methods that can be used to retrieve forms.
 
 ##### Methods
 
@@ -38,38 +38,30 @@ Method `OfArmo()` filters the list to forms that are of type `ARMO` and method `
 While any form can be retrieved with the help of the `Forms` helper object, remember they cannot be modified. They can only be tagged or assigned as a reference or its parts copied to the properties of the `Target` form. 
 
 ### Math
-`Math` object provides some handy mathematical functions.
-```C#
-int Math.Min(int a, int b)
-short Math.Min(short a, short b)
-float Math.Min(float a, float b)
-```
-Returns either `a` or `b`, whichever is lesser.
-```C#
-int Math.Max(int a, int b)
-short Math.Max(short a, short b)
-float Math.Max(float a, float b)
-```
-Returns either `a` or `b`, whichever is greater.
+`Math` helper provides some handy mathematical functions.
+
+##### Methods
+
+Name | Description
+-----|------------
+`Math.Min(int, int)` | Retrieves the lesser of two numbers.
+`Math.Min(short, short)` | Retrieves the lesser of two numbers.
+`Math.Min(float, float)` | Retrieves the lesser of two numbers.
+`Math.Max(int, int)` | Retrieves the greater of two numbers.
+`Math.Max(short, short)` | Retrieves the greater of two numbers.
+`Math.Max(float, float)` | Retrieves the greater of two numbers.
 
 ### Debug
-`Debug` object provides methods that may assist during rule development and troubleshooting.
-```C#
-// Prints any text on the console.
-void Debug.Message(string text)
+`Debug` helper provides methods that may assist during rule development and troubleshooting.
 
-// Prints various details about an object.
-// Since: 1.1.0
-void Debug.Dump(var variable)
+##### Methods
 
-// Prints various details about an object preceded by the object name.
-// Since: 1.1.0
-void Debug.Dump(var variable, string name)
-
-// Raises an error with the specified message if the specified expression 
-// is false.
-void Debug.Assert(bool expression, string text)
-```
+Name | Description
+-----|------------
+`Debug.Message(string)` | Prints any text message on the console.
+`Debug.Dump(var)` | Prints various details about an object. (Since: 1.1.0)
+`Debug.Dump(var, string)` | Prints various details about an object preceded by the object name. (Since: 1.1.0)
+`Debug.Assert(bool, string)` | Raises an error with the specified message if the specified expression is false.
 
 Method `Debug.Dump()` will print useful information of just about any object - variables, properties, forms and collections.
 
