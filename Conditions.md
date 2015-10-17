@@ -7,13 +7,13 @@ A **Condition Collection** represents a collection of **Conditions** that will b
 
 Name | Description
 -----|------------
-`Count` | Gets the number of [Scripts](Objects#script) in this collection.
+`Count` | Gets the number of **Conditions** in this collection.
 
 ##### Methods
 
 Name | Description
 -----|------------
-`Add(condition)` | Adds an existing **Condition** retrieved from another collection or a new **Condition** created using the **Conditions** helper class. 
+`Add(condition)` | Adds an existing **Condition** retrieved from another collection or a new **Condition** created using the [Conditions Helper](Helpers#conditions). 
 `Remove(condition)` | Removes a **Condition** from the collection.
 `Clear()` | Removes all **Conditions** from the collection.
 
@@ -21,7 +21,7 @@ Name | Description
 **Conditions** can be removed from a collection using the `Remove(condition)` function only during a `foreach` iteration.
 
 ### Condition
-A **Condition** represents a function with parameters, operand, operator used to compare the result of the function with the specified operand and information on which object the function will be run. Conditions can be created using the **Conditions Helper** and then set up using various methods.
+A **Condition** represents a function with parameters, operand, operator used to compare the result of the function with the specified operand and information on which object the function will be run. Conditions can be created using the [Conditions Helper](Helpers#conditions) and then set up using various methods.
 
 ##### Methods
 
@@ -52,9 +52,9 @@ Name | Description
 
 ##### Remarks
 
-When a condition is created with the **Conditions Helper** its default state is as if the following methods where used: `RunOnSubject()`, `IsEqualTo(0)` and `AndNext()`. They can still be used to modify existing conditions.
+When a condition is created with the [Conditions Helper](Helpers#conditions) its default state is as if the following methods where used: `RunOnSubject()`, `IsEqualTo(0)` and `AndNext()`. The methods can still be used to modify an existing conditions.
 
-Methods can used in any order and when multiple methods that change the same aspect are used the changes made by the last one will be kept.
+Methods can be used in any order and when multiple methods that change the same aspect are called the changes made by the last one will be kept.
 
 In the following example, a simple condition that verifies the player's presence in the world map is created:
 ```C#
@@ -68,7 +68,7 @@ condition.IsTrue();
 // Attach condition to Target
 Target.Conditions.Add(condition);
 ```
-Methods can be chained together in the following fashion to produce a more readable code:
+Methods can be chained together in the following fashion to produce a code that may be a bit easier to read:
 ```C#
 // Acquire location
 var tamriel = Forms.Find("TamrielLocation");
