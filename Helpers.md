@@ -48,6 +48,7 @@ Name | Description
 `GenericFunction(int,var)` | Creates a new condition based on a function that has the specified number and one parameter.
 `GenericFunction(int,var,var)` | Creates a new condition based on a function that has the specified number and two parameters.
 
+This set of methods can be used to create a new condition based on basically any function when the proper function number and appropriate arguments are provided. Specific methods that create conditions based on commonly used functions have been added and eventually all functions will be added. These methods are part of the **Conditions Helper** but are (or will be) too many to list here and are instead listed at [Functions](Functions) page.
 
 ### Math
 `Math` helper provides some handy mathematical functions.
