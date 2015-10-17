@@ -8,7 +8,7 @@ Following global objects and methods may be used in the source code of rule meth
 Name | Description
 -----|------------
 `Forms.Find(uint)` | Acquires a form with the specified Form ID in the main plugin.
-`Forms.Find(uint, string)` | Acquires a form with the specified Form ID in the specified plugin.
+`Forms.Find(uint,string)` | Acquires a form with the specified Form ID in the specified plugin.
 `Forms.Find(string)` | Acquires a form with the specified Editor ID.
 `Forms.FindAll()` | Retrieves the collection of all forms.
 `Forms.FindAllHavingTag(string)` | Retrieves a collection of forms that have been tagged with specified text.
@@ -37,6 +37,18 @@ Method `OfArmo()` filters the list to forms that are of type `ARMO` and method `
 
 While any form can be retrieved with the help of the `Forms` helper object, remember they cannot be modified. They can only be tagged or assigned as a reference or its parts copied to the properties of the `Target` form. 
 
+### Conditions
+`Conditions` helper provides methods that can be used to create new [Conditions](Conditions#condition).
+
+##### Methods
+
+Name | Description
+-----|------------
+`GenericFunction(int)` | Creates a new condition based on a function that has the specified number and no parameters.
+`GenericFunction(int,var)` | Creates a new condition based on a function that has the specified number and one parameter.
+`GenericFunction(int,var,var)` | Creates a new condition based on a function that has the specified number and two parameters.
+
+
 ### Math
 `Math` helper provides some handy mathematical functions.
 
@@ -44,12 +56,12 @@ While any form can be retrieved with the help of the `Forms` helper object, reme
 
 Name | Description
 -----|------------
-`Math.Min(int, int)` | Retrieves the lesser of two numbers.
-`Math.Min(short, short)` | Retrieves the lesser of two numbers.
-`Math.Min(float, float)` | Retrieves the lesser of two numbers.
-`Math.Max(int, int)` | Retrieves the greater of two numbers.
-`Math.Max(short, short)` | Retrieves the greater of two numbers.
-`Math.Max(float, float)` | Retrieves the greater of two numbers.
+`Math.Min(int,int)` | Retrieves the lesser of two numbers.
+`Math.Min(short,short)` | Retrieves the lesser of two numbers.
+`Math.Min(float,float)` | Retrieves the lesser of two numbers.
+`Math.Max(int,int)` | Retrieves the greater of two numbers.
+`Math.Max(short,short)` | Retrieves the greater of two numbers.
+`Math.Max(float,float)` | Retrieves the greater of two numbers.
 
 ### Debug
 `Debug` helper provides methods that may assist during rule development and troubleshooting.
@@ -60,8 +72,8 @@ Name | Description
 -----|------------
 `Debug.Message(string)` | Prints any text message on the console.
 `Debug.Dump(var)` | Prints various details about an object. (Since: 1.1.0)
-`Debug.Dump(var, string)` | Prints various details about an object preceded by the object name. (Since: 1.1.0)
-`Debug.Assert(bool, string)` | Raises an error with the specified message if the specified expression is false.
+`Debug.Dump(var,string)` | Prints various details about an object preceded by the object name. (Since: 1.1.0)
+`Debug.Assert(bool,string)` | Raises an error with the specified message if the specified expression is false.
 
 Method `Debug.Dump()` will print useful information just about any object - variables, properties, forms and collections.
 
