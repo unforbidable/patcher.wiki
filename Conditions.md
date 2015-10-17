@@ -1,7 +1,7 @@
 Conditions are used in various contexts, such as to specify when an effect is active or when a [Constructible Object](COBJ) is available to the player. 
 
 ### Condition Collection
-A **Condition Collection** represents a collection of **Conditions**.
+A **Condition Collection** represents a collection of **Conditions** that will be evaluated together when needed.
 
 ##### Propterties
 
