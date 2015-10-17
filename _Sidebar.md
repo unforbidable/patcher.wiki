@@ -12,6 +12,7 @@
   * [Constants](Constants)
   * [Collections](Collections)
   * [Conditions](Conditions)
+  * [Functions](Functions)
   * [Tags](Tags)
   * [Helpers](Helpers)
   * [Troubleshooting](Troubleshooting)
