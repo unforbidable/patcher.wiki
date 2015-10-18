@@ -7,7 +7,7 @@ Kind   |  Name           | Cast       | Filter     | Skyrim      | Since
 :------|:----------------|:----------:|:----------:|:-----------:|:------
 `ALCH` | Potion          | `AsAlch()` | `OfAlch()` | [No](ALCH#skyrim) | 1.3.0
 `ARMO` | Armor           | `AsArmo()` | `OfArmo()` | [Yes](ARMO#skyrim) | 1.1.0
-`COBJ` | Constructible Object |  `AsCobj()` | `OfCobj()` | [No](COBJ#skyrim) | 1.2.0
+`COBJ` | Constructible Object |  `AsCobj()` | `OfCobj()` | [Yes](COBJ#skyrim) | 1.2.0
 `FLST` | Form List       | `AsFlst()` | `OfFlst()` | [Yes](FLST#skyrim) | 1.0.0
 `GLOB` | Global Variable | `AsGlob()` | `OfGlob()` | [Yes](GLOB#skyrim) | 1.0.0
 `GMST` | Game Setting    | `AsGmst()` | `OfGmst()` | [Yes](GMST#skyrim) | 1.0.0
