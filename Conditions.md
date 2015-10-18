@@ -54,7 +54,7 @@ Name | Description
 
 When a condition is created with the [Conditions Helper](Helpers#conditions) its default state is as if the following methods where used: `RunOnSubject()`, `IsEqualTo(0)` and `AndNext()`. The methods can still be used to modify an existing conditions.
 
-Method `RunOnPlayer()` is equivalent to `RunOn(Forms.Find(0x14))` and but keep in mind many functions will run on the player reference by default when the player is the actual.
+Method `RunOnPlayer()` is equivalent to `RunOn(Forms.Find(0x14))` and however many functions will run on the player reference by default since the player is the subject. 
 
 Methods can be used in any order and when multiple methods that change the same aspect are called the changes made by the last one will be kept.
 
