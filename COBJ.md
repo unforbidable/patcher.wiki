@@ -34,8 +34,8 @@ Name | Description
 Name | Description
 -----|------------
 `Add(item,int)` | Adds a new **Material** to the collection.
-`Add(condition)` | Adds an existing **Material** retrieved from another collection to this collection. 
-`Remove(condition)` | Removes a **Material** from the collection.
+`Add(material)` | Adds an existing **Material** retrieved from another collection to this collection. 
+`Remove(material)` | Removes a **Material** from the collection.
 `Clear()` | Removes all **Materials** from the collection.
 
 ##### Remarks
@@ -63,4 +63,3 @@ Name | Description
 -----|------------
 `Item` | Gets or sets the [Form](Forms) that represents the kind of material needed.
 `Count` | Gets or sets the number materials needed.
-
