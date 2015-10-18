@@ -1,4 +1,4 @@
-**Constructible Object** forms represent various recipes [Forms](Forms) that can be used to craft items.
+**Constructible Object** [Forms](Forms) represent various recipes that can be used to craft items.
 
 ##### Properties
 
@@ -18,3 +18,8 @@ Name | Description
 -----|------------
 `Tag(string)` | Tags the form with the specified text.
 `HasTag(string)` | Determines whether the form has been tagged with the specified text.
+
+### Material Collection
+
+**Material Collection** is a simple collection that can be used to add, remove and change materials required by a recipe.
+
