@@ -6,7 +6,7 @@ Name | Description
 -----|------------
 `FormId` | Gets the Form ID associated with this form.
 `EditorId` | Gets or sets the Editor ID associated with this form.
-`Materials` | Gets or sets the collection of material items needed to craft the item.
+`Materials` | Gets or sets the **Material Collection** that specifies which and how many items are needed to craft the item.
 `Conditions` | Gets or sets the collection of conditions that determine whether this recipe is available.
 `Workbench` | Gets or sets the [Keyword](KYWD) that represents the crafting object where this recipe can be used.
 `Result` | Gets or sets the item that will be produced with this recipe.
