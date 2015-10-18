@@ -23,3 +23,33 @@ Name | Description
 
 **Material Collection** is a simple collection that can be used to add, remove and change materials required by a recipe.
 
+##### Propterties
+
+Name | Description
+-----|------------
+`Count` | Gets the number of **Materials** in this collection.
+
+##### Methods
+
+Name | Description
+-----|------------
+`Add(item,int)` | Adds a new **Material** to the collection.
+`Add(condition)` | Adds an existing **Material** retrieved from another collection to this collection. 
+`Remove(condition)` | Removes a **Material** from the collection.
+`Clear()` | Removes all **Materials** from the collection.
+
+##### Remarks
+To add a new material to the collection both the item and the number have to be specified. The following example adds 2 pieces of firewood as the required material to a recipe:
+```C#
+Target.Materials.Add(Forms.Find("Firewood01"), 2);
+```
+Materials in a collection can be edited and removed within a `foreach` iteration. The following example demonstrates how to double the required number of ingots in a recipe and remove firewood:
+```C#
+foreach (var material in Target.Materials)
+{
+    if (material.Item.EditorId.Contains("Ingot"))
+        material.Count = material.Count * 2;
+    else if (material.Item.EditorId == "Firewood01")
+        Target.Materials.Remove(material);
+}
+```
