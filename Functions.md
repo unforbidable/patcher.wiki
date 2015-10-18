@@ -1,4 +1,4 @@
-A condition based on any function can be created using the [Conditions Helper](Helpers#conditions) methods such as `Conditions.GenericFunction(int)` however for convenience the following methods can be used to create new [Conditions](Conditions) based on common functions.
+A condition based on any function can be created using the [Conditions Helper](Helpers#conditions) methods such as `Conditions.GenericFunction(int)` however for convenience the following methods can be used to create new [Conditions](Conditions) based on commonly used functions.
 
 ##### Methods
 
