@@ -54,6 +54,8 @@ Name | Description
 
 When a condition is created with the [Conditions Helper](Helpers#conditions) its default state is as if the following methods where used: `RunOnSubject()`, `IsEqualTo(0)` and `AndNext()`. The methods can still be used to modify an existing conditions.
 
+Method `RunOnPlayer()` is equivalent to `RunOn(Forms.Find(0x14))` and but keep in mind many functions will run on the player reference by default when the player is the actual.
+
 Methods can be used in any order and when multiple methods that change the same aspect are called the changes made by the last one will be kept.
 
 In the following example, a simple condition that verifies the player's presence in the world map is created:
@@ -65,7 +67,7 @@ var condition = Conditions.GetInCurrentLoc(tamriel);
 // Set up the condition
 condition.RunOnPlayer();
 condition.IsTrue();
-// Attach condition to Target
+// Attach the finished condition to the Target form
 Target.Conditions.Add(condition);
 ```
 Methods can be chained together in the following fashion to produce a code that may be a bit easier to read:
