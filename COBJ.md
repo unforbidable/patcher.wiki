@@ -62,4 +62,4 @@ foreach (var material in Target.Materials)
 Name | Description
 -----|------------
 `Item` | Gets or sets the [Form](Forms) that represents the kind of material needed.
-`Count` | Gets or sets the number materials needed.
+`Count` | Gets or sets the number of materials needed.
