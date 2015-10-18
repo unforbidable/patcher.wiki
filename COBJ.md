@@ -53,3 +53,14 @@ foreach (var material in Target.Materials)
         Target.Materials.Remove(material);
 }
 ```
+
+### Material
+**Material** represents an item in a **Material Collection**.
+
+##### Properties
+
+Name | Description
+-----|------------
+`Item` | Gets or sets the [Form](Forms) that represents the kind of material needed.
+`Count` | Gets or sets the number materials needed.
+
