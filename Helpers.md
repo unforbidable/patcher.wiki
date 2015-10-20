@@ -1,7 +1,7 @@
 Following global objects and methods may be used in the source code of rule methods.
 
 ### Forms
-`Forms` helper provides methods that can be used to retrieve forms.
+**Forms** helper provides methods that can be used to retrieve forms.
 
 ##### Methods
 
@@ -39,7 +39,7 @@ Method `OfArmo()` filters the list to forms that are of type `ARMO` and method `
 While any form can be retrieved with the help of the `Forms` helper object, remember they cannot be modified. They can only be tagged or assigned as a reference or its parts copied to the properties of the `Target` form. 
 
 ### Functions
-`Functions` helper provides methods that can be used to create new [Conditions](Conditions#condition).
+**Functions** helper provides methods that can be used to create new [Conditions](Conditions#condition).
 
 ##### Methods
 
@@ -58,10 +58,10 @@ var condition = Functions.GenericFunction(47, Forms.Find("IngotIron"))
     .RunOnPlayer()
     .IsNotEqual(0);
 ```
-Specific methods that create conditions based on commonly used functions have been added and eventually all functions will be added. These methods are part of the `Conditions` helper but are (or will be) too many to list here and are instead listed at [Functions](Functions) page.
+Specific methods that create conditions based on commonly used functions have been added and eventually all functions will be added. These methods are part of the **Functions** helper but are (or will be) too many to list here and are instead listed at [Functions](Functions) page.
 
 ### Math
-`Math` helper provides some handy mathematical functions.
+**Math** helper provides some handy mathematical functions.
 
 ##### Methods
 
@@ -75,7 +75,7 @@ Name | Description
 `Math.Max(float,float)` | Retrieves the greater of two numbers.
 
 ### Debug
-`Debug` helper provides methods that may assist during rule development and troubleshooting.
+**Debug** helper provides methods that may assist during rule development and troubleshooting.
 
 ##### Methods
 
