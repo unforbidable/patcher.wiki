@@ -23,7 +23,7 @@ Name | Description
 `Forms.FindAllHavingTag(string)` | Retrieves a collection of forms that have been tagged with specified text.
 
 ##### Remarks
-Methods `Form.Find()` return the appropriate form or null if no such form could be found. The returned form is a generic [Form](Forms) and only generic properties are available (such as `FormId` and `EditorId`). To convert the returned generic type form to a specific type use the appropriate casting method (such as `AsGlob()`).
+Methods `Form.Find()` return the appropriate form or null if no such form could be found. The returned form is a [Generic Form](Forms#generic-form) and only generic properties are available (such as `FormId` and `EditorId`). To convert the returned generic type form to a specific type use the appropriate casting method (such as `AsGlob()`).
 
 The following one-liner can be used to find and cast a form of a specific type, i.e. a [Global Variable](GLOB):
 ```C#
