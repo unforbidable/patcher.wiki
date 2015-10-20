@@ -1,5 +1,5 @@
-### Type
-**Type** enumeration provides the list of types that are used in several contexts, e.g. when declaring [Script](Objects#script) properties and when specifying the type of a [Global Variable](GLOB).
+### Types
+**Types** enumeration provides the list of types that are used in several contexts, e.g. when declaring [Script](Objects#script) properties and when specifying the type of a [Global Variable](GLOB).
 
 ##### Values
 
@@ -22,7 +22,7 @@ Name | Description
 Not all types are valid in every context.
 
 ### Skill
-**Skill** enumeration provides the list of skills.
+**Skills** enumeration provides the list of skills.
 
 Name | Description
 -----|------------
