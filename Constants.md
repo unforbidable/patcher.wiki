@@ -46,3 +46,14 @@ Name | Description
 `Restoration` | Represents the Restoration skill.
 `Enchanting` | Represents the Enchanting skill.
 
+### Potion Types
+**Potion Types** determine the kind of a potion.
+
+Name | Description
+-----|------------
+`Auto` | Allows the game engine to assume the type of the [Potion](ALCH) based on its effects.
+`Food` | Determines the [Potion](ALCH) is a actually a food.
+`Medicine` | Determines the [Potion](ALCH) is a medicine.
+`Poison` | Determines the [Potion](ALCH) is a poison.
+
+ 
