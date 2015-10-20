@@ -13,7 +13,7 @@ Name | Description
 
 Name | Description
 -----|------------
-`Add(condition)` | Adds an existing **Condition** retrieved from another collection or a new **Condition** created using the [Conditions Helper](Helpers#conditions). 
+`Add(condition)` | Adds an existing **Condition** retrieved from another collection or a new **Condition** created using the [Functions Helper](Helpers#functions). 
 `Remove(condition)` | Removes a **Condition** from the collection.
 `Clear()` | Removes all **Conditions** from the collection.
 
