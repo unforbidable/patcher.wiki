@@ -25,7 +25,7 @@ Name | Description
 ##### Remarks
 Methods `Form.Find()` return the appropriate form or null if no such form could be found. The returned form is a generic [Form](Forms) and only generic properties are available (such as `FormId` and `EditorId`). To convert the returned generic type form to a specific type use the appropriate casting method (such as `AsGlob()`).
 
-The following one-liner can be used to find and cast a form of a specific type, i.e. [GLOB](GLOB):
+The following one-liner can be used to find and cast a form of a specific type, i.e. a [Gloabl Variable](GLOB):
 ```C#
 // Beware, myGlobalVariable will be null if Editor ID is not found
 // or if Editor ID refers to a form that is not a GLOB
