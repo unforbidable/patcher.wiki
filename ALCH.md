@@ -1,4 +1,4 @@
-**Potions** are [Forms](Forms) represent potions but also food.
+**Potions** are [Forms](Forms) that represent potions but also food.
 
 ##### Properties
 
