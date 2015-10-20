@@ -6,7 +6,7 @@ Name | Description
 -----|------------
 `FormId` | Gets the Form ID associated with this form.
 `EditorId` | Gets or sets the Editor ID associated with this form.
-`Type` | Gets or sets the [Type](Constants#type) of this **Global Variable**.
+`Type` | Gets or sets the [Types](Constants#types) of this **Global Variable**.
 `Value` | Gets or sets the value of this **Global Variable**.
 `IsConstant` | Indicates whether this **Global Variable** is a constant.
 
@@ -18,7 +18,7 @@ Name | Description
 `HasTag(string)` | Determines whether the form has been tagged with the specified text.
 
 ##### Remarks
-Allowed [Types](Constants#type) for **Global Variables** are: `Type.Short`, `Type.Int` and `Type.Float`. When creating a new **Global Variable** form `Type` must be set before `Value` can be set.
+Allowed [Types](Constants#types) for **Global Variables** are: `Types.Short`, `Types.Int` and `Types.Float`. When creating a new **Global Variable** form `Type` must be set before `Value` can be set.
 
 `Value` should be set to a value of the correct type as specified by `Type`. The framework will try to convert the value if necessary to avoid run-time errors but large numbers may get truncated or precision may get lost if the type cannot contain such a value.
 
