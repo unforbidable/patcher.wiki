@@ -3,7 +3,7 @@ Conditions are used in various contexts, such as to specify when an effect is ac
 ### Condition Collection
 A **Condition Collection** represents a collection of **Conditions** that will be evaluated together when needed.
 
-##### Propterties
+##### Properties
 
 Name | Description
 -----|------------
@@ -52,7 +52,7 @@ Name | Description
 
 ##### Remarks
 
-When a condition is created with the [Conditions Helper](Helpers#conditions) its default state is as if the following methods where used: `RunOnSubject()`, `IsEqualTo(0)` and `AndNext()`. The methods can still be used to modify an existing conditions.
+When a condition is created with the [Functions Helper](Helpers#functions) its default state is as if the following methods where used: `RunOnSubject()`, `IsEqualTo(0)` and `AndNext()`. The methods can still be used to modify an existing conditions.
 
 Method `RunOnPlayer()` is equivalent to `RunOn(Forms.Find(0x14))` and however many functions will run on the player reference by default since the player is the subject. 
 
