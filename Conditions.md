@@ -21,7 +21,7 @@ Name | Description
 **Conditions** can be removed from a collection using the `Remove(condition)` method only during a `foreach` iteration.
 
 ### Condition
-A **Condition** represents a function with parameters, operand, operator used to compare the result of the function with the specified operand and information on which object the function will be run. Conditions can be created using the [Conditions Helper](Helpers#conditions) and then set up using various methods.
+A **Condition** represents a function with parameters, operand, operator used to compare the result of the function with the specified operand and information on which object the function will be run. Conditions can be created using the [Functions Helper](Helpers#functions) and then set up using various methods.
 
 ##### Methods
 
@@ -63,7 +63,7 @@ In the following example, a simple condition that verifies the player's presence
 // Acquire location
 var tamriel = Forms.Find("TamrielLocation");
 // Create new condition
-var condition = Conditions.GetInCurrentLoc(tamriel);
+var condition = Functions.GetInCurrentLoc(tamriel);
 // Set up the condition
 condition.RunOnPlayer();
 condition.IsTrue();
@@ -75,19 +75,19 @@ Methods can be chained together in the following fashion to produce a code that 
 // Acquire location
 var tamriel = Forms.Find("TamrielLocation");
 // Create new condition and set it up
-var condition = Conditions.GetInCurrentLoc(tamriel).RunOnPlayer().IsTrue();
+var condition = Functions.GetInCurrentLoc(tamriel).RunOnPlayer().IsTrue();
 // Attach condition to Target
 Target.Conditions.Add(condition);
 ```
 The following is still exactly the same code, compacted on a single line:
 ```C#
-Target.Conditions.Add(Conditions.GetInCurrentLoc(Forms.Find("TamrielLocation")).RunOnPlayer().IsTrue());
+Target.Conditions.Add(Functions.GetInCurrentLoc(Forms.Find("TamrielLocation")).RunOnPlayer().IsTrue());
 ```
 > Feel free to compact your code as much as you feel comfortable but keep in mind that it could make troubleshooting a bit more difficult.
 
 When chaining the methods together they needn't be on one single line. To improve the readability of a more complex conditions the following style can be employed:
 ```C#
-Target.Conditions.Add(Conditions.GetFactionRankDifference(Forms.Find("MyFaction"))
+Target.Conditions.Add(Functions.GetFactionRankDifference(Forms.Find("MyFaction"))
     .RunOnCombatTarget()
     .IsGreaterThanOrEqualTo(Forms.Find("MyGlobalValue"))
     .SwapSubjectAndTarget()
