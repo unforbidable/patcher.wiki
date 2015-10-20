@@ -21,7 +21,7 @@ Name | Description
 ##### Remarks
 Not all types are valid in every context.
 
-### Skill
+### Skills
 **Skills** enumeration provides the list of skills.
 
 Name | Description
