@@ -23,9 +23,9 @@ Name | Description
 `Forms.FindAllHavingTag(string)` | Retrieves a collection of forms that have been tagged with specified text.
 
 ##### Remarks
-Methods `Form.Find()` return the appropriate form or null if no such form could be found. The returned form is a `Generic Form` (see [Objects|Opbjects]) and only generic properties are available (such as `FormId` and `EditorId`). To convert the returned generic type form to a specific type use the appropriate casting method (such as `AsGlob()`).
+Methods `Form.Find()` return the appropriate form or null if no such form could be found. The returned form is a generic [Form](Forms) and only generic properties are available (such as `FormId` and `EditorId`). To convert the returned generic type form to a specific type use the appropriate casting method (such as `AsGlob()`).
 
-The following one-liner can be used to find and cast a form of a specific type, i.e. `GLOB`:
+The following one-liner can be used to find and cast a form of a specific type, i.e. [GLOB](GLOB):
 ```C#
 // Beware, myGlobalVariable will be null if Editor ID is not found
 // or if Editor ID refers to a form that is not a GLOB
@@ -45,7 +45,7 @@ Method `OfArmo()` filters the list to forms that are of type `ARMO` and method `
 
 > TIP: Consider using list filters such as `Where()` as much as possible and avoid iterating huge list when you know in advance you only need a more specific collection of forms.
 
-While any form can be retrieved with the help of the `Forms` helper object, remember they cannot be modified. They can only be tagged or assigned as a reference or its parts copied to the properties of the `Target` form. 
+While any form can be retrieved with the help of the **Forms** helper object, remember they cannot be modified. They can only be tagged or assigned as a reference or its parts copied to the properties of the `Target` form. 
 
 ### Functions
 **Functions** helper provides methods that can be used to create new [Conditions](Conditions#condition).
