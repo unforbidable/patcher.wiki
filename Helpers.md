@@ -1,5 +1,14 @@
 Following global objects and methods may be used in the source code of rule methods.
 
+### Engine
+**Engine** helper provides methods that allow new objects be created.
+
+##### Methods
+
+Name | Description
+-----|------------
+`Engine.CreateEffect` | Creates a new [Effect](Objects#effect) that can be added to an [Effect Collection](Collections#effect-collection).
+
 ### Forms
 **Forms** helper provides methods that can be used to retrieve forms.
 
