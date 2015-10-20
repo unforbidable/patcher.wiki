@@ -37,22 +37,22 @@ Method `OfArmo()` filters the list to forms that are of type `ARMO` and method `
 
 While any form can be retrieved with the help of the `Forms` helper object, remember they cannot be modified. They can only be tagged or assigned as a reference or its parts copied to the properties of the `Target` form. 
 
-### Conditions
-`Conditions` helper provides methods that can be used to create new [Conditions](Conditions#condition).
+### Functions
+`Functions` helper provides methods that can be used to create new [Conditions](Conditions#condition).
 
 ##### Methods
 
 Name | Description
 -----|------------
-`Conditions.GenericFunction(int)` | Creates a new condition based on a function that has the specified number and no parameters.
-`Conditions.GenericFunction(int,var)` | Creates a new condition based on a function that has the specified number and one parameter.
-`Conditions.GenericFunction(int,var,var)` | Creates a new condition based on a function that has the specified number and two parameters.
+`Functions.GenericFunction(int)` | Creates a new condition based on a function that has the specified number and no parameters.
+`Functions.GenericFunction(int,var)` | Creates a new condition based on a function that has the specified number and one parameter.
+`Functions.GenericFunction(int,var,var)` | Creates a new condition based on a function that has the specified number and two parameters.
 
 This set of methods can be used to create a new condition based on basically any function when the proper function number and appropriate arguments are provided. 
 
 The engine knows what arguments each function requires and will issue a warning when it detects an error in the number of the type of arguments. In the following example, a condition based on the `GetItemCount` function:
 ```C#
-var condition = Conditions.GenericFunction(47, Forms.Find("IngotIron"))
+var condition = Functions.GenericFunction(47, Forms.Find("IngotIron"))
     .RunOnPlayer()
     .IsNotEqual(0);
 ```
