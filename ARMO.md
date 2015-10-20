@@ -12,7 +12,7 @@ Name | Description
 `Enchantment` | Gets or sets the [Enchantment](ENCH) of this **Armor**.
 `MaleWorldModel` | Gets or sets the path to the world model (`.nif` file) that will be used by male player characters.
 `FemaleWorldModel` | Gets or sets the path to the world model (`.nif` file) that will be used by female player characters. If not specified the male world model will be used.
-`Skill` | Gets or sets the [Skill](Constants#skill) that is used when this **Armor** is worn.
+`Skill` | Gets or sets the [Skills](Constants#skills) that is used when this **Armor** is worn.
 `BodyNodes` | Gets or sets the [Body Nodes](Constants#body-nodes) used to determine which body parts this **Armor** uses.
 `IsPlayable` | Gets or sets the value that indicates whether this **Armor** can be worn by the player character.
 `IsShield` | Gets or sets the value that indicates whether this item is a shield.
@@ -38,7 +38,7 @@ Name | Description
 `HasTag(string)` | Determines whether the form has been tagged with a text.
 
 ##### Remarks
-Property `Skill` can be assigned values `Skill.LightArmor`, `Skill.HeavyArmor` and `Skill.None` only. If no value is assigned the value will default to `Skill.LightArmor` for newly created **Armors**.
+Property `Skill` can be assigned values `Skills.LightArmor`, `Skills.HeavyArmor` and `Skills.None` only. If no value is assigned the value will default to `Skills.LightArmor` for newly created **Armors**.
 
 Property `BodyNodes` can be assigned a set of values as follows:
 ```C#
