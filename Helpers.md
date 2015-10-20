@@ -13,6 +13,7 @@ Name | Description
 `Forms.FindAll()` | Retrieves the collection of all forms.
 `Forms.FindAllHavingTag(string)` | Retrieves a collection of forms that have been tagged with specified text.
 
+##### Remarks
 Methods `Form.Find()` return the appropriate form or null if no such form could be found. The returned form is a `Generic Form` (see [Objects|Opbjects]) and only generic properties are available (such as `FormId` and `EditorId`). To convert the returned generic type form to a specific type use the appropriate casting method (such as `AsGlob()`).
 
 The following one-liner can be used to find and cast a form of a specific type, i.e. `GLOB`:
@@ -48,6 +49,7 @@ Name | Description
 `Functions.GenericFunction(int,var)` | Creates a new condition based on a function that has the specified number and one parameter.
 `Functions.GenericFunction(int,var,var)` | Creates a new condition based on a function that has the specified number and two parameters.
 
+##### Remarks
 This set of methods can be used to create a new condition based on basically any function when the proper function number and appropriate arguments are provided. 
 
 The engine knows what arguments each function requires and will issue a warning when it detects an error in the number of the type of arguments. In the following example, a condition based on the `GetItemCount` function:
@@ -84,6 +86,7 @@ Name | Description
 `Debug.Dump(var,string)` | Prints various details about an object preceded by the object name. (Since: 1.1.0)
 `Debug.Assert(bool,string)` | Raises an error with the specified message if the specified expression is false.
 
+##### Remarks
 Method `Debug.Dump()` will print useful information just about any object - variables, properties, forms and collections.
 
 When method `Debug.Assert()` raises an error, the rule execution is aborted and any changes made by the rule are discarded.
