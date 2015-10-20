@@ -52,7 +52,7 @@ Name | Description
 Name | Description
 -----|------------
 `Auto` | Allows the game engine to assume the type of the [Potion](ALCH) based on its effects.
-`Food` | Determines the [Potion](ALCH) is a actually a food.
+`Food` | Determines the [Potion](ALCH) is a food.
 `Medicine` | Determines the [Potion](ALCH) is a medicine.
 `Poison` | Determines the [Potion](ALCH) is a poison.
 
