@@ -6,7 +6,7 @@ Name | Description
 -----|------------
 `FormId` | Gets the Form ID associated with this form.
 `EditorId` | Gets or sets the Editor ID associated with this form.
-`Type` | Gets the [Type](Constants#type) of this **Game Setting**.
+`Type` | Gets the [Types](Constants#types) of this **Game Setting**.
 `Value` | Gets or sets the value of this **Game Setting**.
 
 ##### Methods
