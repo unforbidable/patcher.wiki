@@ -47,7 +47,7 @@ Name | Description
 `Enchanting` | Represents the Enchanting skill.
 
 ### Potion Types
-**Potion Types** determine the kind of a potion.
+**Potion Types** determine the kind of a [Potion](ALCH).
 
 Name | Description
 -----|------------
@@ -56,4 +56,3 @@ Name | Description
 `Medicine` | Determines the [Potion](ALCH) is a medicine.
 `Poison` | Determines the [Potion](ALCH) is a poison.
 
- 
