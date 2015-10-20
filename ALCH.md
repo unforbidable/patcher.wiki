@@ -16,6 +16,6 @@ Name | Description
 `UseSound` | Gets or sets the [Sound](SNDR) that plays when this **Potion** is used.
 `Value` | Gets or sets the value (`int`) of this **Potion**.
 `Weight` | Gets or sets the weight (`float`) of this **Potion**.
-`Type` | Gets or sets the [Potion Type](Constants|potion-types) of this **Potion**.
-`Effects` | Gets or sets the [Effect Collection](Collections|effect-collection) of this **Potion**.
+`Type` | Gets or sets the [Potion Type](Constants#potion-types) of this **Potion**.
+`Effects` | Gets or sets the [Effect Collection](Collections#effect-collection) of this **Potion**.
 
