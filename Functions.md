@@ -5,6 +5,7 @@ A condition based on any function can be created using the [Functions Helper](He
 Name | Description
 -----|------------
 `Functions.EPTemperingItemIsEnchanted()` | [EPTemperingItemIsEnchanted() at www.creationkit.com](http://www.creationkit.com/EPTemperingItemIsEnchanted)
+`Functions.GetCurrentTime()` |
 `Functions.GetGlobalValue(global)` | 
 `Functions.GetInCurrentLoc(location)` | 
 `Functions.GetItemCount(item)` | 
