@@ -12,7 +12,7 @@ Name | Description
 `Conditions` | Gets or sets the [Condition Collection](Conditions#condition-collection) associated with the custom effect.
 
 ##### Remarks
-**Effects** can be created using the [Engine](Helpers#engine) helper method `Engine.CreateEffect(Form, float, int, int)`. A new custom effect has been created, [Conditions](Conditions) can be added to it, if desired. And finally, the new effect can be added to an [Effect Collection](Collections#effect-collection) associated with the `Target` form.
+**Effects** can be created using the [Engine](Helpers#engine) helper method `Engine.CreateEffect(Form, float, int, int)`. When a new custom effect has been created, [Conditions](Conditions) can be added to it, if desired. And finally, the new effect can be added to an [Effect Collection](Collections#effect-collection) associated with the `Target` form.
 
 ### Script
 **Scripts** can be attached to any [Form](Forms) that support Papyrus scripting via a [Script Collection](Collections#script-collection) that belongs to the specific [Form](Forms).
