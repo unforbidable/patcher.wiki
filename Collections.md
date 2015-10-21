@@ -98,7 +98,7 @@ The following code demonstrates how to create an [Effect](Objects#effect) and ad
 var effect = Engine.CreateEffect(Forms.Find("AlchRestoreHealth"), 50, 0, 0);
 Target.Effects.Add(effect);
 ```
-The same result can be achieved the following single statement as well:
+The same result can be achieved with the following single statement as well:
 ```C#
 Target.Effects.Add(Engine.CreateEffect(Forms.Find("AlchRestoreHealth"), 50, 0, 0));
 ```
