@@ -75,6 +75,34 @@ var amulet = Forms.Find("dunGauldurAmuletFragmentGeirmund");
 Target.Scripts.Add(amulet.Scripts["defaultsetstageonplayeracquireitem"]);
 ```
 
+### Effect Collection
+A **Effect Collection** represents a collection of [Effects](Objects#effect) that can be used to define effects of items such as [Potions](ALCH).
+
+##### Propterties
+
+Name | Description
+-----|------------
+`Count` | Gets the number of [Effects](Objects#effect) in this collection.
+
+##### Methods
+
+Name | Description
+-----|------------
+`Add(effect)` | Adds an [Effect](Objects#effect) that has been retrieved from another collection or created using the [Engine](Helpers#engine) helper method `Engine.CreateEffect()`. 
+`Remove(effect)` | Removes a [Effect](Objects#effect)  with specified name from the collection.
+`Clear()` | Removes all [Effects](Objects#effect)  from this collection.
+
+##### Remarks
+The following code demonstrates how to create an [Effect](Objects#effect) and add it to a [Potion](ALCH):
+```C#
+var effect = Engine.CreateEffect(Forms.Find("AlchRestoreHealth"), 50, 0, 0);
+Target.Effects.Add(effect);
+```
+The same result can be achieved the following single statement as well:
+```C#
+Target.Effects.Add(Engine.CreateEffect(Forms.Find("AlchRestoreHealth"), 50, 0, 0));
+```
+
 ### Using Collections
 
 ##### Item Iteration
