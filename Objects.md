@@ -1,3 +1,19 @@
+### Effect
+**Effects** can be attached to [Form](Forms) that support customized effects via an [Effect Collection](Collections#effect-collection) that belongs to the specific [Form](Forms), such as [Potions](ALCH). 
+
+##### Properties
+
+Name | Description
+-----|------------
+`BaseEffect` | Gets or sets the base [Magic Effect](MGEF) of this custom effect.
+`Magnitude` | Gets or sets `float` value that determines the magnitude of this custom effect.
+`Area` | Gets or sets `int` value that determines the area of effect of this custom effect.
+`Duration` | Gets or sets `int` value that determines the duration of this custom effect.
+`Conditions` | Gets or sets the [Condition Collection](Conditions#condition-collection) associated with the custom effect.
+
+##### Remarks
+**Effects** can be created using the [Engine](Helpers#engine) helper method `Engine.CreateEffect(Form, float, int, int)`. After creating a new custom effect [Conditions](Conditions) can be added to it. And finally, the new effect can be added to an [Effect Collection](Collections#effect-collection) associated with the `Target` form.
+
 ### Script
 **Scripts** can be attached to any [Form](Forms) that support Papyrus scripting via a [Script Collection](Collections#script-collection) that belongs to the specific [Form](Forms).
 
@@ -11,7 +27,7 @@ Name | Description
 
 Name | Description
 -----|------------
-`AddProperty(string, Type)` | Adds a property with a specific name and [Type](Constants#type) to this script.
+`AddProperty(string, Types)` | Adds a property with a specific name and [Types](Constants#types) to this script.
 `SetProperty(string, int)` | Sets the value of a scalar property with a specific name.
 `SetProperty(string, string)` | Sets the value of a scalar property with a specific name.
 `SetProperty(string, float)` | Sets the value of a scalar property with a specific name.
@@ -25,18 +41,18 @@ Name | Description
 `ResetProperty(string)` | Resets a property so that the default value will be used.
 
 ##### Remarks
-When a new **Script** is added to a [Script Collection](Collections#script-collection) with method `Add(string)` properties are not added automatically. Properties must be added manually with method `AddProperty(string, Type)`. 
+When a new **Script** is added to a [Script Collection](Collections#script-collection) with method `Add(string)` properties are not added automatically. Properties must be added manually with method `AddProperty(string, Types)`. 
 
-The [Type](Constants#type) of a property can be any of the following: `Type.Int`, `Type.Float`, `Type.String`, `Type.Bool`, `Type.Object`, `Type.ArrayOfInt`, `Type.ArrayOfFloat`, `Type.ArrayOfString`, `Type.ArrayOfBool`, `Type.ArrayOfObject`. 
+The [Type](Constants#type) of a property can be any of the following: `Types.Int`, `Types.Float`, `Types.String`, `Types.Bool`, `Types.Object`, `Types.ArrayOfInt`, `Types.ArrayOfFloat`, `Types.ArrayOfString`, `Types.ArrayOfBool`, `Types.ArrayOfObject`. 
 
-[Types](Constants#type) `Type.Object` and `Type.ArrayOfObject` represent a pair of Alias ID and a [Form](Forms) reference, but currently Alias IDs are not used.
+[Types](Constants#type) `Type.Object` and `Types.ArrayOfObject` represent a pair of Alias ID and a [Form](Forms) reference, but currently Alias IDs are not used.
 
 Methods `SetProperty` will raise an error if a value of a wrong type is being set to a property. A `float` value can be assigned to a property of `Type.Int` however the value might get truncated. 
 
 When index `-1` is specified when adding a value to an array property the new value will be added at the end of the array:
 ```XML
 Target.Scripts.Add("MyScript");
-Target.Scripts["MyScript"].AddProperty("MyProperty", Type.ArrayOfInt);
+Target.Scripts["MyScript"].AddProperty("MyProperty", Types.ArrayOfInt);
 Target.Scripts["MyScript"].SetProperty("MyProperty", 10, -1);
 Target.Scripts["MyScript"].SetProperty("MyProperty", 20, -1);
 Target.Scripts["MyScript"].SetProperty("MyProperty", 30, -1);
