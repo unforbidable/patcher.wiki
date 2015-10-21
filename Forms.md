@@ -5,7 +5,7 @@ Follow the links to learn more about which methods and properties each form prov
 
 Kind   |  Name           | Cast       | Filter     | Skyrim      | Since
 :------|:----------------|:----------:|:----------:|:-----------:|:------
-`ALCH` | Potion          | `AsAlch()` | `OfAlch()` | [No](ALCH#skyrim) | 1.3.0
+`ALCH` | Potion          | `AsAlch()` | `OfAlch()` | [Yes](ALCH#skyrim) | 1.3.0
 `ARMO` | Armor           | `AsArmo()` | `OfArmo()` | [Yes](ARMO#skyrim) | 1.1.0
 `COBJ` | Constructible Object |  `AsCobj()` | `OfCobj()` | [Yes](COBJ#skyrim) | 1.2.0
 `FLST` | Form List       | `AsFlst()` | `OfFlst()` | [Yes](FLST#skyrim) | 1.0.0
