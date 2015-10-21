@@ -63,3 +63,6 @@ Name | Description
 -----|------------
 `Item` | Gets or sets the [Form](Forms) that represents the kind of material needed.
 `Count` | Gets or sets the number of materials needed.
+
+##### Remarks
+**Materials** can be created by adding them directly to a **Material Collection** with method `Add(Form,int)` or using the [Engine](Helpers#engine) method `Engine.CreateMaterial(Form,int)`.
