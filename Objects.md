@@ -43,9 +43,9 @@ Name | Description
 ##### Remarks
 When a new **Script** is added to a [Script Collection](Collections#script-collection) with method `Add(string)` properties are not added automatically. Properties must be added manually with method `AddProperty(string, Types)`. 
 
-The [Type](Constants#type) of a property can be any of the following: `Types.Int`, `Types.Float`, `Types.String`, `Types.Bool`, `Types.Object`, `Types.ArrayOfInt`, `Types.ArrayOfFloat`, `Types.ArrayOfString`, `Types.ArrayOfBool`, `Types.ArrayOfObject`. 
+The [Type](Constants#types) of a property can be any of the following: `Types.Int`, `Types.Float`, `Types.String`, `Types.Bool`, `Types.Object`, `Types.ArrayOfInt`, `Types.ArrayOfFloat`, `Types.ArrayOfString`, `Types.ArrayOfBool`, `Types.ArrayOfObject`. 
 
-[Types](Constants#type) `Type.Object` and `Types.ArrayOfObject` represent a pair of Alias ID and a [Form](Forms) reference, but currently Alias IDs are not used.
+[Types](Constants#types) `Type.Object` and `Types.ArrayOfObject` represent a pair of Alias ID and a [Form](Forms) reference, but currently Alias IDs are not used.
 
 Methods `SetProperty` will raise an error if a value of a wrong type is being set to a property. A `float` value can be assigned to a property of `Types.Int` however the value might get truncated. 
 
