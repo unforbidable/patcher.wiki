@@ -47,7 +47,7 @@ The [Type](Constants#type) of a property can be any of the following: `Types.Int
 
 [Types](Constants#type) `Type.Object` and `Types.ArrayOfObject` represent a pair of Alias ID and a [Form](Forms) reference, but currently Alias IDs are not used.
 
-Methods `SetProperty` will raise an error if a value of a wrong type is being set to a property. A `float` value can be assigned to a property of `Type.Int` however the value might get truncated. 
+Methods `SetProperty` will raise an error if a value of a wrong type is being set to a property. A `float` value can be assigned to a property of `Types.Int` however the value might get truncated. 
 
 When index `-1` is specified when adding a value to an array property the new value will be added at the end of the array:
 ```C#
