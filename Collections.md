@@ -68,7 +68,7 @@ Name | Description
 ##### Remarks
 A [Script](Objects#script) can appear in a **Script Collection** at most once.
 
-Property `this[string]` represents an [Indexer](Basics#indexers) that can be used to retrieve a [Scripts](Objects#script) with a specific name. The following example will copy a [Scripts](Objects#script) (including all script properties and their values) from one form to another:
+Property `this[string]` represents an [Indexer](Basics#indexers) that can be used to retrieve a [Scripts](Objects#script) with a specific name. The following example will copy a [Script](Objects#script) (including all script properties and their values) from one form to another:
 
 ```C#
 var amulet = Forms.Find("dunGauldurAmuletFragmentGeirmund");
