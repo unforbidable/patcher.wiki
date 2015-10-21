@@ -79,7 +79,7 @@ var condition = Functions.GetInCurrentLoc(tamriel).RunOnPlayer().IsTrue();
 // Attach condition to Target
 Target.Conditions.Add(condition);
 ```
-The following is still exactly the same code, compacted on a single line:
+The following is still exactly the same code, compacted on a single statement (and a single line):
 ```C#
 Target.Conditions.Add(Functions.GetInCurrentLoc(Forms.Find("TamrielLocation")).RunOnPlayer().IsTrue());
 ```
