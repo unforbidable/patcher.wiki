@@ -7,7 +7,10 @@ Following global objects and methods may be used in the source code of rule meth
 
 Name | Description
 -----|------------
-`Engine.CreateEffect(item,float,int,int)` | Creates a new [Effect](Objects#effect) based on a [Magic Effect](MGEF) with given magnitude, area and duration, that can be added to an [Effect Collection](Collections#effect-collection).
+`Engine.CreateEffect(Form,float,int,int)` | Creates a new [Effect](Objects#effect) based on a [Magic Effect](MGEF) with given magnitude, area and duration, that can be added to an [Effect Collection](Collections#effect-collection).
+`Engine.CreateMaterial(Form,int)` | Create a new [Material](COBJ#material) based on specified item and count.
+`Engine.CreateScript(string)` | Creates a new [Script](Objects#script) with specified script name.
+
 
 ### Forms
 **Forms** helper provides methods that can be used to retrieve forms.
