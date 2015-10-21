@@ -68,6 +68,23 @@ myScript.SetProperty("MyProperty", 30, -1);
 Target.Scripts.Add(myScript);
 ```
 
+Methods can be chained together in the following fashion to produce a code that may be a bit easier to read:
+```C#
+var myScript = Engine.CreateScript("MyScript")
+    .AddProperty("MyProperty", Types.ArrayOfInt)
+    .SetProperty("MyProperty", 10, -1)
+    .SetProperty("MyProperty", 20, -1)
+    .SetProperty("MyProperty", 30, -1)
+target.Scripts.Add(myScript);
+```
+The following is still exactly the same code, compacted into a single statement:
+```C#
+target.Scripts.Add(Engine.CreateScript("MyScript")
+    .AddProperty("MyProperty", Types.ArrayOfInt)
+    .SetProperty("MyProperty", 10, -1)
+    .SetProperty("MyProperty", 20, -1)
+    .SetProperty("MyProperty", 30, -1));
+```
 
 ### Object Bounds
 **Object Bounds** specify the dimension of an object.
