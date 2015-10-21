@@ -50,13 +50,24 @@ The [Type](Constants#type) of a property can be any of the following: `Types.Int
 Methods `SetProperty` will raise an error if a value of a wrong type is being set to a property. A `float` value can be assigned to a property of `Type.Int` however the value might get truncated. 
 
 When index `-1` is specified when adding a value to an array property the new value will be added at the end of the array:
-```XML
+```C#
 Target.Scripts.Add("MyScript");
 Target.Scripts["MyScript"].AddProperty("MyProperty", Types.ArrayOfInt);
 Target.Scripts["MyScript"].SetProperty("MyProperty", 10, -1);
 Target.Scripts["MyScript"].SetProperty("MyProperty", 20, -1);
 Target.Scripts["MyScript"].SetProperty("MyProperty", 30, -1);
 ```
+
+A script can also be create first with [Engine](Helpers#engine) method `Engine.CreateScript()`, have its properties set up and then added:
+```C#
+var myScript = Engine.CreateScript("MyScript");
+myScript.AddProperty("MyProperty", Types.ArrayOfInt);
+myScript.SetProperty("MyProperty", 10, -1);
+myScript.SetProperty("MyProperty", 20, -1);
+myScript.SetProperty("MyProperty", 30, -1);
+Target.Scripts.Add(myScript);
+```
+
 
 ### Object Bounds
 **Object Bounds** specify the dimension of an object.
