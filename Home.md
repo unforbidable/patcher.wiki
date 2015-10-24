@@ -11,6 +11,11 @@ The tool is a console application which accepts several command line [options](O
 
 The tool can only override, copy and create the kind of [forms](Forms) it supports.
 
+##### Documentation
+This wiki provides general information about this tool and how to use it.
+
+For specific implementation and reference documentation please visit the [Reference Index](http://unforbidable.github.io/patcher/doc/index.html). Pages on that site are automatically generated based on the Engine source code and embedded XML documentation. 
+
 ##### Requirements
 * [.NET Framework 4.0](http://www.microsoft.com/en-us/download/details.aspx?id=17718) or higher, very likely already installed on your computer.
 * [The Elder Scrolls V: Skyrim](http://store.steampowered.com/agecheck/app/72850/)
