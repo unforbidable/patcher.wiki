@@ -10,7 +10,7 @@ When properties are assigned a copy of the original value is created, be it a nu
 ```C#
 Target = Source;
 ```
-What happens then is that `Target` refers to the same form as `Source` which means `Target` form can no longer be edited. The following assignment will work as intended, however, which is that it will copy all `Effects` from one [Potion](ALCH) to another.
+What happens then is that `Target` refers to the same form as `Source` which means `Target` form can no longer be edited. The following assignment will work as intended, however, which is that it will copy all `Effects` from one **Potion** to another.
 ```C#
 Target.Effects = Source.Effects;
 ```
