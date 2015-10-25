@@ -28,7 +28,7 @@ A rule can modify only the form (or forms) that matched the condition of the rul
 ```
 The set of rules above demonstrates how to update forms that are referenced by a specific form or by a specific group of forms depending on how broad the condition of the first rule is.
 
-Forms tagged in one rule can also be used as references in another rule. The following rule will create a new [Form List](FLST) and add all [Magic Effects](MGEF) that were tagged above to it:
+Forms tagged in one rule can also be used as references in another rule. The following rule will create a new **Form List** and add all **Magic Effects** that were tagged above to it:
 ```XML
 <rule>
   <name>Add magic effects used by FireBrandWine to a new form list</name>
