@@ -8,7 +8,6 @@
 * [Coding](Coding)
   * [Basics](Basics)
   * [Forms](Forms)  
-  * [Objects](Objects)
   * [Constants](Constants)
   * [Collections](Collections)
   * [Conditions](Conditions)
