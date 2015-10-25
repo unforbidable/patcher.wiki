@@ -6,7 +6,7 @@ The most common statement is value assignment. The following code assigns a new 
 Target.EditorId = "MyNewForm";
 Target.Color = Source.Color;
 ```
-When properties are assigned a copy of the original value is created, be it a number, `string`, a [data structure](Objects) or a whole [collection](Collections). Because form variables (including `Source` and `Target`) and properties are actually references to forms, when assigned only the references is copied and not the whole form. That is why the following assignment will NOT copy all data of the `Source` form into the `Target` form although it might very much seem like it would:
+When properties are assigned a copy of the original value is created, be it a number, `string`, a data structure or a whole collection. Because form variables (including `Source` and `Target`) and properties are actually references to forms, when assigned only the references is copied and not the whole form. That is why the following assignment will NOT copy all data of the `Source` form into the `Target` form although it might very much seem like it would:
 ```C#
 Target = Source;
 ```
