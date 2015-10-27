@@ -1,6 +1,6 @@
 This tool allows automatic creation of plugin files according to predefined [rules](Rules) provided either by the user or a third party.
 
-Rules are stored in XML files located in the Data folder and consist largely of C# source [code](Rules | Coding) that is compiled and executed at run-time.
+Rules are stored in XML files located in the Data folder and consist largely of C# source [code](Coding) that is compiled and executed at run-time.
 
 Feel free to download the compiled tool with some demos as a mod at [nexusmods.com](http://www.nexusmods.com/skyrim/mods/70197/?).
 
