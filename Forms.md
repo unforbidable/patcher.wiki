@@ -14,4 +14,5 @@ Kind   |  Name           | Skyrim      | Remarks
 `GMST` | Game Setting    | [Yes](http://unforbidable.github.io/patcher/doc/forms/skyrim/gmst.html) | 
 `KYWD` | Keyword         | [Yes](http://unforbidable.github.io/patcher/doc/forms/skyrim/kywd.html) | 
 `PROJ` | Projectile      | [Yes](http://unforbidable.github.io/patcher/doc/forms/skyrim/proj.html) | 
+`WEAP` | Weapon          | [Yes](http://unforbidable.github.io/patcher/doc/forms/skyrim/weap.html) | Comming soon
 
