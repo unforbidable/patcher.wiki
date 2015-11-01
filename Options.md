@@ -46,12 +46,8 @@ The complete list of all available options will be printed when option `-h` or `
                           3 - Show the above and general messages (recommended)
                           4 - Show all messages
                           Default: 3
-     --consolewidth       Set the width of the console to given number of
-                          columns.
-                          Default: 80
-     --consoleheight      Set the height of the console to given number of
-                          rows.
-                          Default: 20
+     --maximize           Start the window in maximized state.
+                          Default: false
      --version            Print the program version information.
  -h, --help               Print this help screen (again).
 ```
