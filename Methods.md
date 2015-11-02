@@ -71,3 +71,7 @@ Each `insert` element must specify the kind of form that will be created with at
 </insert>
 ```
 At the beginning of an insert operation the form represented by parameter `Target` is empty and all properties that are supposed to be set must be assigned a value.
+
+An `insert` element may define two additional attributes:
+* `copy` - Copies all data from the `Source` form to the `Target` form before the rule is run. This attribute is only allowed when the `Source` form is the same kind as the `Target` form. Expected values are `true` or `false`. Data are not copied by default.
+* `as` - Explicitly specifies the Form ID of the new form, up to 6 hexadecimal digits, e.g. `00AB34`. This feature can be also used to create forms that will inject into other plugins by specifying the full Form ID including the plugin index, e.g. `0100AB34`.
