@@ -12,6 +12,7 @@
 
 ##### KYWD
 * New field **TNAM** four bytes long unlikely a Form ID.
-* New field **FULL**, presumably full localized name.
+* New field **NNAM** that appears to be a short name (not localized).
 * New field **DNAM** that appears to be a description (not localized).
+* New field **FULL**, presumably full localized name.
 * New field **DATA** four bytes contains a Form ID of an **AORU** form.
