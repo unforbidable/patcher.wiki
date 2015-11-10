@@ -14,3 +14,4 @@
 * New field TNAM four bytes long unlikely a Form ID.
 * New field FULL, presumably full localized name.
 * New field DNAM that appears to be a description (not localized).
+* New field DATA four bytes long possibly a Form ID.
