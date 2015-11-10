@@ -11,4 +11,4 @@
   * [Tags](Tags)
   * [Troubleshooting](Troubleshooting)
 * Research
-  * [Fallout4]
+  * [Fallout4](Fallout4)
