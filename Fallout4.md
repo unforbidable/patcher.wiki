@@ -11,4 +11,5 @@ New EditorID prefix 'u', presumably used for `unsigned int` data types.
 New field FULL, presumably full localized name.
 
 ##### KYWD
-New field TNAM seems to contain a Form ID. Related to new TNAM in the TES4 header?
+New field TNAM four bytes long unlikely a Form ID.
+New field FULL, presumably full localized name.
