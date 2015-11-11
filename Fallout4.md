@@ -22,4 +22,4 @@
 * Field **IMSP** contains eight **IMGS** form IDs as opposed to four.
 * New field **WGDR** contains eight **GDRY** form IDs.
 * New field **GNAM** contains a single **LENS** form ID.
-* Days are now split into 8 parts as opposed to 4. This means there is twice as many Image Spaces, Colors, Alphas and so on.
+* Days are now split into 8 parts as opposed to 4. This means there is twice as many Image Spaces, Colors, Alphas and so on. In addition to Dawn, Day, Dusk and Night, there are also 2 extra phases for both Dawn and Dusk.
