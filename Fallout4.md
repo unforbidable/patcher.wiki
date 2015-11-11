@@ -16,3 +16,9 @@
 * New field **DNAM** that appears to be a description (not localized).
 * New field **FULL**, presumably full localized name.
 * New field **DATA** four bytes contains a Form ID of an **AORU** form.
+
+##### WTHR
+* Field **DATA** may contain an additional byte.
+* Field **IMSP** contains eight **IMGS** form IDs as opposed to four.
+* New field **WGDR** contains eight **GDRY** form IDs.
+* New field **GNAM** contains a single **LENS** form ID.
