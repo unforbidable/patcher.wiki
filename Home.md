@@ -2,7 +2,7 @@ This tool allows automatic creation of plugin files according to predefined [rul
 
 Rules are stored in XML files located in the Data folder and consist largely of C# source [code](Coding) that is compiled and executed at run-time.
 
-Feel free to download the compiled tool with some demos as a [Skyrim](http://www.nexusmods.com/skyrim/mods/70197/?) mod or a [Fallout4](http://www.nexusmods.com/fallout4/mods/16/?).
+Feel free to download the compiled tool with some demos as a [Skyrim](http://www.nexusmods.com/skyrim/mods/70197/?) or a [Fallout 4](http://www.nexusmods.com/fallout4/mods/16/?) mod.
 
 ##### Usage
 The tool is a console application which accepts several command line [options](Options). Unless the tool is run from `Patcher` folder in the game data folder it is necessary to specify the path to the game data folder using option `-d` or `--data` as follows:
