@@ -3,7 +3,7 @@ The following is the complete list of forms supported by the tool. See the respe
 
 Follow the links to learn more about which methods and properties each form provides and other details.
 
-Kind   |  Name           | Skyrim      | Remarks
+Kind   |  Name           | Skyrim      | Fallout4
 :------|:----------------|:-----------:|:------
 `ALCH` | Potion          | [Yes](http://unforbidable.github.io/patcher/doc/forms/skyrim/alch.html) | 
 `AMMO` | Ammo            | [Yes](http://unforbidable.github.io/patcher/doc/forms/skyrim/ammo.html) | 
