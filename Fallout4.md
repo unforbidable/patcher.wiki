@@ -20,7 +20,7 @@
 ##### WTHR
 * Field **DATA** may contain an additional byte.
 * Field **IMSP** contains eight **IMGS** form IDs as opposed to four.
-* Field **FNAM** contains 14 or 18 floats as opposed to 8.
+* Field **FNAM** contains 8, 14 or 18 floats.
 * New field **WGDR** contains eight **GDRY** form IDs.
 * New field **GNAM** contains a single **LENS** form ID.
 * Days are now split into 8 parts as opposed to 4. This means there is twice as many Image Spaces, Colors, Alphas and so on. In addition to Dawn, Day, Dusk and Night, there are also 2 extra phases Early and Late for both Dawn and Dusk. Some **WTHR** records keep using the old four day scheme however.
