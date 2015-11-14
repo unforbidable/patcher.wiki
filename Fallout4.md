@@ -24,3 +24,7 @@
 * New field **GNAM** contains a single **LENS** form ID.
 * Days are now split into 8 parts as opposed to 4. This means there is twice as many Image Spaces, Colors, Alphas and so on. In addition to Dawn, Day, Dusk and Night, there are also 2 extra phases Early and Late for both Dawn and Dusk. Some **WTHR** records keep using the old four day scheme however.
 * There is 19 weather color components as opposed to 17 in Skyrim. Some **WTHR** records still have only 17 color components however.
+
+##### IMGS
+* New field **TX00** contains a LUT (Look Up Table) texture path.
+* Field **DNAM** may contains 2 additional float values.
