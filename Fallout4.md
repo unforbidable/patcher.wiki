@@ -29,3 +29,8 @@
 ##### IMGS
 * New field **TX00** contains a LUT (Look Up Table) texture path.
 * Field **DNAM** may contains 2 additional float values.
+
+##### IMAD
+* Field **DNAM** contains 2 more size values, related to two new fields below.
+* New Field **NAM5** possibly modifies one of the new fields in **IMGS** / **DNAM**.
+* New Field **NAM6** possibly modifies one of the new fields in **IMGS** / **DNAM**.
