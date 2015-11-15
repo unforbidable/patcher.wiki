@@ -31,6 +31,6 @@
 * Field **DNAM** may contains 2 additional float values.
 
 ##### IMAD
-* Field **DNAM** contains 2 more size values, likely related to two new fields below.
-* New Field **NAM5** likely modifies one of the new fields in **IMGS**/**DNAM**.
-* New Field **NAM6** likely modifies one of the new fields in **IMGS**/**DNAM**.
+* Field **DNAM** may contain 2 more size values, likely related to two new fields below.
+* New Field optional **NAM5** likely modifies one of the new fields in **IMGS**/**DNAM**.
+* New Field optional **NAM6** likely modifies one of the new fields in **IMGS**/**DNAM**.
