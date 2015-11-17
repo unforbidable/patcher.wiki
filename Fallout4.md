@@ -34,3 +34,7 @@
 * Field **DNAM** may contain 2 more size values, likely related to two new fields below.
 * New Field optional **NAM5** likely modifies one of the new fields in **IMGS**/**DNAM**.
 * New Field optional **NAM6** likely modifies one of the new fields in **IMGS**/**DNAM**.
+
+##### LIGH
+* Field **DATA** contains 4 extra float values.
+* New field **NAM0** contains the path to a stencil (GOBO) texture.
