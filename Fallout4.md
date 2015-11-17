@@ -38,7 +38,8 @@
 ##### LIGH
 * Field **DATA** may contains up to 4 extra float values.
 * New field **NAM0** contains the path to a stencil (GOBO) texture.
-* New field **PRPS** 8 bytes long. Only form "workshopLightbulbLight" has this field with value: `39030000 0000803F` possibly `825` (int) and `1` (float).
+* New field **PRPS** 8 bytes long. Only record "workshopLightbulbLight" has this field with value `39030000 0000803F` possibly 825 (`int`) and 1 (`float`).
 * New field **PTRN** contains a **TRNS** form ID.
 * New field **LNAM** contains a **LENS** form ID.
 * New field **WGRD** contains a **WTHR** form ID.
+* Old field **SNAM** (holding sound) has not been seen in any record.
