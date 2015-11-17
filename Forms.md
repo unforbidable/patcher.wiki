@@ -12,6 +12,7 @@ Kind   |  Name           | Skyrim      | Fallout 4
 `FLST` | Form List       | [Yes](http://unforbidable.github.io/patcher/skyrim/forms/skyrim/flst.html) | [Yes](http://unforbidable.github.io/patcher/fallout4/forms/fallout4/flst.html)
 `GLOB` | Global Variable | [Yes](http://unforbidable.github.io/patcher/skyrim/forms/skyrim/glob.html) | [Yes](http://unforbidable.github.io/patcher/fallout4/forms/fallout4/glob.html)
 `GMST` | Game Setting    | [Yes](http://unforbidable.github.io/patcher/skyrim/forms/skyrim/gmst.html) | [Yes](http://unforbidable.github.io/patcher/fallout4/forms/fallout4/gmst.html)
+`IMAD` | Image Space Adapter    | [Partially](http://unforbidable.github.io/patcher/skyrim/forms/skyrim/imad.html) | [Yes](http://unforbidable.github.io/patcher/fallout4/forms/fallout4/imad.html)
 `IMGS` | Image Space     | [Yes](http://unforbidable.github.io/patcher/skyrim/forms/skyrim/imgs.html) | [Yes](http://unforbidable.github.io/patcher/fallout4/forms/fallout4/imgs.html)
 `KYWD` | Keyword         | [Yes](http://unforbidable.github.io/patcher/skyrim/forms/skyrim/kywd.html) | [Yes](http://unforbidable.github.io/patcher/fallout4/forms/fallout4/kywd.html)
 `PROJ` | Projectile      | [Yes](http://unforbidable.github.io/patcher/skyrim/forms/skyrim/proj.html) | 
