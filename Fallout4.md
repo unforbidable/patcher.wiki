@@ -38,5 +38,6 @@
 ##### LIGH
 * Field **DATA** contains 4 extra float values.
 * New field **NAM0** contains the path to a stencil (GOBO) texture.
+* New optional field **PTRN** contains a **TRNS** form ID.
 * New optional field **LNAM** contains a **LENS** form ID.
 * New optional field **WGRD** contains a **WTHR** form ID.
