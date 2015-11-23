@@ -43,3 +43,11 @@
 * New field **LNAM** contains a **LENS** form ID.
 * New field **WGRD** contains a **GDRY** form ID.
 * Old field **SNAM** (holding sound) has not been seen in any record.
+
+##### AMMO
+* Field **DATA** contains Flags value only.
+* Field **ONAM** contains a localized string (.strings)
+* New field **DNAM** 16 bytes long. First value is a **PROJ** form ID.
+* New field **NAM1** contains casing model.
+* New field **NAM2** 20 bytes long, tied to the presence of **NAM1** possibly alternate textures.
+
