@@ -53,6 +53,6 @@
 * New field **NAM2** 20 bytes long, tied to the presence of **NAM1** possibly alternate textures.
 * There does not appear to be ammo value and damage directly stored in this record
 
-#### TRNS
+##### TRNS
 * New record, something to do with transformation,
 * Used in records: **AMMO**, **LIGH**
