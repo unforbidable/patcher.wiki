@@ -52,3 +52,6 @@
 * New field **NAM1** contains casing model.
 * New field **NAM2** 20 bytes long, tied to the presence of **NAM1** possibly alternate textures.
 * There does not appear to be ammo value and damage directly stored in this record
+
+#### TRNS
+* New record, possibly containing transportable item data
