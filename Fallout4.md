@@ -53,6 +53,11 @@
 * New field **NAM2** 20 bytes long, tied to the presence of **NAM1** possibly alternate textures.
 * There does not appear to be ammo value and damage directly stored in this record
 
+##### ALCH
+* New field **PTRN** contains a **TRNS** form ID.
+* New field **CUSD** contains a **SNDR** form ID. Possibly sound played when cooking / mixing.
+* New field **DNAM** contains an int. Looks like a form ID but it is not.
+
 ##### TRNS
-* New record, something to do with transformation,
-* Used in records: **AMMO**, **LIGH**
+* New record, a few EditorID contains the word "transform". Something to do with transformation?
+* Used in records: **ALCH**, **AMMO**, **LIGH**
