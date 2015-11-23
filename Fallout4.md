@@ -54,5 +54,5 @@
 * There does not appear to be ammo value and damage directly stored in this record
 
 #### TRNS
-* New record, possibly containing "transportable" item data
+* New record, something to do with transformation,
 * Used in records: **AMMO**, **LIGH**
