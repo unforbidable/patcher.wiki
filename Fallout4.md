@@ -47,7 +47,8 @@
 ##### AMMO
 * Field **DATA** contains Flags value only.
 * Field **ONAM** contains a localized string (.strings)
-* New field **DNAM** 16 bytes long. First value is a **PROJ** form ID.
+* New field **PTRN** contains a **TRNS** form ID.
+* New field **DNAM** 4 int/uint values. First value is a **PROJ** form ID. Second value looks like new flags. Third and fourth values are always 0.
 * New field **NAM1** contains casing model.
 * New field **NAM2** 20 bytes long, tied to the presence of **NAM1** possibly alternate textures.
-
+* There does not appear to be ammo value and damage directly stored in this record
