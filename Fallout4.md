@@ -55,3 +55,4 @@
 
 #### TRNS
 * New record, possibly containing "transportable" item data
+* Used in records: **AMMO**, **LIGH**
